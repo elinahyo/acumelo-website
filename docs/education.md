@@ -24,3 +24,9 @@ media/studio-archive.js에 기존 데이터 전체를 보존했습니다. media/
 industries의 id에 맞춰 assets/studio/industry-{id}.svg 아이콘을 추가합니다. 연결된 programs가 없는 산업은 해당 업종을 선택한 문의 양식으로 이동합니다. 패키지를 추가할 때는 산업에 intro와 audience를 추가하고 programs의 industryId를 연결합니다.
 
 패키지는 제안용 예시입니다. hours는 전체 권장 시간이며 sessions에 균등 배분합니다. fieldIds는 교육 분야, courseIds는 확정 강의, instructorIds는 담당 강사와 연결합니다. 해당 강의에 연결된 승인 영상과 실제사례만 표시합니다. 문의의 연락처와 상세 내용은 주소에 포함하거나 서버로 전송하지 않습니다.
+
+## Education에서 산업별 패키지 찾기
+
+각 분야의 목록과 개수는 programs의 fieldIds에서 가져옵니다. 통합 과정은 연결된 모든 분야에 한 번씩 표시합니다. 패키지를 등록할 때 산업별 페이지와 교육 분야 페이지에 따로 입력할 필요가 없습니다.
+
+교육 카드의 패키지 수를 누르면 전체 목록이 펼쳐집니다. 분야 주소에 packages=all 또는 산업 ID를 지정하면 해당 목록을 바로 공유할 수 있습니다. 예를 들어 ?page=design&packages=real-estate는 부동산과 관련된 AI 디자인 패키지를 보여줍니다.

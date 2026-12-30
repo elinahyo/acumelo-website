@@ -75,3 +75,25 @@ a.sector-row:hover{background:#e6dfff;border-radius:14px}
 .interest input{width:18px;height:18px;accent-color:#6442ae}
 @media(max-width:1100px){.sector-card{grid-template-columns:62px minmax(0,1fr) auto;gap:10px;padding:18px}.sector-card h2{font-size:21px}}
 @media(max-width:720px){.sector-row{grid-template-columns:1fr;gap:6px;padding:14px 4px}.sector-heading{gap:14px}.sector-heading .sector-icon{width:64px}.sector-heading .page-title{font-size:30px}.sector-tabs{display:flex;flex-wrap:wrap}.sector-tabs a{flex:1 1 90px}.hero-actions .line-link{font-size:15px;padding:12px 14px}.sector-card{grid-template-columns:54px minmax(0,1fr) auto}.sector-card p{font-size:15px}}
+
+/* Field-specific industry programmes */
+.course:has(.package-count){position:relative}
+.course:has(.package-count) .comparison-link{padding-bottom:70px}
+.package-count:hover,.package-count:focus-visible{background:#dcd2fa;text-decoration:underline}
+.package-count{position:absolute;bottom:16px;left:22px;display:flex;align-items:center;min-height:40px;padding:5px 11px;border-radius:10px;background:#e8e2f9;color:#4b3988;font-size:14px;font-weight:800}
+.field-programs{margin-top:20px}
+.package-panel{margin-bottom:0}
+.package-toolbar,.package-meta{display:flex;align-items:center;gap:12px}
+.package-toolbar{justify-content:space-between;flex-wrap:wrap;margin-bottom:14px}
+.package-toolbar .learning-title{margin:0;font-size:24px}
+.package-toolbar select{display:block;width:auto;max-width:100%;margin:0}
+.package-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.package-card{display:flex;flex-direction:column;gap:10px;padding:18px;border:2px solid #cec3e2;border-radius:18px;background:#fff;box-shadow:0 3px #c2b6d8;color:#313163;transition:transform .16s,border-color .16s;overflow-wrap:anywhere}
+.package-card:hover,.package-card:focus-visible{transform:translateY(-2px);border-color:#d49c42}
+.package-meta{font-size:14px;font-weight:800;color:#5e498f;gap:9px}
+.package-meta .sector-icon{width:38px;flex:none}
+.package-hours{margin-left:auto;white-space:nowrap}
+.package-card h3{font-size:20px;line-height:1.4}
+.package-card p{font-size:16px;color:#545373}
+.package-more{align-self:flex-end;margin-top:auto;font-size:14px;font-weight:900;color:#5041a7}
+@media(max-width:740px){.package-grid{grid-template-columns:1fr}.package-toolbar select{width:100%}.package-card{padding:14px}.package-toolbar .learning-title{font-size:21px}.field-programs .line-link{font-size:15px}}

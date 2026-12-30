@@ -217,8 +217,13 @@
     const items = program ? [program] : programs.filter(p => p.industryId === industry.id);
     const copy = t('learning');
     const params = routeUrl().searchParams;
-    const back = pageLink(program ? industry.id : 'industries','← '+(program ? local(industry.title) : t('navIndustries')),'course-back');
-    if (program) back.href += '&tab=programs';
+    const source = t('fields').find(f => f.id === params.get('fromField') && program?.fieldIds.includes(f.id));
+    const filter = params.get('packages') === industry.id ? industry.id : 'all';
+    const back = source
+      ? pageLink(source.id,'← '+source.title,'course-back')
+      : pageLink(program ? industry.id : 'industries','← '+(program ? local(industry.title) : t('navIndustries')),'course-back');
+    if (source) back.href += '&packages='+filter;
+    else if (program) back.href += '&tab=programs';
     const top = el('div','section-heading');
     top.append(back,el('span','small-caps',label('교육 구성 예시','SAMPLE PROGRAMME')));
     const hero = el('header','sector-heading');
@@ -246,6 +251,7 @@
     for (const key of tabs) {
       const link = pageLink(activePage,names[key],'learning-tab');
       link.href += '&tab='+key;
+      if (source) link.href += '&fromField='+source.id+'&packages='+filter;
       if (key === tab) link.setAttribute('aria-current','page');
       nav.append(link);
     }
@@ -516,7 +522,15 @@
       output.append(el('span', 'comparison-mobile-label', copy.outcome), el('p', '', c.comparison.output));
       title.prepend(fieldIcon(c.id), number); title.append(arrow);
       link.append(title, audience, output);
-      article.append(link); list.append(article);
+      const count = relatedPrograms(c.id).length;
+      article.append(link);
+      if (count) {
+        const shortcut = pageLink(c.id,packageCount(count)+' →','package-count');
+        shortcut.href += '&packages=all';
+        shortcut.setAttribute('aria-label',c.title+' · '+packageCount(count));
+        article.append(shortcut);
+      }
+      list.append(article);
     });
     updatePageLinks();
   }
@@ -543,6 +557,71 @@
     else if (course) renderCoursePage(course);
 
   }
+  const relatedPrograms = fieldId => programs.filter(p => p.fieldIds.includes(fieldId));
+  const packageCount = n => label('산업별 교육 패키지 '+n+'개', n+' industry programmes');
+
+  function fieldPrograms(field) {
+    const matches = relatedPrograms(field.id);
+    const sectors = industries.filter(i => matches.some(p => p.industryId === i.id));
+    const params = routeUrl().searchParams;
+    const container = el('div','field-programs');
+    const toggle = el('button','line-link');
+    toggle.type = 'button';
+    const panel = el('section','learning-workspace package-panel');
+    panel.id = field.id+'-programs';
+    toggle.setAttribute('aria-controls',panel.id);
+    const toolbar = el('div','package-toolbar');
+    const heading = el('h2','learning-title');
+    heading.id = panel.id+'-title';
+    panel.setAttribute('aria-labelledby',heading.id);
+    heading.setAttribute('aria-live','polite');
+    const filter = el('select','learning-field-select');
+    filter.setAttribute('aria-label',label('산업 선택','Filter by industry'));
+    filter.add(new Option(label('전체 산업','All industries'),'all'));
+    for (const sector of sectors) filter.add(new Option(local(sector.title),sector.id));
+    if (sectors.some(i => i.id === params.get('packages'))) filter.value = params.get('packages');
+    const grid = el('div','package-grid');
+    toolbar.append(heading,filter);
+    panel.append(toolbar,el('p','learning-note',label(
+      '교육 구성 예시입니다. 패키지를 선택해 차시별 실습과 결과물을 확인하세요.',
+      'Select a sample programme to explore its sessions and deliverables.')),grid);
+    container.append(toggle,panel);
+
+    function draw() {
+      const visible = matches.filter(p => filter.value === 'all' || p.industryId === filter.value);
+      heading.textContent = packageCount(visible.length);
+      grid.replaceChildren();
+      for (const item of visible) {
+        const sector = findIndustry(item.industryId);
+        const link = pageLink(item.id,undefined,'package-card');
+        link.href += '&fromField='+field.id+'&packages='+filter.value;
+        const meta = el('div','package-meta');
+        meta.append(sectorIcon(sector.id),el('span','',local(sector.title)),
+          el('span','package-hours',item.hours+label('시간',' h')));
+        const title = el('h3','',local(item.title));
+        const type = item.fieldIds.length > 1 ? label('통합 과정','Integrated') : field.title;
+        link.append(meta,title,el('p','',local(item.output)),el('span','package-more',type+'  →'));
+        grid.append(link);
+      }
+    }
+    function display(open, save) {
+      panel.hidden = !open;
+      toggle.setAttribute('aria-expanded',String(open));
+      toggle.textContent = open ? label('산업별 교육 패키지 접기 ↑','Hide industry programmes ↑')
+        : packageCount(matches.length) + label(' 보기 ↓',' · View ↓');
+      if (open) draw();
+      if (save) {
+        const url = routeUrl();
+        if (open) url.searchParams.set('packages',filter.value);
+        else url.searchParams.delete('packages');
+        history.replaceState(history.state,'',browserHref(url));
+      }
+    }
+    toggle.addEventListener('click',()=>display(panel.hidden,true));
+    filter.addEventListener('change',()=>display(true,true));
+    display(params.has('packages'),false);
+    return container;
+  }
   function renderCoursePage(course) {
     const section = document.getElementById(course.id);
     const breadcrumb = el('div', 'section-heading');
@@ -554,6 +633,7 @@
     const summary = el('dl', 'learning-field-summary');
     summary.append(el('dt', '', content.copy[lang].learning.audience), el('dd', '', course.comparison.audience), el('dt', '', content.copy[lang].learning.outcome), el('dd', '', course.comparison.output));
     header.append(summary);
+    if (relatedPrograms(course.id).length) header.append(fieldPrograms(course));
     section.append(breadcrumb, header, learningWorkspace(null, course.id));
   }
   function curriculumModules(modules) {
@@ -612,6 +692,7 @@
     workspace.append(heading, help, fieldLabel, select, fieldButtons, tablist, notice, panel);
     function writeRoute(replace = false) {
       const url = routeUrl();
+      if (!replace && url.searchParams.get('page') !== state.field) url.searchParams.delete('packages');
       if (!replace || state.tab !== 'cases') url.searchParams.delete('case');
       url.hash = ''; url.searchParams.set('page', member?.id || state.field);
       url.searchParams.set('field', state.field); url.searchParams.set('tab', state.tab);
@@ -619,12 +700,14 @@
     }
     function changeField(field) {
       if (!courses.some(c => c.id === field) || state.field === field) return;
+      const wasExpanded = !member && routeUrl().searchParams.has('packages');
       state.field = field; writeRoute();
       if (!member) {
         const y = window.scrollY;
         showPage(field, false, false);
         const target = media.matches ? document.querySelector('#' + field + ' .learning-field-select') : document.querySelector('#' + field + ' .learning-field-button[aria-pressed=true]');
-        target?.focus({preventScroll:true}); window.scrollTo({top:y,behavior:'instant'});
+        target?.focus({preventScroll:true});
+        window.scrollTo({top:wasExpanded ? 0 : y,behavior:'instant'});
       } else update();
     }
     function update() {
