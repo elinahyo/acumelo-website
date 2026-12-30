@@ -362,7 +362,7 @@ window.ACUMELO = {
       "heroLineTwo": "만들다.",
       "heroSubline": "Human ideas. New possibilities.",
       "heroDescription": "기업과 기관, 현업 전문가를 위한 AI 실무교육입니다. 현장 또는 실시간 온라인 실습을 통해 업무에 바로 쓸 수 있는 결과물을 만듭니다.",
-      "explore": "교육분야 살펴보기",
+      "explore": "교육 분야 살펴보기",
       "scroll": "교육분야 보기",
       "coursesTitle": "네 가지 분야,\n새로운 가능성.",
       "coursesIntro": "해결하고 싶은 과제에서 시작하세요. 과정별 학습 내용과 만들어 볼 결과물을 확인할 수 있습니다.",
@@ -754,7 +754,9 @@ window.ACUMELO = {
         "specialty": "전문 분야",
         "pending": "확인 중",
         "empty": "검색 결과가 없습니다."
-      }
+      },
+      "navIndustries": "산업별 교육",
+      "industryCTA": "산업별 교육 살펴보기"
     },
     "en": {
       "title": "Acumelo — AI learning. Human possibility.",
@@ -775,7 +777,7 @@ window.ACUMELO = {
       "heroLineTwo": "Make it.",
       "heroSubline": "Human ideas. New possibilities.",
       "heroDescription": "Build AI skills for your work. In live workshops online or on site, turn a challenge from your organisation into a tool, design or analysis you can use.",
-      "explore": "Explore our education",
+      "explore": "Explore education",
       "scroll": "Explore education",
       "coursesTitle": "Four fields.\nNew possibilities.",
       "coursesIntro": "Choose a challenge. Explore the programme and what you could make.",
@@ -1167,11 +1169,540 @@ window.ACUMELO = {
         "specialty": "Specialties",
         "pending": "Pending confirmation",
         "empty": "No matches found."
-      }
+      },
+      "navIndustries": "Industries",
+      "industryCTA": "Explore industries"
     }
   },
   "courses": [],
   "curricula": [],
   "videos": [],
-  "cases": []
+  "cases": [],
+  "industries": [
+    {
+      "id": "real-estate",
+      "title": {
+        "ko": "부동산",
+        "en": "Real Estate"
+      },
+      "summary": {
+        "ko": "매물 홍보 · 고객관리 · 실거래가 분석",
+        "en": "Listing campaigns, client follow-up and sales data"
+      },
+      "audience": {
+        "ko": "공인중개사사무소, 중개법인, 분양대행사, 시행사, 부동산 마케팅·자산관리 기업",
+        "en": "Brokerages, project sales teams, developers, property marketers and asset managers"
+      },
+      "intro": {
+        "ko": "매물 한 건을 홍보하고 문의 고객을 관리하는 과정에서 AI를 어디에 활용할 수 있을까요? 팀의 업무에 맞는 실습과 결과물을 살펴보세요.",
+        "en": "Follow a listing from the first advertisement to client follow-up. Explore practical projects for your team."
+      }
+    },
+    {
+      "id": "architecture",
+      "title": {
+        "ko": "건축·인테리어",
+        "en": "Architecture & Interior"
+      },
+      "summary": {
+        "ko": "공간 시각화 · 인테리어 제안서",
+        "en": "Spatial visualisation and design proposals"
+      }
+    },
+    {
+      "id": "health",
+      "title": {
+        "ko": "의료·헬스케어",
+        "en": "Healthcare"
+      },
+      "summary": {
+        "ko": "환자 안내 콘텐츠 · 행정 업무",
+        "en": "Patient guides and administration"
+      }
+    },
+    {
+      "id": "manufacturing",
+      "title": {
+        "ko": "제조업",
+        "en": "Manufacturing"
+      },
+      "summary": {
+        "ko": "생산 데이터 분석 · 품질 보고서",
+        "en": "Production analysis and quality reports"
+      }
+    },
+    {
+      "id": "retail",
+      "title": {
+        "ko": "유통·이커머스",
+        "en": "Retail & E-Commerce"
+      },
+      "summary": {
+        "ko": "상품 상세페이지 · 수요 예측",
+        "en": "Product pages and demand forecasting"
+      }
+    },
+    {
+      "id": "professional",
+      "title": {
+        "ko": "전문직 서비스",
+        "en": "Professional Services"
+      },
+      "summary": {
+        "ko": "문서 검토 · 고객 상담 정리",
+        "en": "Document review and client notes"
+      }
+    },
+    {
+      "id": "media",
+      "title": {
+        "ko": "광고·미디어",
+        "en": "Advertising & Media"
+      },
+      "summary": {
+        "ko": "광고 기획 · 영상 제작 · 성과 분석",
+        "en": "Campaign planning, video and analytics"
+      }
+    },
+    {
+      "id": "public",
+      "title": {
+        "ko": "교육·공공기관",
+        "en": "Education & Public Sector"
+      },
+      "summary": {
+        "ko": "임직원 교육 자료 · 행정 자동화",
+        "en": "Staff training materials and administration"
+      }
+    }
+  ],
+  "programs": [
+    {
+      "id": "property-content",
+      "industryId": "real-estate",
+      "fieldIds": [
+        "design"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "부동산 AI 광고 콘텐츠 제작",
+        "en": "Real Estate AI Content Creation"
+      },
+      "audience": {
+        "ko": "영업·마케팅 담당자",
+        "en": "Sales and marketing teams"
+      },
+      "output": {
+        "ko": "매물 광고 카드, 홍보영상, SNS 문안",
+        "en": "Listing cards, video tours and social copy"
+      },
+      "tools": "ChatGPT · Canva · CapCut",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "매물 정보 정리",
+            "en": "List property facts"
+          },
+          "task": {
+            "ko": "확인된 면적과 가격, 거래 조건을 표로 정리하고 광고 문안의 사실관계를 검토합니다.",
+            "en": "Structure verified sizes, prices and terms in a listing sheet and check the advertising copy."
+          }
+        },
+        {
+          "title": {
+            "ko": "사진과 광고 디자인",
+            "en": "Design a listing card"
+          },
+          "task": {
+            "ko": "원본 사진을 보정하고 가상 인테리어는 실제 모습과 구분해 표시한 카드 뉴스를 만듭니다.",
+            "en": "Edit photos and label virtual staging clearly on a listing card."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 홍보영상",
+            "en": "Edit a short tour"
+          },
+          "task": {
+            "ko": "공간별 촬영 순서를 정하고 자막과 문의 안내를 넣어 세로형 영상을 편집합니다.",
+            "en": "Sequence room views, add captions and edit a vertical property tour."
+          }
+        },
+        {
+          "title": {
+            "ko": "채널별 홍보 문안",
+            "en": "Adapt the campaign"
+          },
+          "task": {
+            "ko": "하나의 매물 정보로 블로그와 SNS 문안을 생성하고 게시 전 검토 단계를 구성합니다.",
+            "en": "Generate blog and social posts from one listing with a review step before publication."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "매물마다 광고를 새로 만드는 일이 반복되나요?",
+        "en": "Rebuilding every listing campaign from scratch?"
+      },
+      "goal": {
+        "ko": "검증된 매물 정보와 사진을 활용해 채널별 홍보물을 제작하고 게시 전 오류를 확인합니다.",
+        "en": "Turn verified listing details and photos into a campaign and check the materials before publishing."
+      }
+    },
+    {
+      "id": "property-sales",
+      "industryId": "real-estate",
+      "fieldIds": [
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "부동산 AI 영업 및 고객관리 자동화",
+        "en": "Real Estate Sales Automation"
+      },
+      "audience": {
+        "ko": "공인중개사·영업팀·고객관리 담당자",
+        "en": "Agents, sales and client service teams"
+      },
+      "output": {
+        "ko": "상담 기록과 후속 연락을 연결한 고객관리 시스템",
+        "en": "Client tracker with follow-up reminders"
+      },
+      "tools": "Google Sheets · n8n · ChatGPT",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "상담과 후속 연락",
+            "en": "Plan client follow-up"
+          },
+          "task": {
+            "ko": "가상 상담 기록에서 희망 조건을 추출해 고객 목록에 등록하고 다음 연락 알림을 설정합니다.",
+            "en": "Extract preferences from fictional enquiries and schedule reminders in a client tracker."
+          }
+        },
+        {
+          "title": {
+            "ko": "영업 흐름 자동화",
+            "en": "Connect the sales workflow"
+          },
+          "task": {
+            "ko": "문의 접수부터 담당자 배정, 후속 업무 등록까지 연결하고 중복 입력을 점검합니다.",
+            "en": "Route incoming enquiries to an agent, create follow-up tasks and check for duplicates."
+          }
+        },
+        {
+          "title": {
+            "ko": "영업 보고서 자동화",
+            "en": "Automate sales reports"
+          },
+          "task": {
+            "ko": "상담 상태별 건수와 미처리 업무를 집계해 주간 보고서 양식을 완성합니다.",
+            "en": "Summarise open tasks and enquiries by stage in a weekly report."
+          }
+        },
+        {
+          "title": {
+            "ko": "팀별 결과물 검토",
+            "en": "Review the team project"
+          },
+          "task": {
+            "ko": "샘플 매물로 전체 흐름을 시험하고 오류 대응과 담당자 확인 절차를 문서화합니다.",
+            "en": "Run a sample listing through the workflow and document error handling and review responsibilities."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "상담 후 연락할 고객을 놓치고 있나요?",
+        "en": "Losing track of follow-ups?"
+      },
+      "goal": {
+        "ko": "고객의 희망 조건을 정리하고 다음 연락과 주간 보고를 한 흐름으로 연결합니다.",
+        "en": "Record buyer preferences and connect follow-up reminders to weekly reporting."
+      }
+    },
+    {
+      "id": "property-analytics",
+      "industryId": "real-estate",
+      "fieldIds": [
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "AI 부동산 시장조사 및 데이터 분석",
+        "en": "Real Estate Market Analytics"
+      },
+      "audience": {
+        "ko": "시장조사·기획 담당자",
+        "en": "Research and planning teams"
+      },
+      "output": {
+        "ko": "시세 비교표와 영업 성과 대시보드",
+        "en": "Market comparison and sales dashboard"
+      },
+      "tools": "Excel · Power BI · ChatGPT",
+      "level": {
+        "ko": "중급",
+        "en": "Intermediate"
+      },
+      "hours": 16,
+      "sessions": [
+        {
+          "title": {
+            "ko": "데이터 수집과 정제",
+            "en": "Prepare public data"
+          },
+          "task": {
+            "ko": "관심 지역의 거래 자료에서 누락값과 중복을 확인하고 분석 단위를 통일합니다.",
+            "en": "Check local transactions for duplicates and missing values and standardise units."
+          }
+        },
+        {
+          "title": {
+            "ko": "실거래가 비교",
+            "en": "Compare sale prices"
+          },
+          "task": {
+            "ko": "공공 실거래 자료를 면적과 거래 시점별로 분류해 유사 매물 비교표를 만듭니다.",
+            "en": "Group public transactions by floor area and date to build a comparable sales table."
+          }
+        },
+        {
+          "title": {
+            "ko": "입지와 경쟁 매물",
+            "en": "Assess local competition"
+          },
+          "task": {
+            "ko": "인근 매물의 호가와 실제 거래 가격을 구분해 지역별 분포를 비교합니다.",
+            "en": "Compare local asking prices and recorded sales as separate distributions."
+          }
+        },
+        {
+          "title": {
+            "ko": "성과 대시보드",
+            "en": "Build a dashboard"
+          },
+          "task": {
+            "ko": "채널별 문의와 방문 전환을 시각화하고 표본의 한계를 보고서에 기록합니다.",
+            "en": "Chart enquiries and visits by channel and note the limits of the sample."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "호가와 실거래가를 어떤 기준으로 비교할까요?",
+        "en": "How do asking prices compare with actual sales?"
+      },
+      "goal": {
+        "ko": "비교할 매물의 조건을 정하고 공개 거래 자료와 영업 데이터를 시각화합니다.",
+        "en": "Define comparable properties and visualise transaction and sales data."
+      }
+    },
+    {
+      "id": "property-app",
+      "industryId": "real-estate",
+      "fieldIds": [
+        "development"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "AI 부동산 서비스 개발",
+        "en": "Real Estate AI Application Development"
+      },
+      "audience": {
+        "ko": "개발자·디지털 서비스 기획자",
+        "en": "Developers and digital product planners"
+      },
+      "output": {
+        "ko": "매물 검색 웹앱과 AI 상담 시제품",
+        "en": "Property search app and assistant prototype"
+      },
+      "tools": "JavaScript · SQL · LLM API",
+      "level": {
+        "ko": "중급~고급",
+        "en": "Intermediate to advanced"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "매물 데이터베이스",
+            "en": "Model property data"
+          },
+          "task": {
+            "ko": "매물, 가격, 공개 상태를 위한 테이블을 설계하고 샘플 데이터를 입력합니다.",
+            "en": "Design tables for listings, prices and visibility and seed sample records."
+          }
+        },
+        {
+          "title": {
+            "ko": "검색 API와 화면",
+            "en": "Build a search interface"
+          },
+          "task": {
+            "ko": "지역과 예산으로 필터링하는 API를 만들어 검색 화면에 연결합니다.",
+            "en": "Connect a location and budget filter to a search API."
+          }
+        },
+        {
+          "title": {
+            "ko": "AI 상담 서비스",
+            "en": "Ground assistant responses"
+          },
+          "task": {
+            "ko": "공개된 매물만 검색해 출처와 함께 답하고 확인이 필요한 문의는 담당자에게 넘깁니다.",
+            "en": "Answer from public listings with citations and route uncertain questions to staff."
+          }
+        },
+        {
+          "title": {
+            "ko": "권한과 서비스 테스트",
+            "en": "Test access and accuracy"
+          },
+          "task": {
+            "ko": "비공개 매물 노출과 잘못된 가격 응답을 점검하고 시제품 시연 절차를 작성합니다.",
+            "en": "Check for private listings and inaccurate prices and document a prototype walkthrough."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "고객이 조건에 맞는 매물을 직접 찾을 수 있을까요?",
+        "en": "Can clients find suitable listings themselves?"
+      },
+      "goal": {
+        "ko": "공개 가능한 매물만 검색하고 답변의 출처를 제시하는 상담 서비스를 설계합니다.",
+        "en": "Build a search assistant that cites its sources and only uses public listings."
+      }
+    },
+    {
+      "id": "property-integrated",
+      "industryId": "real-estate",
+      "fieldIds": [
+        "design",
+        "automation",
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "부동산 AI 영업·마케팅 실무 통합 과정",
+        "en": "Real Estate AI Sales & Marketing"
+      },
+      "audience": {
+        "ko": "중개·분양 회사의 영업 및 마케팅 실무팀",
+        "en": "Sales and marketing teams at property agencies"
+      },
+      "output": {
+        "ko": "홍보영상, 고객관리 자동화 흐름, 실거래가 비교표",
+        "en": "Listing video, client workflow and sales comparison"
+      },
+      "tools": "ChatGPT · Canva · CapCut · Google Sheets · n8n",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "매물 정보 정리",
+            "en": "List property facts"
+          },
+          "task": {
+            "ko": "확인된 면적과 가격, 거래 조건을 표로 정리하고 광고 문안의 사실관계를 검토합니다.",
+            "en": "Structure verified sizes, prices and terms in a listing sheet and check the advertising copy."
+          }
+        },
+        {
+          "title": {
+            "ko": "사진과 광고 디자인",
+            "en": "Design a listing card"
+          },
+          "task": {
+            "ko": "원본 사진을 보정하고 가상 인테리어는 실제 모습과 구분해 표시한 카드 뉴스를 만듭니다.",
+            "en": "Edit photos and label virtual staging clearly on a listing card."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 홍보영상",
+            "en": "Edit a short tour"
+          },
+          "task": {
+            "ko": "공간별 촬영 순서를 정하고 자막과 문의 안내를 넣어 세로형 영상을 편집합니다.",
+            "en": "Sequence room views, add captions and edit a vertical property tour."
+          }
+        },
+        {
+          "title": {
+            "ko": "채널별 홍보 문안",
+            "en": "Adapt the campaign"
+          },
+          "task": {
+            "ko": "하나의 매물 정보로 블로그와 SNS 문안을 생성하고 게시 전 검토 단계를 구성합니다.",
+            "en": "Generate blog and social posts from one listing with a review step before publication."
+          }
+        },
+        {
+          "title": {
+            "ko": "상담과 후속 연락",
+            "en": "Plan client follow-up"
+          },
+          "task": {
+            "ko": "가상 상담 기록에서 희망 조건을 추출해 고객 목록에 등록하고 다음 연락 알림을 설정합니다.",
+            "en": "Extract preferences from fictional enquiries and schedule reminders in a client tracker."
+          }
+        },
+        {
+          "title": {
+            "ko": "실거래가 비교",
+            "en": "Compare sale prices"
+          },
+          "task": {
+            "ko": "공공 실거래 자료를 면적과 거래 시점별로 분류해 유사 매물 비교표를 만듭니다.",
+            "en": "Group public transactions by floor area and date to build a comparable sales table."
+          }
+        },
+        {
+          "title": {
+            "ko": "영업 흐름 자동화",
+            "en": "Connect the sales workflow"
+          },
+          "task": {
+            "ko": "문의 접수부터 담당자 배정, 후속 업무 등록까지 연결하고 중복 입력을 점검합니다.",
+            "en": "Route incoming enquiries to an agent, create follow-up tasks and check for duplicates."
+          }
+        },
+        {
+          "title": {
+            "ko": "팀별 결과물 검토",
+            "en": "Review the team project"
+          },
+          "task": {
+            "ko": "샘플 매물로 전체 흐름을 시험하고 오류 대응과 담당자 확인 절차를 문서화합니다.",
+            "en": "Run a sample listing through the workflow and document error handling and review responsibilities."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "홍보부터 고객 상담까지 팀의 업무가 이어지나요?",
+        "en": "Does the handover from marketing to sales work?"
+      },
+      "goal": {
+        "ko": "샘플 매물 한 건으로 홍보 콘텐츠를 만들고, 문의 접수와 후속 연락을 자동화한 뒤 실거래 자료로 가격을 검토합니다.",
+        "en": "Use one sample property to create a campaign, automate enquiry follow-up and check pricing against recorded sales."
+      }
+    }
+  ]
 };

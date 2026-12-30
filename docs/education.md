@@ -18,3 +18,9 @@ content.js에서 아래 목록을 편집합니다. 각 레코드의 id는 목록
 기존 디자인과 개발, 분석, 업무 자동화의 담당 관계 20건을 유지했습니다. Chris, Sage, Sarah, Elizabeth의 기획·프로젝트 관리와 Chris, Rachel의 마케팅·영업은 담당 강의 확인 전까지 추가 배정하지 않습니다. 기획 예시는 개발의 요구사항 정의, 분석의 성과 검토, 자동화의 실행 관리로 옮겼습니다. 마케팅 및 영업 예시는 디자인의 메시지·캠페인, 분석의 고객·성과, 자동화의 CRM·영업 지원에 배치했습니다.
 
 media/studio-archive.js에 기존 데이터 전체를 보존했습니다. media/demo-resolver.js는 기존 배정 검증에만 사용합니다. 기존 workflow 링크는 automation으로, strategy, marketing, library는 교육 분야 목록으로 연결합니다. 폐지된 탭은 커리큘럼으로 돌아갑니다.
+
+## 산업별 교육
+
+industries의 id에 맞춰 assets/studio/industry-{id}.svg 아이콘을 추가합니다. 연결된 programs가 없는 산업은 해당 업종을 선택한 문의 양식으로 이동합니다. 패키지를 추가할 때는 산업에 intro와 audience를 추가하고 programs의 industryId를 연결합니다.
+
+패키지는 제안용 예시입니다. hours는 전체 권장 시간이며 sessions에 균등 배분합니다. fieldIds는 교육 분야, courseIds는 확정 강의, instructorIds는 담당 강사와 연결합니다. 해당 강의에 연결된 승인 영상과 실제사례만 표시합니다. 문의의 연락처와 상세 내용은 주소에 포함하거나 서버로 전송하지 않습니다.

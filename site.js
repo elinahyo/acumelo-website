@@ -99,9 +99,9 @@
       card.append(link);
     }
   }
-  function renderRecords(panel, field, member, tab) {
+  function renderRecords(panel, field, member, tab, courses = coursesFor(field.id,member)) {
     const copy = t('learning');
-    const courses = coursesFor(field.id,member);
+
     const curriculum = tab === 'curriculum';
     const cases = tab === 'cases';
     const records = curriculum ? content.curricula : cases ? content.cases : content.videos;
@@ -162,8 +162,207 @@
     }
     panel.append(...cards);
   }
+  const industries = content.industries;
+  const programs = content.programs;
+  const industryPages = ['industries', ...industries.filter(i => programs.some(p => p.industryId === i.id)).map(i => i.id), ...programs.map(p => p.id)];
+  const findIndustry = id => industries.find(i => i.id === id);
+  const findProgram = id => programs.find(p => p.id === id);
+  const sectorTitle = () => local((findIndustry(activePage) || findProgram(activePage))?.title) || t('navIndustries');
+  const number = n => String(n).padStart(2,'0');
+  function sectorIcon(id) {
+    const icon = el('img','sector-icon');
+    icon.src = 'assets/studio/industry-' + id + '.svg';
+    icon.alt = '';
+    return icon;
+  }
+  function sectorEnquiry(industry,program) {
+    const link = pageLink('contact',label('맞춤 교육 문의','Enquire about training')+' ↗','line-link');
+    link.href += '&industry='+industry.id+(program ? '&program='+program.id : '');
+    return link;
+  }
+  function industryList(section) {
+    const top = el('div','section-heading');
+    const index = el('p','section-index');
+    index.append(el('span','','02'),el('span','',t('navIndustries')));
+    top.append(index,el('p','small-caps','INDUSTRY TRAINING'));
+    const intro = el('div','section-intro');
+    intro.append(el('h1','page-title',label('우리 산업에 맞는 AI,\n우리 업무에 필요한 교육.','AI for your industry.\nBuilt around your work.')),
+      el('p','',label('업종을 선택해 업무에 필요한 교육을 문의하세요. 부동산에서는 다섯 가지 교육 패키지와 차시별 실습 예시를 살펴볼 수 있습니다.','Choose an industry to discuss training for your team. Explore five sample programmes and their practical sessions in Real Estate.')));
+    const grid = el('div','course-list');
+    industries.forEach((industry,i) => {
+      const ready = industryPages.includes(industry.id);
+      const link = ready ? pageLink(industry.id) : sectorEnquiry(industry);
+      link.className = 'comparison-link sector-card';
+      const body = el('div');
+      body.append(el('span','sector-action',number(i+1)+'  /  '+(ready ? label('패키지 살펴보기','Explore programmes') : label('맞춤 교육 문의','Tailored enquiry'))),
+        el('h2','',local(industry.title)),el('p','',local(industry.summary)));
+      link.replaceChildren(sectorIcon(industry.id),body,el('span','',ready ? '→':'↗'));
+      grid.append(link);
+    });
+    section.append(top,intro,grid,pageLink('contact',label('다른 산업의 교육 문의하기','Enquire about another industry')+' ↗','line-link other-sector'));
+  }
+  function programList(panel,items) {
+    items.forEach((p,i) => {
+      const card = el('article','record');
+      card.append(el('span','sector-action','PACKAGE '+number(i+1)+'   ·   '+p.hours+label('시간',' h')),
+        el('h3','',local(p.title)),fieldTags(p.fieldIds,true),
+        el('p','program-copy',local(p.output)),
+        pageLink(p.id,label('커리큘럼 보기','View curriculum')+' →','line-link'),sectorEnquiry(findIndustry(p.industryId),p));
+      panel.append(card);
+    });
+  }
+  function sectorDetail(section) {
+    const program = findProgram(activePage);
+    const industry = findIndustry(program?.industryId || activePage);
+    const items = program ? [program] : programs.filter(p => p.industryId === industry.id);
+    const copy = t('learning');
+    const params = routeUrl().searchParams;
+    const back = pageLink(program ? industry.id : 'industries','← '+(program ? local(industry.title) : t('navIndustries')),'course-back');
+    if (program) back.href += '&tab=programs';
+    const top = el('div','section-heading');
+    top.append(back,el('span','small-caps',label('교육 구성 예시','SAMPLE PROGRAMME')));
+    const hero = el('header','sector-heading');
+    hero.append(sectorIcon(industry.id),el('h1','page-title',sectorTitle()));
+    section.append(top,hero,el('p','course-lead',program ? local(program.goal) : local(industry.intro)));
+    const info = el('dl','learning-field-summary');
+    const row = (k,v) => info.append(el('dt','',k),el('dd','',v));
+    row(copy.audience,local((program || industry).audience));
+    if (program) {
+      row(copy.outcome,local(program.output));
+      row(label('권장 시간 · 난이도','Duration · level'),program.hours+label('시간',' h')+' · '+local(program.level));
+      row(label('활용 도구 예시','Suggested tools'),program.tools);
+      row(label('교육 방식','Format'),label('현장 출강 또는 실시간 온라인','On site or live online'));
+    }
+    const teachers = content.members.filter(m => items.some(p => p.instructorIds.includes(m.id)));
+    const pending = label('담당 강사 확인 중','Instructor to be confirmed');
+    if (program) row(label('담당 강사','Instructor'),teachers.map(m => local(m.name)).join(', ') || pending);
+    section.append(info,fieldTags(items.flatMap(i=>i.fieldIds),true));
+    const names = { ...copy, overview:label('교육 개요','Overview'), programs:label('교육 패키지','Programs'), instructors:label('담당 강사','Instructors') };
+    const tabs = program ? ['curriculum','lecture','cases'] : ['overview','programs','lecture','cases','instructors'];
+    const tab = tabs.includes(params.get('tab')) ? params.get('tab') : tabs[0];
+    const workspace = el('div','learning-workspace');
+    const nav = el('nav','learning-tabs sector-tabs');
+    nav.setAttribute('aria-label',copy.contents);
+    for (const key of tabs) {
+      const link = pageLink(activePage,names[key],'learning-tab');
+      link.href += '&tab='+key;
+      if (key === tab) link.setAttribute('aria-current','page');
+      nav.append(link);
+    }
+    const panel = el('div','learning-panel');
+    const samples = el('p','learning-note',label('제안용 구성입니다. 교육 시간과 실습 범위는 팀의 업무에 맞춰 협의합니다.','These sample plans can be adapted to your team’s work and schedule.'));
+    workspace.append(samples,nav,panel);
+    section.append(workspace);
+    if (tab === 'overview') {
+      for (const item of items) {
+        const link = pageLink(item.id,undefined,'sector-row');
+        link.append(el('strong','',local(item.challenge)),el('span','',local(item.output)+' →'));
+        panel.append(link);
+      }
+      const link = pageLink(industry.id,names.programs+' →','line-link');
+      link.href += '&tab=programs';
+      panel.append(link);
+    } else if (tab === 'programs') programList(panel,items);
+    else if (tab === 'curriculum') {
+      panel.append(el('h2','learning-panel-title',label('차시별 실습','Practical sessions')+' · '+program.sessions.length+' × '+program.hours/program.sessions.length+label('시간',' h')));
+      program.sessions.forEach((session,i) => {
+        const step = el('div','sector-row');
+        step.append(el('strong','',number(i+1)+'  '+local(session.title)),el('span','',local(session.task)));
+        panel.append(step);
+      });
+    } else if (tab === 'instructors') {
+      if (!teachers.length) panel.append(el('p','learning-pending',pending));
+      for (const m of teachers) panel.append(pageLink(m.id,local(m.name)+' →','line-link'));
+    } else {
+      const courseIds = new Set(items.flatMap(i => i.courseIds));
+      renderRecords(panel,{id:activePage,title:sectorTitle()},null,tab,content.courses.filter(c=>courseIds.has(c.id)));
+    }
+    panel.append(sectorEnquiry(industry,program));
+  }
+  function industryForm() {
+    const params = routeUrl().searchParams;
+    const industry = findIndustry(params.get('industry'));
+    const items = programs.filter(p=>p.industryId === industry?.id);
+    const program = items.find(p=>p.id === params.get('program'));
+    const options = $('#industry-options');
+    const details = $('#industry-details');
+    const values = Object.fromEntries([...details.querySelectorAll('input')].map(input=>[input.id,input.value]));
+    options.replaceChildren();
+    details.replaceChildren();
+    function selectField(id,title,list,selected) {
+      const row = el('div','field');
+      const name = el('label','',title);
+      name.htmlFor = id;
+      const select = el('select');
+      select.id = id;
+      select.add(new Option(t('topicAny'),''));
+      for (const item of list) select.add(new Option(local(item.title),item.id));
+      select.value = selected?.id || '';
+      select.addEventListener('change',()=>{
+        const url = routeUrl();
+        for (const key of ['program','field','instructor','topics']) url.searchParams.delete(key);
+        url.searchParams.set(id,select.value);
+        history.replaceState({},'',browserHref(url));
+        showPage('contact',false,false);
+        document.getElementById(id).focus({preventScroll:true});
+      });
+      row.append(name,select);
+      options.append(row);
+    }
+    selectField('industry',label('산업 분야','Industry'),industries,industry);
+    if (items.length) selectField('program',label('교육 패키지 예시','Sample programme'),items,program);
+    $('#topic').parentElement.hidden = Boolean(industry);
+    if (!industry) return;
+    const group = el('fieldset','interest');
+    group.append(el('legend','',t('formTopic')));
+    const ids = params.has('topics') ? params.get('topics').split(',') : program?.fieldIds || [];
+    for (const field of t('fields')) {
+      const box = el('input');
+      box.type = 'checkbox';
+      box.value = field.id;
+      box.checked = ids.includes(field.id);
+      const name = el('label');
+      name.append(box,field.title);
+      group.append(name);
+    }
+    group.addEventListener('change',()=>{
+      const url = routeUrl();
+      url.searchParams.set('topics',[...group.querySelectorAll(':checked')].map(box=>box.value).join(','));
+      history.replaceState({},'',browserHref(url));
+    });
+    details.append(group);
+    for (const [id,ko,en] of [
+      ['audience','교육 대상','Participants'],['size','예상 인원','Group size'],['hours','희망 교육시간','Preferred duration'],
+      ['format','교육 방식','Delivery format'],['schedule','희망 일정','Preferred dates'],['output','희망 결과물','Desired output'],['reply','회신 연락처','Contact details']
+    ]) {
+      const row = el('div','field');
+      const name = el('label','',label(ko,en));
+      name.htmlFor = id;
+      const input = el('input');
+      input.id = id;
+      input.maxLength = 240;
+      if (id === 'size') {input.type='number';input.min='1';}
+      if (id === 'format') input.placeholder = label('현장 출강 / 실시간 온라인','On site / live online');
+      input.value = values[id] || '';
+      row.append(name,input);
+      details.append(row);
+    }
+  }
+  function enquiryLines(topic) {
+    if (!$('#industry')?.value) return [t('formTopic') + ': ' + topic];
+    const result = [];
+    for (const select of document.querySelectorAll('#industry-options select')) {
+      if (select.value) result.push(select.labels[0].textContent+': '+select.selectedOptions[0].text);
+    }
+    const interests = [...document.querySelectorAll('.interest :checked')].map(box=>box.parentElement.textContent);
+    result.push(t('formTopic')+': '+(interests.join(', ') || t('topicAny')));
+    for (const input of document.querySelectorAll('#industry-details .field input')) {
+      if (input.value.trim()) result.push(input.labels[0].textContent+': '+input.value.trim());
+    }
+    return result;
+  }
   let selectedTeachingField = '';
-  const pages = ['home', 'lectures', 'people', 'about', 'contact', ...fieldIds, ...instructorIds];
+  const pages = ['home', 'lectures', 'people', 'about', 'contact', ...fieldIds, ...instructorIds, ...industryPages];
   function pauseVideos(except) {
     document.querySelectorAll('video').forEach(video => { if (video !== except) video.pause(); });
   }
@@ -171,7 +370,7 @@
     if (event.target instanceof HTMLVideoElement) pauseVideos(event.target);
   }, true);
   document.addEventListener('visibilitychange', () => { if (document.hidden) pauseVideos(); });
-  [...fieldIds, ...instructorIds].forEach(id => {
+  [...fieldIds, ...instructorIds, ...industryPages].forEach(id => {
     const section = el('section', 'section ' + (instructorIds.includes(id) ? 'instructor-page' : 'course-page'));
     section.id = id; section.hidden = true;
     $('#lectures').after(section);
@@ -202,6 +401,10 @@
     return pages.includes(requested) ? requested : pages.includes(legacyHash) ? legacyHash : 'home';
   }
   function updatePageTitle() {
+    if (industryPages.includes(activePage)) {
+      document.title = sectorTitle() + ' — Acumelo';
+      return;
+    }
     const keys = { lectures: 'navLectures', people: 'navPeople', about: 'navAbout', contact: 'navContact' };
     const course = t('fields').find(c => c.id === activePage);
     const member = content.members.find(m => m.id === activePage);
@@ -210,7 +413,9 @@
   }
   function updatePageLinks() {
     document.querySelectorAll('[data-page-link]').forEach(link => {
-      if (link.dataset.pageLink === activePage) link.setAttribute('aria-current', 'page');
+      if (link.closest('.sector-tabs')) return;
+      if (link.dataset.pageLink === 'industries' && industryPages.includes(activePage)) link.setAttribute('aria-current','location');
+      else if (link.dataset.pageLink === activePage) link.setAttribute('aria-current', 'page');
       else if (link.closest('.main-nav') && link.dataset.pageLink === 'lectures' && (fieldIds.includes(activePage))) link.setAttribute('aria-current', 'location');
       else if (link.closest('.main-nav') && link.dataset.pageLink === 'people' && instructorIds.includes(activePage)) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
@@ -222,9 +427,11 @@
     toggleMenu(false);
     renderActivePage();
     if (activePage === 'contact') {
+      industryForm();
       const requested = routeUrl().searchParams;
       const field = fieldAlias(requested.get('field'));
       const member = content.members.find(m => m.id === requested.get('instructor'));
+      if (!field && !requested.has('industry')) $('#topic').value = '';
       if (fieldIds.includes(field) && (!member || member.teachingFieldIds.includes(field))) $('#topic').value = field;
       document.getElementById('enquiry-context')?.remove();
       if (member && member.teachingFieldIds.includes(field)) {
@@ -274,6 +481,11 @@
         catch { location.href = link.href; return; }
       }
       showPage(page, true, !samePage);
+      if (link.closest('.sector-tabs')) {
+        const selected = $('.sector-tabs [aria-current=page]');
+        selected.focus({preventScroll:true});
+        selected.closest('nav').scrollIntoView({block:'nearest'});
+      }
   });
   window.addEventListener('popstate', () => {
     const page = pageFromLocation();
@@ -322,10 +534,12 @@
   function renderActivePage() {
     // Unmounted contexts contain no hidden media, captions or stale playback.
     pauseVideos();
-    [...fieldIds, ...instructorIds].forEach(id => document.getElementById(id).replaceChildren());
+    [...fieldIds, ...instructorIds, ...industryPages].forEach(id => document.getElementById(id).replaceChildren());
     const member = content.members.find(m => m.id === activePage);
     const course = t('fields').find(c => c.id === activePage);
-    if (member) renderInstructorPage(member, content.members.indexOf(member));
+    if (activePage === 'industries') industryList($('#industries'));
+    else if (industryPages.includes(activePage)) sectorDetail(document.getElementById(activePage));
+    else if (member) renderInstructorPage(member, content.members.indexOf(member));
     else if (course) renderCoursePage(course);
 
   }
@@ -554,7 +768,7 @@
     const selected = t('fields').find(c => c.id === $('#topic').value);
     const topic = selected ? selected.title + ' / ' + selected.subtitle : t('topicAny');
     const member = content.members.find(m => m.id === routeUrl().searchParams.get('instructor') && m.teachingFieldIds.includes(selected?.id));
-    return [t('subject'), '', t('formOrganization') + ': ' + org, t('formTopic') + ': ' + topic,
+    return [t('subject'), '', t('formOrganization') + ': ' + org, ...enquiryLines(topic),
       ...(member ? [t('profileLabel') + ': ' + member.name[lang]] : []), '', t('draftBodyLabel'), $('#enquiry').value.trim()].join('\n');
   }
   function setLanguage(next, save = true) {
@@ -583,7 +797,12 @@
     if (!$('#enquiry-result').hidden) $('#enquiry-draft').value = buildDraft();
     $('#form-status').textContent = '';
     $('#enquiry').setCustomValidity('');
-    if (save && activePage === 'contact') showPage('contact',false,false);
+    if (save && activePage === 'contact') {
+      const selectedTopic = $('#topic').value;
+      showPage('contact',false,false);
+      $('#topic').value = selectedTopic;
+      if (!$('#enquiry-result').hidden) $('#enquiry-draft').value = buildDraft();
+    }
     if (save) { try { localStorage.setItem('acumelo.language', lang); } catch {} }
   }
   document.querySelectorAll('[data-lang]').forEach(button => button.addEventListener('click', () => setLanguage(button.dataset.lang)));

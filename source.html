@@ -22,8 +22,9 @@
 <div class="menu-panel" id="menu-panel">
 <nav class="main-nav" aria-label="Main navigation">
 <a href="#lectures"><span data-i18n="navLectures">Education</span><small>01</small></a>
-<a href="#people"><span data-i18n="navPeople">Instructors</span><small>02</small></a>
-<a href="#about"><span data-i18n="navAbout">About</span><small>03</small></a>
+<a href="#industries"><span data-i18n="navIndustries">Industries</span><small>02</small></a>
+<a href="#people"><span data-i18n="navPeople">Instructors</span><small>03</small></a>
+<a href="#about"><span data-i18n="navAbout">About</span><small>04</small></a>
 </nav>
 <a class="sidebar-contact" href="#contact"><span data-i18n="navContact">Enquiries</span><span aria-hidden="true">↗</span></a>
 <div class="sidebar-bottom">
@@ -42,7 +43,8 @@
 <h1 id="hero-title"><span data-i18n="heroLineOne">Learn AI.</span><em data-i18n="heroLineTwo">Make it.</em></h1>
 <p class="hero-english" data-i18n="heroSubline">Human ideas. New possibilities.</p>
 <p class="hero-description" data-i18n="heroDescription">Build AI skills for your work. In live workshops online or on site, turn a challenge from your organisation into a tool, design or analysis you can use.</p>
-<a class="line-link" href="#lectures"><span data-i18n="explore">Explore our education</span><span aria-hidden="true">↗</span></a>
+<div class="hero-actions"><a class="line-link" href="#lectures"><span data-i18n="explore">Explore education</span><span aria-hidden="true">↗</span></a>
+<a class="line-link" href="#industries"><span data-i18n="industryCTA">Explore industries</span><span aria-hidden="true">↗</span></a></div>
 </div>
 <div class="hero-bottom"><span data-i18n="heroTopics">DESIGN · DEVELOPMENT · ANALYTICS · AUTOMATION</span><a href="#lectures"><span data-i18n="scroll">Explore education</span><span aria-hidden="true">↗</span></a></div>
 </section>
@@ -58,7 +60,7 @@ to a working AI application.</h3><p data-i18n="vibeBody">Go beyond a prompt. Exp
 </div>
 </section>
 <section hidden id="people" class="section people" aria-labelledby="people-title">
-<div class="section-heading"><p class="section-index"><span>02</span><span data-i18n="navPeople">Instructors</span></p><p class="small-caps">THE PEOPLE / THE PERSPECTIVES</p></div>
+<div class="section-heading"><p class="section-index"><span>03</span><span data-i18n="navPeople">Instructors</span></p><p class="small-caps">THE PEOPLE / THE PERSPECTIVES</p></div>
 <div class="section-intro"><h1 class="page-title" id="people-title" data-i18n="peopleTitle">Different perspectives.
 Connected learning.</h1><p data-i18n="peopleIntro">Choose a field to meet the instructors and explore their courses.</p></div>
 <div id="people-filters" class="people-filters" role="group"></div>
@@ -67,7 +69,7 @@ Connected learning.</h1><p data-i18n="peopleIntro">Choose a field to meet the in
 <p id="people-empty" class="people-empty" hidden></p>
 </section>
 <section hidden id="about" class="section about" aria-labelledby="about-title">
-<div class="section-heading"><p class="section-index"><span>03</span><span data-i18n="navAbout">About</span></p><p class="small-caps">LEARNING, WHERE YOU ARE</p></div>
+<div class="section-heading"><p class="section-index"><span>04</span><span data-i18n="navAbout">About</span></p><p class="small-caps">LEARNING, WHERE YOU ARE</p></div>
 <div class="about-statement"><p class="eyebrow" data-i18n="aboutEyebrow">AI EDUCATION, WITH A GLOBAL OUTLOOK</p><h1 class="page-title" id="about-title" data-i18n="aboutTitle">Human potential.
 A wider stage.</h1><p data-i18n="aboutBody">Acumelo provides practical IT training with AI for teams, independent professionals and business owners. We design workshops around a task from your workplace and help you build and test the result in context.</p></div>
 <div class="process-header"><h3 data-i18n="processTitle">From a shared goal to a practical project.</h3><span class="small-caps">OUR APPROACH</span></div><ol id="process-list" class="process-list"></ol>
@@ -84,7 +86,9 @@ your next programme.</h1><p data-i18n="contactBody">Tell us who is learning and 
 We can discuss a series of sessions at your organisation or live online.</p><p class="preview-notice" data-i18n="contactNotice">This is a design preview. Your text is neither sent nor saved. Use the button to prepare and copy an enquiry draft.</p></div>
 <form id="enquiry-form" class="enquiry-form">
 <div class="field"><label for="organization" data-i18n="formOrganization">Organisation</label><input id="organization" name="organization" autocomplete="organization" maxlength="120" data-placeholder="orgPlaceholder"></div>
+<div id="industry-options"></div>
 <div class="field"><label for="topic" data-i18n="formTopic">Education area</label><select id="topic" name="topic"></select></div>
+<div id="industry-details"></div>
 <div class="field"><label for="enquiry" data-i18n="formMessage">Tell us about your course *</label><textarea id="enquiry" name="enquiry" rows="4" maxlength="3000" required aria-describedby="message-hint" data-placeholder="messagePlaceholder"></textarea><p class="small muted" id="message-hint" data-i18n="messageHint">Required · You can leave undecided details out.</p></div>
 <button type="submit" class="solid-button"><span data-i18n="prepare">Prepare enquiry draft</span><span aria-hidden="true">↗</span></button>
 <div id="enquiry-result" class="enquiry-result" hidden><label for="enquiry-draft" data-i18n="draftLabel">Enquiry draft · Not sent</label><textarea id="enquiry-draft" readonly rows="7"></textarea><button id="copy-enquiry" type="button" class="line-link"><span data-i18n="copy">Copy draft</span><span aria-hidden="true">↗</span></button></div>

@@ -15,6 +15,23 @@ export function checkEducation(data) {
     assert.equal(new Set(list.map(i => i.id)).size,list.length);
     for (const item of list) assert(item.id);
   }
+  const routes = new Set(['home','lectures','industries','contact','about','people',...fields,...data.members.map(m=>m.id)]);
+  for (const item of [...data.industries,...data.programs]) {
+    assert(/^[a-z][a-z0-9-]*$/.test(item.id) && !routes.has(item.id),item.id);
+    routes.add(item.id);
+    assert(item.title.ko && item.title.en);
+  }
+  for (const p of data.programs) {
+    assert(data.industries.some(i=>i.id === p.industryId));
+    assert(p.fieldIds.length && p.fieldIds.every(id=>fields.includes(id)));
+    assert(p.courseIds.every(id=>data.courses.some(c=>c.id === id && p.fieldIds.includes(c.fieldId))));
+    assert(p.instructorIds.every(id=>data.members.some(m=>m.id === id)));
+    assert(p.hours > 0 && p.sessions.length);
+    for (const lang of ['ko','en']) {
+      assert(p.goal[lang] && p.output[lang] && p.challenge[lang]);
+      assert(p.sessions.every(s=>s.title[lang] && s.task[lang]));
+    }
+  }
   for (const m of data.members) {
     assert(m.teachingFieldIds.every(id => fields.includes(id)));
     assert.equal(new Set(m.teachingFieldIds).size,m.teachingFieldIds.length);
