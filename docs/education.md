@@ -21,7 +21,7 @@ media/studio-archive.js에 기존 데이터 전체를 보존했습니다. media/
 
 ## 산업별 교육
 
-industries의 id에 맞춰 assets/studio/industry-{id}.svg 아이콘을 추가합니다. 연결된 programs가 없는 산업은 해당 업종을 선택한 문의 양식으로 이동합니다. 패키지를 추가할 때는 산업에 intro와 audience를 추가하고 programs의 industryId를 연결합니다.
+industries의 id에 맞춰 assets/studio/industry-{id}.svg 아이콘을 추가합니다. 각 산업에는 하나 이상의 패키지와 고객 유형을 연결합니다. 패키지를 추가할 때는 산업에 intro와 audience를 추가하고 programs의 industryId를 연결합니다.
 
 패키지는 제안용 예시입니다. hours는 전체 권장 시간이며 sessions에 균등 배분합니다. fieldIds는 교육 분야, courseIds는 확정 강의, instructorIds는 담당 강사와 연결합니다. 해당 강의에 연결된 승인 영상과 실제사례만 표시합니다. 문의의 연락처와 상세 내용은 주소에 포함하거나 서버로 전송하지 않습니다.
 
@@ -30,3 +30,12 @@ industries의 id에 맞춰 assets/studio/industry-{id}.svg 아이콘을 추가�
 각 분야의 목록과 개수는 programs의 fieldIds에서 가져옵니다. 통합 과정은 연결된 모든 분야에 한 번씩 표시합니다. 패키지를 등록할 때 산업별 페이지와 교육 분야 페이지에 따로 입력할 필요가 없습니다.
 
 교육 카드의 패키지 수를 누르면 전체 목록이 펼쳐집니다. 분야 주소에 packages=all 또는 산업 ID를 지정하면 해당 목록을 바로 공유할 수 있습니다. 예를 들어 ?page=design&packages=real-estate는 부동산과 관련된 AI 디자인 패키지를 보여줍니다.
+
+## 시장별 탐색
+
+- content.js의 markets.kr, markets.uae에는 16개 산업 ID가 시장별 추천 순서로 들어갑니다. 홈은 상위 4개, 산업 목록은 처음 8개를 보여 줍니다. 검색과 필터는 전체 산업에 적용합니다.
+- industries의 customers에는 small(소상공인), company(기업), public(공공기관)을 복수 지정할 수 있습니다. keywords에는 업종의 다른 이름을 추가합니다. uaeSummary는 UAE용 카드 요약입니다.
+- outcomes와 outcomeOrder는 결과물 목록과 시장별 순서를 정합니다. 각 패키지의 outcomeIds는 결과물 탐색에, fieldIds는 Education에 쓰입니다.
+- tier가 있는 패키지는 소상공인 실습입니다. Starter 2시간, Standard 4시간, Premium 8시간입니다. 고객이 직접 만드는 시안과 그 변형본을 목표로 하며 제작 대행 계약이나 월 구독 상품은 포함하지 않습니다.
+- 시장과 표시 언어는 독립적입니다. 예를 들어 ?page=industries&market=kr&lang=ko, ?page=industries&market=uae&lang=en을 사용할 수 있습니다. GitHub HTML Preview에서는 index.html 뒤에 물음표 대신 #을 씁니다. 별도 지정이 없으면 한국 추천 순서와 기존 언어 설정을 사용합니다.
+- view=results로 결과물 탐색을 열고 outcome=video 등으로 좁힙니다. view=short는 단기 과정이며 sector=food, duration=4와 조합할 수 있습니다. 고객 유형은 customer=small 등으로 지정합니다. 검색어와 필터는 주소에 반영되므로 공유 시 확인하세요.

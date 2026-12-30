@@ -97,3 +97,53 @@ a.sector-row:hover{background:#e6dfff;border-radius:14px}
 .package-card p{font-size:16px;color:#545373}
 .package-more{align-self:flex-end;margin-top:auto;font-size:14px;font-weight:900;color:#5041a7}
 @media(max-width:740px){.package-grid{grid-template-columns:1fr}.package-toolbar select{width:100%}.package-card{padding:14px}.package-toolbar .learning-title{font-size:21px}.field-programs .line-link{font-size:15px}}
+
+/* Keep discovery controls distinct from the language switch in the rail. */
+.market-switch{display:flex;align-items:center;gap:6px;background:#172147;border:2px solid #737aa9;border-radius:18px;padding:5px;box-shadow:inset 0 3px #101636;color:#e9e4ff;font-size:15px;font-weight:800}
+.market-switch span{margin:0 10px}
+.market-switch button{min-width:78px;min-height:44px;border-radius:12px;padding:8px 15px;color:#eeeaff;background:#334272;border:2px solid #626f9f;font-weight:900}
+.market-switch button[aria-pressed=true]{background:linear-gradient(#ffe7b9,#f3c476);border-color:#fff1c9;color:#30274f;box-shadow:0 2px #876247}
+.market-switch button:hover{border-color:#ffeab2}
+#discover{padding-top:40px}
+#discover .page-title{font-size:clamp(34px,4vw,56px);margin-bottom:30px;text-wrap:balance}
+.outcome-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.outcome-card{background:linear-gradient(130deg,#fffdf8,#eee8ff);border-width:3px;border-radius:24px;padding:22px;position:relative;box-shadow:var(--card)}
+.outcome-card:first-child{background:linear-gradient(130deg,#fff8de,#ffdfde);border-color:#ffd397}
+.outcome-card .field-icon,.outcome-card .sector-icon{width:55px;height:55px;margin:0 0 6px}
+.outcome-card>span{position:absolute;right:20px;top:20px;color:#634ca3;font-weight:900;font-size:24px}
+.outcome-card h3{font-size:21px;margin-bottom:5px}
+.discover-title{font-size:clamp(26px,3vw,38px);margin:50px 0 24px;color:#fff3db}
+.short-feature{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px;padding:26px 30px;margin-top:38px;border:2px solid #aa99e0;border-radius:24px;box-shadow:0 5px #111839,inset 0 2px #ffffff33;background:linear-gradient(115deg,#334678,#513d92)}
+.short-feature h3{color:#ffdf9d;font-size:23px;margin-bottom:6px}
+.short-feature p{color:#f4efff;font-size:16px}
+.short-feature>div{min-width:0;flex:1 1 360px}
+.catalog-views{margin-bottom:24px}
+.catalog-controls{display:grid;gap:16px}
+.catalog-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.catalog-actions .learning-field-select{display:block;flex:1 1 210px;width:auto;margin:0;max-width:100%}
+.catalog-actions .record-search{flex:2 1 240px;min-width:0;margin:0;height:52px}
+.catalog-actions .field-filter{min-height:50px}
+#industries .package-card{background:linear-gradient(130deg,#fffdfa,#f1edff);box-shadow:var(--card);padding:22px}
+#industries .package-grid{gap:22px}
+#industries .other-sector{margin:28px 12px 0 0}
+.program-group{margin-top:28px;font-size:23px;color:#353364}
+.program-group:first-child{margin-top:0}
+@media(max-width:1100px){.outcome-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){
+  #discover .section-heading,#industries .section-heading{flex-wrap:wrap;gap:18px;margin-bottom:22px}
+  .market-switch{font-size:14px}
+  .market-switch button{min-width:64px;padding:8px 10px}
+  .market-switch span{margin:0 6px}
+  #discover .section-heading .small-caps{display:none}
+  .outcome-grid{grid-template-columns:1fr;gap:14px}
+  .outcome-card{display:grid;grid-template-columns:46px 1fr;align-items:center;gap:14px;padding:16px 32px 16px 14px;border-radius:19px}
+  .outcome-card .sector-icon,.outcome-card .field-icon{width:46px;height:46px;margin:0}
+  .outcome-card h3{font-size:18px}
+  .outcome-card p{font-size:14px}
+  .outcome-card>span{right:10px;font-size:18px}
+  .short-feature{padding:20px}
+  .catalog-actions .record-search{flex-basis:150px}
+  .catalog-actions .learning-field-select{flex-basis:100%}
+  .catalog-views a{flex:1 1 74px}
+  #industries .other-sector{margin-right:0}
+}

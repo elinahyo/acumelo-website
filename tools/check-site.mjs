@@ -39,6 +39,10 @@ vm.runInNewContext(await fs.readFile(path.join(root,'content.js'),'utf8'),curren
 const live = current.window.ACUMELO;
 checkEducation(live);
 walk(live);
+for (const item of [...live.industries,...live.outcomes]) {
+  const field = {app:'development',design:'design',analytics:'analytics'}[item.id];
+  walk('assets/studio/'+(field ? 'field-'+field : 'industry-'+item.id)+'.svg');
+}
 for (const member of live.members) {
   const original = data.members.find(m => m.id === member.id);
   if (original) assert.equal(member.image,original.image);

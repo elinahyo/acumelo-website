@@ -21,12 +21,31 @@ export function checkEducation(data) {
     routes.add(item.id);
     assert(item.title.ko && item.title.en);
   }
+  const sectors = Array.from(data.industries, item => item.id).sort();
+  const outcomes = new Set(data.outcomes.map(item => item.id));
+  assert.equal(outcomes.size, data.outcomes.length);
+  for (const market of ['kr','uae']) {
+    assert.deepEqual(Array.from(data.outcomeOrder[market]).sort(),Array.from(outcomes).sort());
+    assert.deepEqual(Array.from(data.markets[market]).sort(),sectors,'Each market must list every industry once');
+  }
+  for (const sector of data.industries) {
+    assert(sector.customers.length && sector.customers.every(type=>['small','company','public'].includes(type)));
+    const courses = data.programs.filter(p => p.industryId === sector.id);
+    assert(courses.length > 0);
+    for (const lang of ['ko','en']) assert(sector.intro[lang] && sector.audience[lang] && sector.summary[lang]);
+  }
+  for (const id of outcomes) assert(data.programs.some(p => p.outcomeIds.includes(id)),id);
   for (const p of data.programs) {
+    assert(p.outcomeIds.length && p.outcomeIds.every(id => outcomes.has(id)),p.id);
+    if (p.tier) {
+      assert.equal(p.hours, {Starter:2,Standard:4,Premium:8}[p.tier]);
+      assert(data.industries.some(i=>i.id===p.industryId && i.customers.includes('small')));
+    }
     assert(data.industries.some(i=>i.id === p.industryId));
     assert(p.fieldIds.length && p.fieldIds.every(id=>fields.includes(id)));
     assert(p.courseIds.every(id=>data.courses.some(c=>c.id === id && p.fieldIds.includes(c.fieldId))));
     assert(p.instructorIds.every(id=>data.members.some(m=>m.id === id)));
-    assert(p.hours > 0 && p.sessions.length);
+    assert(p.hours > 0 && p.sessions.length && Number.isInteger(p.hours * 60 / p.sessions.length),p.id);
     for (const lang of ['ko','en']) {
       assert(p.goal[lang] && p.output[lang] && p.challenge[lang]);
       assert(p.sessions.every(s=>s.title[lang] && s.task[lang]));

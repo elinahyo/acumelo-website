@@ -356,17 +356,17 @@ window.ACUMELO = {
       "language": "언어 선택",
       "draft": "검토용 시안",
       "sidebarNote": "새로운 관점.\n더 넓은 가능성.",
-      "heroTop": "기업·기관·전문가 AI 실무교육",
+      "heroTop": "소상공인·기업·기관 AI 실무교육",
       "heroEyebrow": "배움에 창의적인 에너지를 더하다",
       "heroLineOne": "배우고,",
       "heroLineTwo": "만들다.",
       "heroSubline": "Human ideas. New possibilities.",
-      "heroDescription": "기업과 기관, 현업 전문가를 위한 AI 실무교육입니다. 현장 또는 실시간 온라인 실습을 통해 업무에 바로 쓸 수 있는 결과물을 만듭니다.",
+      "heroDescription": "소상공인과 기업·기관을 위한 AI 실무교육입니다. 매장 홍보영상부터 문서 자동화, 맞춤형 앱까지 직접 만들어 업무에 활용하세요.",
       "explore": "교육 분야 살펴보기",
       "scroll": "교육분야 보기",
       "coursesTitle": "네 가지 분야,\n새로운 가능성.",
       "coursesIntro": "해결하고 싶은 과제에서 시작하세요. 과정별 학습 내용과 만들어 볼 결과물을 확인할 수 있습니다.",
-      "curriculumNote": "여러 회차로 구성하는 교육의 모듈 예시입니다. 실제 범위·난이도·일정은 조직과 협의해 정합니다.",
+      "curriculumNote": "실습 구성 예시입니다. 단기 교육부터 팀 프로젝트까지 범위와 일정을 협의합니다.",
       "details": "과정 살펴보기",
       "collapse": "과정 접기",
       "topicsLabel": "이런 내용을 다룹니다",
@@ -386,9 +386,9 @@ window.ACUMELO = {
       "expertiseBody": "앱·게임 개발 전문성을 심화 교육에 담습니다. Unity와 Unreal Engine을 활용해 인터랙티브 AI, 실시간 콘텐츠와 디지털 휴먼을 탐구하며 서비스 개발의 기본기를 창의적인 경험으로 확장합니다.",
       "expertiseNote": "심화 주제는 참여자의 기술 경험과 프로젝트 목표에 맞춰 협의합니다.",
       "contactTitle": "다음 배움을\n함께 설계해 볼까요?",
-      "contactBody": "누가 배우고, 무엇을 만들고 싶은지 알려주세요.\n여러 회차의 현장 출강 또는 실시간 원격 교육을 논의합니다.",
+      "contactBody": "누가 배우고 무엇을 만들고 싶은지 알려주세요. 소상공인 단기 실습부터 기업·기관 팀 교육까지 현장 또는 실시간 온라인으로 진행합니다.",
       "contactNotice": "검토용 시안입니다. 작성한 내용은 전송·저장되지 않으며, 버튼으로 문의 문안을 만들고 복사할 수 있습니다.",
-      "formOrganization": "기관·회사명",
+      "formOrganization": "매장·회사·기관명",
       "orgPlaceholder": "소속 기관 또는 회사",
       "formTopic": "관심 교육분야",
       "formMessage": "교육에 대해 알려주세요 *",
@@ -699,7 +699,7 @@ window.ACUMELO = {
       "courseCurriculum": "단계별 커리큘럼",
       "coursePractice": "실습 예시",
       "courseFormat": "교육 구성 안내",
-      "courseFormatBody": "고객 현장 출강 또는 실시간 원격으로 진행하는 여러 회차의 교육을 설계합니다. 참여자의 경험과 목표에 따라 범위, 도구, 사전 준비와 프로젝트 깊이를 협의합니다. 아래 모듈은 확정 시간표가 아닌 과정 구성 예시입니다.",
+      "courseFormatBody": "현장 또는 실시간 온라인으로 진행합니다. 교육 시간과 실습 범위는 참여자의 경험과 목표에 맞춰 정합니다.",
       "courseEnquiry": "이 과정 문의하기",
       "courseOther": "다른 교육분야",
       "courseExtension": "게임 개발 경험을 인터랙티브 AI로.",
@@ -771,17 +771,17 @@ window.ACUMELO = {
       "language": "Language",
       "draft": "Design preview",
       "sidebarNote": "A new perspective.\nA new possibility.",
-      "heroTop": "AI TRAINING FOR PROFESSIONALS",
+      "heroTop": "AI TRAINING FOR BUSINESSES & TEAMS",
       "heroEyebrow": "LEARNING WITH CREATIVE ENERGY",
       "heroLineOne": "Learn AI.",
       "heroLineTwo": "Make it.",
       "heroSubline": "Human ideas. New possibilities.",
-      "heroDescription": "Build AI skills for your work. In live workshops online or on site, turn a challenge from your organisation into a tool, design or analysis you can use.",
+      "heroDescription": "Create promotional videos, automate reports or build an app in hands-on AI workshops for small businesses, companies and public organisations.",
       "explore": "Explore education",
       "scroll": "Explore education",
       "coursesTitle": "Four fields.\nNew possibilities.",
       "coursesIntro": "Choose a challenge. Explore the programme and what you could make.",
-      "curriculumNote": "Illustrative modules for a multi-session programme. We agree the scope, level and schedule with your organisation.",
+      "curriculumNote": "Explore sample activities for short workshops and team projects. Scope and timing are flexible.",
       "details": "Explore the course",
       "collapse": "Close course details",
       "topicsLabel": "WHAT WE EXPLORE",
@@ -801,9 +801,9 @@ window.ACUMELO = {
       "expertiseBody": "App and game development expertise shapes our advanced courses. With Unity and Unreal Engine, participants can explore interactive AI, real-time experiences and digital humans — building on the foundations of application development.",
       "expertiseNote": "Advanced topics are scoped around participants’ technical experience and project goals.",
       "contactTitle": "Let’s shape\nyour next programme.",
-      "contactBody": "Tell us who is learning and what they want to build.\nWe can discuss a series of sessions at your organisation or live online.",
+      "contactBody": "Tell us what you want to create. Choose a short workshop or a team programme, on site or live online.",
       "contactNotice": "This is a design preview. Your text is neither sent nor saved. Use the button to prepare and copy an enquiry draft.",
-      "formOrganization": "Organisation",
+      "formOrganization": "Business or organisation",
       "orgPlaceholder": "Your company or institution",
       "formTopic": "Education area",
       "formMessage": "Tell us about your course *",
@@ -1114,7 +1114,7 @@ window.ACUMELO = {
       "courseCurriculum": "Curriculum, step by step",
       "coursePractice": "Example exercise",
       "courseFormat": "A course shaped around your team",
-      "courseFormatBody": "Programmes are designed as a series of live sessions, delivered at your organisation or remotely. Scope, tools, prerequisites and project depth are agreed around participants’ experience and goals. The modules are examples, not a fixed timetable.",
+      "courseFormatBody": "Join on site or live online. Duration and scope depend on your experience and goals.",
       "courseEnquiry": "Enquire about this course",
       "courseOther": "Explore other areas",
       "courseExtension": "Interactive AI, powered by game development.",
@@ -1180,14 +1180,62 @@ window.ACUMELO = {
   "cases": [],
   "industries": [
     {
+      "id": "food",
+      "title": {
+        "ko": "외식·카페·식음료",
+        "en": "Food & Beverage"
+      },
+      "summary": {
+        "ko": "메뉴 홍보영상 · SNS 운영 · 재고 분석",
+        "en": "Menu videos, social posts and stock planning"
+      },
+      "audience": {
+        "ko": "카페·식당·베이커리·주점 운영자와 브랜드팀",
+        "en": "Cafés, restaurants, bakeries, bars and food brands"
+      },
+      "keywords": "라테 디저트 맛집 커피 신메뉴 빵 coffee dessert café restaurant",
+      "intro": {
+        "ko": "메뉴 사진으로 숏폼을 만들고, 게시 일정을 관리하며, 주문 이력으로 다음 발주를 준비합니다.",
+        "en": "Turn menu photos into clips, schedule posts and plan the next ingredient order."
+      },
+      "customers": [
+        "small",
+        "company"
+      ]
+    },
+    {
+      "id": "beauty",
+      "title": {
+        "ko": "뷰티·미용·웰니스",
+        "en": "Beauty & Wellness"
+      },
+      "summary": {
+        "ko": "스타일 릴스 · 예약 관리 · 재방문 분석",
+        "en": "Style reels, appointment management and repeat visits"
+      },
+      "audience": {
+        "ko": "헤어샵, 네일샵, 피부관리실, 에스테틱 운영자와 예약팀",
+        "en": "Hair, nail and skincare studios, spas and booking teams"
+      },
+      "keywords": "미용실 원장 헤어숍 네일아트 hair nail salon spa",
+      "intro": {
+        "ko": "고객 동의를 받은 작품 사진으로 스타일을 소개하고 예약과 재방문 기록을 관리합니다.",
+        "en": "Present styles using approved photos and manage bookings and repeat visits."
+      },
+      "customers": [
+        "small",
+        "company"
+      ]
+    },
+    {
       "id": "real-estate",
       "title": {
-        "ko": "부동산",
+        "ko": "부동산·분양",
         "en": "Real Estate"
       },
       "summary": {
-        "ko": "매물 홍보 · 고객관리 · 실거래가 분석",
-        "en": "Listing campaigns, client follow-up and sales data"
+        "ko": "매물 홍보영상 · 고객관리 · 시세 분석",
+        "en": "Listing films, leads and market trends"
       },
       "audience": {
         "ko": "공인중개사사무소, 중개법인, 분양대행사, 시행사, 부동산 마케팅·자산관리 기업",
@@ -1196,25 +1244,15 @@ window.ACUMELO = {
       "intro": {
         "ko": "매물 한 건을 홍보하고 문의 고객을 관리하는 과정에서 AI를 어디에 활용할 수 있을까요? 팀의 업무에 맞는 실습과 결과물을 살펴보세요.",
         "en": "Follow a listing from the first advertisement to client follow-up. Explore practical projects for your team."
-      }
-    },
-    {
-      "id": "architecture",
-      "title": {
-        "ko": "건축·인테리어",
-        "en": "Architecture & Interior"
       },
-      "summary": {
-        "ko": "공간 시각화 · 인테리어 제안서",
-        "en": "Spatial visualisation and design proposals"
-      },
-      "audience": {
-        "ko": "건축사무소, 인테리어 설계팀, 시공사, 공간 디자이너",
-        "en": "Architects, interior designers and fit-out contractors"
-      },
-      "intro": {
-        "ko": "공간 콘셉트를 의뢰인과 공유하고 자재비와 설계 변경 이력을 함께 관리하는 과정을 실습합니다.",
-        "en": "Explore how to present a space, compare material costs and track client revisions."
+      "keywords": "중개 분양 매물 공인중개사 developer property brokerage",
+      "customers": [
+        "small",
+        "company"
+      ],
+      "uaeSummary": {
+        "ko": "다국어 분양 영상 · 영업 문의 관리",
+        "en": "Multilingual property films and lead follow-up"
       }
     },
     {
@@ -1234,25 +1272,16 @@ window.ACUMELO = {
       "intro": {
         "ko": "가상 예약 자료와 승인된 안내문으로 접수부터 방문 안내까지 실습합니다. 실제 환자 정보나 진단 판단은 다루지 않습니다.",
         "en": "Use fictional bookings and approved guidance for front-desk projects. No patient records or clinical decisions are involved."
-      }
-    },
-    {
-      "id": "manufacturing",
-      "title": {
-        "ko": "제조업",
-        "en": "Manufacturing"
       },
-      "summary": {
-        "ko": "생산 데이터 분석 · 품질 보고서",
-        "en": "Production analysis and quality reports"
-      },
-      "audience": {
-        "ko": "제조기업 생산관리·품질·보전 담당자와 사내 개발팀",
-        "en": "Production planners, quality engineers, maintenance staff and developers"
-      },
-      "intro": {
-        "ko": "샘플 생산 기록과 승인된 작업표준서를 활용해 작업 인계, 품질 분석, 현장 문서 검색을 실습합니다.",
-        "en": "Use sample production logs and approved procedures to practise shift handovers, quality analysis and document search."
+      "keywords": "병원 의원 치과 한의원 동물병원 원무 피부과 clinic hospital dental veterinary",
+      "customers": [
+        "small",
+        "company",
+        "public"
+      ],
+      "uaeSummary": {
+        "ko": "다국어 방문 안내 · 예약 변경",
+        "en": "Multilingual visitor guides and booking changes"
       }
     },
     {
@@ -1272,6 +1301,170 @@ window.ACUMELO = {
       "intro": {
         "ko": "상품 등록에서 재고 보충과 반품까지, 판매 흐름을 따라 콘텐츠와 운영 도구를 만듭니다.",
         "en": "Follow products from catalogue entry to replenishment and returns, building storefront content and operational tools."
+      },
+      "keywords": "스마트스토어 꽃집 의류 반려동물 쇼핑몰 온라인 판매 shop retail florist online store",
+      "customers": [
+        "small",
+        "company"
+      ]
+    },
+    {
+      "id": "education",
+      "title": {
+        "ko": "학원·교육기관",
+        "en": "Education & Training"
+      },
+      "summary": {
+        "ko": "강좌 소개영상 · 상담 관리 · 운영 분석",
+        "en": "Course videos, enquiry routing and class operations"
+      },
+      "audience": {
+        "ko": "학원장, 교수진, 교육기관 홍보·행정팀과 사내 강사",
+        "en": "Academy owners, faculty, training providers and administrators"
+      },
+      "keywords": "입시 영어 예체능 대학 학교 원장 학부모 강사 연수 academy school university college tutor",
+      "intro": {
+        "ko": "실제 수업의 특징을 소개하고 설명회 접수부터 강의실 배정까지 운영 과정을 점검합니다.",
+        "en": "Highlight course activities and trace enquiries through classroom planning."
+      },
+      "customers": [
+        "small",
+        "company",
+        "public"
+      ]
+    },
+    {
+      "id": "fitness",
+      "title": {
+        "ko": "피트니스·스포츠",
+        "en": "Fitness & Sports"
+      },
+      "summary": {
+        "ko": "체험 수업 영상 · 회원관리 · 시간표 분석",
+        "en": "Trial class videos, member follow-up and timetable analysis"
+      },
+      "audience": {
+        "ko": "헬스장, 필라테스, PT 스튜디오와 스크린골프 운영팀",
+        "en": "Gyms, Pilates studios, personal trainers and indoor golf centres"
+      },
+      "keywords": "운동 요가 필라테스 골프 트레이너 gym PT golf yoga pilates",
+      "intro": {
+        "ko": "첫 수업에 필요한 정보를 영상으로 전달하고 체험 예약부터 시간표 조정까지 실습합니다.",
+        "en": "Show newcomers what to expect and connect trial bookings to timetable planning."
+      },
+      "customers": [
+        "small",
+        "company"
+      ]
+    },
+    {
+      "id": "hospitality",
+      "title": {
+        "ko": "숙박·관광·공간대여",
+        "en": "Hospitality & Tourism"
+      },
+      "summary": {
+        "ko": "객실 투어 · 다국어 안내 · 예약 분석",
+        "en": "Room tours, multilingual guest guides and booking analysis"
+      },
+      "audience": {
+        "ko": "호텔, 펜션, 리조트, 파티룸, 관광·공간 대여 사업자",
+        "en": "Hotels, guesthouses, resorts, tourism operators and venue hosts"
+      },
+      "keywords": "풀빌라 글램핑 스터디카페 여행 관광청 호텔 Airbnb hotel travel rental venue",
+      "intro": {
+        "ko": "객실과 공간을 영상으로 보여주고, 다국어 방문 안내부터 시즌별 예약 분석까지 연결합니다.",
+        "en": "Connect room tours with multilingual arrival instructions and seasonal booking analysis."
+      },
+      "customers": [
+        "small",
+        "company",
+        "public"
+      ],
+      "uaeSummary": {
+        "ko": "시즌 캠페인 · 다국어 컨시어지 안내",
+        "en": "Seasonal campaigns and multilingual guest services"
+      }
+    },
+    {
+      "id": "architecture",
+      "title": {
+        "ko": "건축·인테리어·시공",
+        "en": "Architecture & Construction"
+      },
+      "summary": {
+        "ko": "공간 시각화 · 시공 제안 · 변경 관리",
+        "en": "Visualisation, proposals and revisions"
+      },
+      "audience": {
+        "ko": "건축사무소, 인테리어 설계팀, 시공사, 공간 디자이너",
+        "en": "Architects, interior designers and fit-out contractors"
+      },
+      "intro": {
+        "ko": "공간 콘셉트를 의뢰인과 공유하고 자재비와 설계 변경 이력을 함께 관리하는 과정을 실습합니다.",
+        "en": "Explore how to present a space, compare material costs and track client revisions."
+      },
+      "keywords": "청소 이사 설비 건설사 인테리어 시공 renovation interior contractor",
+      "customers": [
+        "small",
+        "company",
+        "public"
+      ],
+      "uaeSummary": {
+        "ko": "설계안 시각화 · 현장 변경 보고",
+        "en": "Concept visuals and revision tracking"
+      }
+    },
+    {
+      "id": "automotive",
+      "title": {
+        "ko": "자동차·모빌리티",
+        "en": "Automotive & Mobility"
+      },
+      "summary": {
+        "ko": "차량 영상 · 정비 예약 · 옵션 시각화",
+        "en": "Vehicle films, service bookings and trim visualisation"
+      },
+      "audience": {
+        "ko": "중고차 딜러, 정비소, 디테일링·세차·랩핑 매장",
+        "en": "Vehicle dealers, service centres, detailing and wrap studios"
+      },
+      "keywords": "차량 매물 자동차 세차장 중고차 래핑 딜러 auto car dealer repair",
+      "intro": {
+        "ko": "차량 사진과 시공 기록을 홍보영상으로 만들고 예약·입고부터 출고까지 흐름을 점검합니다.",
+        "en": "Use vehicle photos and job records to connect promotions with booking and service operations."
+      },
+      "customers": [
+        "small",
+        "company"
+      ]
+    },
+    {
+      "id": "media",
+      "title": {
+        "ko": "광고·미디어·이벤트",
+        "en": "Advertising, Media & Events"
+      },
+      "summary": {
+        "ko": "광고영상 · 행사 콘텐츠 · 소재 승인",
+        "en": "Ad films, event content and approvals"
+      },
+      "audience": {
+        "ko": "광고대행사, 행사·전시 기획사, 브랜드 마케팅팀과 콘텐츠 스튜디오",
+        "en": "Ad agencies, exhibition and event organisers, brand teams and production studios"
+      },
+      "intro": {
+        "ko": "광고 브리프부터 소재 제작과 승인, 성과 해석까지 한 캠페인의 작업 과정을 실습합니다.",
+        "en": "Follow a campaign from the creative brief through production, approval and performance review."
+      },
+      "keywords": "PR event conference 전시 MICE 영상 광고대행사",
+      "customers": [
+        "small",
+        "company"
+      ],
+      "uaeSummary": {
+        "ko": "광고 콘셉트 영상 · 제작 승인",
+        "en": "Campaign concepts and production approvals"
       }
     },
     {
@@ -1291,44 +1484,116 @@ window.ACUMELO = {
       "intro": {
         "ko": "가상 의뢰 기록으로 자료 수집과 문서 비교, 검토 이관을 실습합니다. 최종 판단은 담당 전문가가 맡습니다.",
         "en": "Use fictional files for intake, document comparison and review workflows. Qualified professionals retain final judgement."
+      },
+      "keywords": "세무 법률 회계 노무 세무사 변호사 law tax accountant",
+      "customers": [
+        "small",
+        "company"
+      ]
+    },
+    {
+      "id": "manufacturing",
+      "title": {
+        "ko": "제조업",
+        "en": "Manufacturing"
+      },
+      "summary": {
+        "ko": "생산 데이터 분석 · 품질 보고서",
+        "en": "Production analysis and quality reports"
+      },
+      "audience": {
+        "ko": "제조기업 생산관리·품질·보전 담당자와 사내 개발팀",
+        "en": "Production planners, quality engineers, maintenance staff and developers"
+      },
+      "intro": {
+        "ko": "샘플 생산 기록과 승인된 작업표준서를 활용해 작업 인계, 품질 분석, 현장 문서 검색을 실습합니다.",
+        "en": "Use sample production logs and approved procedures to practise shift handovers, quality analysis and document search."
+      },
+      "keywords": "공장 품질 설비 생산 factory quality plant",
+      "customers": [
+        "company"
+      ]
+    },
+    {
+      "id": "finance",
+      "title": {
+        "ko": "금융·보험",
+        "en": "Finance & Insurance"
+      },
+      "summary": {
+        "ko": "시장 브리핑 · 문서 검토 · 리스크 지표",
+        "en": "Market briefs, document review and risk metrics"
+      },
+      "audience": {
+        "ko": "금융사, 보험사, 핀테크·자산운용사 리서치 및 준법 지원팀",
+        "en": "Banking, insurance, fintech and investment research teams"
+      },
+      "keywords": "금융 은행 증권 투자 보험 핀테크 bank fintech wealth insurance",
+      "intro": {
+        "ko": "공개 자료와 가상 업무 기록으로 출처를 검증하고 문서 검토와 보고 과정을 설계합니다.",
+        "en": "Practise source verification, review and reporting on public data and fictional records."
+      },
+      "customers": [
+        "company"
+      ],
+      "uaeSummary": {
+        "ko": "시장 브리핑 · 준법 검토 기록",
+        "en": "Market briefs and compliance reviews"
       }
     },
     {
-      "id": "media",
+      "id": "logistics",
       "title": {
-        "ko": "광고·미디어",
-        "en": "Advertising & Media"
+        "ko": "물류·무역·운송",
+        "en": "Logistics & Trade"
       },
       "summary": {
-        "ko": "광고 기획 · 영상 제작 · 성과 분석",
-        "en": "Campaign planning, video and analytics"
+        "ko": "해외 바이어 영상 · 선적 문서 · 운송 분석",
+        "en": "Buyer videos, freight documents and transit analysis"
       },
       "audience": {
-        "ko": "광고대행사, 브랜드 마케팅팀, 영상 제작사와 콘텐츠 스튜디오",
-        "en": "Agencies, brand teams, production companies and content studios"
+        "ko": "무역회사, 항공화물·해운사, 포워더와 물류 운영팀",
+        "en": "Trading firms, air cargo teams, carriers and freight forwarders"
       },
+      "keywords": "항공 항만 해운 포워딩 선하증권 통관 바이어 shipping air cargo port freight",
       "intro": {
-        "ko": "광고 브리프부터 소재 제작과 승인, 성과 해석까지 한 캠페인의 작업 과정을 실습합니다.",
-        "en": "Follow a campaign from the creative brief through production, approval and performance review."
+        "ko": "노선 소개와 바이어 안내에 필요한 콘텐츠를 만들고 선적 서류와 지연 기록을 대조합니다.",
+        "en": "Explain freight routes to buyers and cross-check shipment records and delays."
+      },
+      "customers": [
+        "company",
+        "public"
+      ],
+      "uaeSummary": {
+        "ko": "선적 문서 대조 · 바이어 회신",
+        "en": "Shipment checks and buyer communications"
       }
     },
     {
       "id": "public",
       "title": {
-        "ko": "교육·공공기관",
-        "en": "Education & Public Sector"
+        "ko": "정부·공공기관",
+        "en": "Government & Public Sector"
       },
       "summary": {
-        "ko": "임직원 교육 자료 · 행정 자동화",
-        "en": "Staff training materials and administration"
+        "ko": "공공 문서 · 민원 안내 · 직원 연수",
+        "en": "Public documents, citizen services and staff training"
       },
       "audience": {
-        "ko": "대학·교육기관의 교직원, 공공기관 행정·교육·정보화 담당자",
-        "en": "University staff, training administrators and public sector IT teams"
+        "ko": "정부 부처, 공공기관, 공기업의 행정·정보화·직원 연수 담당자",
+        "en": "Government, public agency and state enterprise administration, IT and staff development teams"
       },
       "intro": {
         "ko": "기관의 공개 자료와 가상 행정 기록을 활용해 직원 교육, 민원 안내, 사업 결과 보고를 실습합니다.",
         "en": "Use public documents and fictional records to design staff training, service guidance and programme reports."
+      },
+      "keywords": "정부 공기업 민원 국영기업 government agency GRE",
+      "customers": [
+        "public"
+      ],
+      "uaeSummary": {
+        "ko": "민원 분류 · 기관 규정 검색",
+        "en": "Public service enquiries and policy search"
       }
     }
   ],
@@ -1408,7 +1673,11 @@ window.ACUMELO = {
       "goal": {
         "ko": "검증된 매물 정보와 사진을 활용해 채널별 홍보물을 제작하고 게시 전 오류를 확인합니다.",
         "en": "Turn verified listing details and photos into a campaign and check the materials before publishing."
-      }
+      },
+      "outcomeIds": [
+        "video",
+        "design"
+      ]
     },
     {
       "id": "property-sales",
@@ -1485,7 +1754,10 @@ window.ACUMELO = {
       "goal": {
         "ko": "고객의 희망 조건을 정리하고 다음 연락과 주간 보고를 한 흐름으로 연결합니다.",
         "en": "Record buyer preferences and connect follow-up reminders to weekly reporting."
-      }
+      },
+      "outcomeIds": [
+        "crm"
+      ]
     },
     {
       "id": "property-analytics",
@@ -1562,7 +1834,10 @@ window.ACUMELO = {
       "goal": {
         "ko": "비교할 매물의 조건을 정하고 공개 거래 자료와 영업 데이터를 시각화합니다.",
         "en": "Define comparable properties and visualise transaction and sales data."
-      }
+      },
+      "outcomeIds": [
+        "analytics"
+      ]
     },
     {
       "id": "property-app",
@@ -1639,7 +1914,11 @@ window.ACUMELO = {
       "goal": {
         "ko": "공개 가능한 매물만 검색하고 답변의 출처를 제시하는 상담 서비스를 설계합니다.",
         "en": "Build a search assistant that cites its sources and only uses public listings."
-      }
+      },
+      "outcomeIds": [
+        "app",
+        "agent"
+      ]
     },
     {
       "id": "property-integrated",
@@ -1758,7 +2037,12 @@ window.ACUMELO = {
       "goal": {
         "ko": "샘플 매물 한 건으로 홍보 콘텐츠를 만들고, 문의 접수와 후속 연락을 자동화한 뒤 실거래 자료로 가격을 검토합니다.",
         "en": "Use one sample property to create a campaign, automate enquiry follow-up and check pricing against recorded sales."
-      }
+      },
+      "outcomeIds": [
+        "video",
+        "crm",
+        "analytics"
+      ]
     },
     {
       "id": "architecture-design",
@@ -1833,9 +2117,13 @@ window.ACUMELO = {
         "en": "How would two styles look in the same room?"
       },
       "goal": {
-        "ko": "평면의 제약을 유지하며 마감재와 조명에 따른 차이를 설명합니다.",
-        "en": "Show how finishes and lighting change a room while respecting its layout."
-      }
+        "ko": "평면의 제약을 유지하며 3D 공간 시안에서 마감재와 조명에 따른 차이를 설명합니다.",
+        "en": "Compare finishes and lighting in a 3D concept while respecting the floor plan."
+      },
+      "outcomeIds": [
+        "design",
+        "xr"
+      ]
     },
     {
       "id": "architecture-automation",
@@ -1912,7 +2200,10 @@ window.ACUMELO = {
       "goal": {
         "ko": "회의에서 나온 수정 사항을 도면 번호와 연결해 승인 과정을 추적합니다.",
         "en": "Link meeting notes to drawing versions and track sign-off."
-      }
+      },
+      "outcomeIds": [
+        "docs"
+      ]
     },
     {
       "id": "architecture-analytics",
@@ -1989,7 +2280,10 @@ window.ACUMELO = {
       "goal": {
         "ko": "수량과 단가의 영향을 분리해 대체 자재의 비용 차이를 계산합니다.",
         "en": "Separate price and quantity effects when comparing alternatives."
-      }
+      },
+      "outcomeIds": [
+        "analytics"
+      ]
     },
     {
       "id": "architecture-development",
@@ -2066,7 +2360,10 @@ window.ACUMELO = {
       "goal": {
         "ko": "공간별로 허용된 자재를 선택하고 요약표를 내보내는 웹앱을 만듭니다.",
         "en": "Build a room selector that exports a schedule of compatible finishes."
-      }
+      },
+      "outcomeIds": [
+        "app"
+      ]
     },
     {
       "id": "architecture-integrated",
@@ -2185,7 +2482,12 @@ window.ACUMELO = {
       "goal": {
         "ko": "소형 매장 리모델링을 가정해 두 설계안의 이미지와 비용을 제시하고 변경 승인을 기록합니다.",
         "en": "Present visual and cost options for a shop renovation and record the client’s decision."
-      }
+      },
+      "outcomeIds": [
+        "design",
+        "docs",
+        "analytics"
+      ]
     },
     {
       "id": "health-design",
@@ -2262,7 +2564,10 @@ window.ACUMELO = {
       "goal": {
         "ko": "방문자가 접수 순서와 이동 경로를 한눈에 확인할 수 있게 안내문을 재구성합니다.",
         "en": "Turn approved arrival instructions into an accessible visual guide."
-      }
+      },
+      "outcomeIds": [
+        "design"
+      ]
     },
     {
       "id": "health-automation",
@@ -2339,7 +2644,10 @@ window.ACUMELO = {
       "goal": {
         "ko": "가상의 예약 변경을 감지하고 직원 확인 후 발송할 안내 초안을 만듭니다.",
         "en": "Detect changes in fictional bookings and prepare staff-reviewed notices."
-      }
+      },
+      "outcomeIds": [
+        "crm"
+      ]
     },
     {
       "id": "health-analytics",
@@ -2416,7 +2724,10 @@ window.ACUMELO = {
       "goal": {
         "ko": "가상 접수 기록으로 시간대별 대기 분포와 창구 운영 대안을 비교합니다.",
         "en": "Compare queue patterns and desk coverage using fictional arrival logs."
-      }
+      },
+      "outcomeIds": [
+        "analytics"
+      ]
     },
     {
       "id": "health-development",
@@ -2493,7 +2804,11 @@ window.ACUMELO = {
       "goal": {
         "ko": "승인된 시설 안내만 검색하고 의료 질문은 직원에게 연결하는 시제품을 만듭니다.",
         "en": "Build a facility guide that refers medical questions to staff."
-      }
+      },
+      "outcomeIds": [
+        "app",
+        "agent"
+      ]
     },
     {
       "id": "health-integrated",
@@ -2612,7 +2927,12 @@ window.ACUMELO = {
       "goal": {
         "ko": "가상 외래 방문을 따라 예약 안내를 검토하고 혼잡 시간대에 맞는 접수 안내를 설계합니다.",
         "en": "Trace a fictional visit and design arrival guidance around peak reception times."
-      }
+      },
+      "outcomeIds": [
+        "design",
+        "crm",
+        "analytics"
+      ]
     },
     {
       "id": "manufacturing-design",
@@ -2689,7 +3009,10 @@ window.ACUMELO = {
       "goal": {
         "ko": "승인된 순서와 주의 문구를 보존해 한 장짜리 작업 안내를 제작합니다.",
         "en": "Create a one-page job aid preserving approved sequences and warnings."
-      }
+      },
+      "outcomeIds": [
+        "design"
+      ]
     },
     {
       "id": "manufacturing-automation",
@@ -2766,7 +3089,10 @@ window.ACUMELO = {
       "goal": {
         "ko": "교대 기록에서 미완료 작업을 정리해 다음 근무조의 확인 목록을 만듭니다.",
         "en": "Turn shift notes into a verified queue for the incoming team."
-      }
+      },
+      "outcomeIds": [
+        "docs"
+      ]
     },
     {
       "id": "manufacturing-analytics",
@@ -2843,7 +3169,10 @@ window.ACUMELO = {
       "goal": {
         "ko": "검사 수량을 반영해 불량률을 비교하고 원인 조사 후보를 정합니다.",
         "en": "Compare rates by inspection volume and shortlist issues for investigation."
-      }
+      },
+      "outcomeIds": [
+        "analytics"
+      ]
     },
     {
       "id": "manufacturing-development",
@@ -2920,7 +3249,11 @@ window.ACUMELO = {
       "goal": {
         "ko": "모델과 개정판을 구분해 승인 문서의 해당 페이지로 연결합니다.",
         "en": "Match equipment models to current approved manual pages."
-      }
+      },
+      "outcomeIds": [
+        "agent",
+        "app"
+      ]
     },
     {
       "id": "manufacturing-integrated",
@@ -3039,7 +3372,12 @@ window.ACUMELO = {
       "goal": {
         "ko": "샘플 로트의 주요 불량을 선별해 점검 카드와 다음 교대조 인수 목록에 반영합니다.",
         "en": "Translate recurring lot defects into inspection cards and shift handovers."
-      }
+      },
+      "outcomeIds": [
+        "docs",
+        "analytics",
+        "design"
+      ]
     },
     {
       "id": "retail-design",
@@ -3116,7 +3454,10 @@ window.ACUMELO = {
       "goal": {
         "ko": "상품 사양을 검증하고 구매자가 비교하기 쉬운 이미지와 설명을 제작합니다.",
         "en": "Verify specifications and pair product images with clear comparison copy."
-      }
+      },
+      "outcomeIds": [
+        "design"
+      ]
     },
     {
       "id": "retail-automation",
@@ -3193,7 +3534,10 @@ window.ACUMELO = {
       "goal": {
         "ko": "요청 사유와 주문 상태를 대조해 상담원이 검토할 답변을 준비합니다.",
         "en": "Match return reasons to order status and prepare replies for staff review."
-      }
+      },
+      "outcomeIds": [
+        "crm"
+      ]
     },
     {
       "id": "retail-analytics",
@@ -3270,7 +3614,10 @@ window.ACUMELO = {
       "goal": {
         "ko": "품절과 행사 효과를 구분해 발주 수량과 예측 오차를 함께 제시합니다.",
         "en": "Separate stockouts from promotion effects and report forecast errors alongside reorder estimates."
-      }
+      },
+      "outcomeIds": [
+        "analytics"
+      ]
     },
     {
       "id": "retail-development",
@@ -3347,7 +3694,11 @@ window.ACUMELO = {
       "goal": {
         "ko": "자연어 요청을 상품 필터로 변환하고 재고가 있는 옵션끼리 비교합니다.",
         "en": "Convert shopper requests to filters and compare available variants."
-      }
+      },
+      "outcomeIds": [
+        "app",
+        "agent"
+      ]
     },
     {
       "id": "retail-integrated",
@@ -3466,7 +3817,12 @@ window.ACUMELO = {
       "goal": {
         "ko": "신상품의 옵션을 소개하고 유사 상품 판매 이력으로 재고를 검토한 뒤 반품 대응을 설계합니다.",
         "en": "Present product variants, plan stock from comparable items and prepare for returns."
-      }
+      },
+      "outcomeIds": [
+        "design",
+        "crm",
+        "analytics"
+      ]
     },
     {
       "id": "professional-design",
@@ -3543,7 +3899,10 @@ window.ACUMELO = {
       "goal": {
         "ko": "전문가가 승인한 절차를 단계별 준비 목록과 시각 자료로 바꿉니다.",
         "en": "Turn approved procedures into a visual checklist clients can follow."
-      }
+      },
+      "outcomeIds": [
+        "design"
+      ]
     },
     {
       "id": "professional-automation",
@@ -3620,7 +3979,11 @@ window.ACUMELO = {
       "goal": {
         "ko": "직원이 확인한 내부 기한에 따라 자료 요청과 검토 알림을 연결합니다.",
         "en": "Route document requests and reminders using staff-confirmed internal dates."
-      }
+      },
+      "outcomeIds": [
+        "docs",
+        "crm"
+      ]
     },
     {
       "id": "professional-analytics",
@@ -3697,7 +4060,10 @@ window.ACUMELO = {
       "goal": {
         "ko": "가상 작업 일지에서 재작업과 대기 시간을 분리해 배정 대안을 비교합니다.",
         "en": "Compare staffing options by separating rework from idle time in fictional logs."
-      }
+      },
+      "outcomeIds": [
+        "analytics"
+      ]
     },
     {
       "id": "professional-development",
@@ -3774,7 +4140,11 @@ window.ACUMELO = {
       "goal": {
         "ko": "가상 계약서의 변경 문구와 원문 위치를 제시해 전문가 검토를 지원합니다.",
         "en": "Show edits and source locations in fictional agreements for professional review."
-      }
+      },
+      "outcomeIds": [
+        "agent",
+        "app"
+      ]
     },
     {
       "id": "professional-integrated",
@@ -3893,7 +4263,12 @@ window.ACUMELO = {
       "goal": {
         "ko": "가상 의뢰를 접수하고 자료 누락을 확인한 뒤 검토가 지연된 구간을 분석합니다.",
         "en": "Trace a mock engagement through intake, missing documents and review delays."
-      }
+      },
+      "outcomeIds": [
+        "design",
+        "docs",
+        "analytics"
+      ]
     },
     {
       "id": "media-design",
@@ -3970,7 +4345,11 @@ window.ACUMELO = {
       "goal": {
         "ko": "가상 브랜드의 제품 특징을 세 장면으로 압축하고 두 가지 도입부를 편집합니다.",
         "en": "Translate a fictional product brief into three scenes and edit two openings."
-      }
+      },
+      "outcomeIds": [
+        "video",
+        "design"
+      ]
     },
     {
       "id": "media-automation",
@@ -4047,7 +4426,10 @@ window.ACUMELO = {
       "goal": {
         "ko": "소재별 권리 만료일과 승인 상태를 대조해 배포 후보를 구분합니다.",
         "en": "Check usage windows and approvals before assembling the release list."
-      }
+      },
+      "outcomeIds": [
+        "docs"
+      ]
     },
     {
       "id": "media-analytics",
@@ -4124,7 +4506,10 @@ window.ACUMELO = {
       "goal": {
         "ko": "노출에서 구매까지 지표를 비교해 다음 광고 실험의 가설을 세웁니다.",
         "en": "Compare impressions through purchases and formulate the next creative test."
-      }
+      },
+      "outcomeIds": [
+        "analytics"
+      ]
     },
     {
       "id": "media-development",
@@ -4201,7 +4586,11 @@ window.ACUMELO = {
       "goal": {
         "ko": "이용 허가된 영상의 자막과 장면 설명을 검색해 해당 위치에서 재생합니다.",
         "en": "Index licensed clips by caption and description and play from matching timestamps."
-      }
+      },
+      "outcomeIds": [
+        "agent",
+        "app"
+      ]
     },
     {
       "id": "media-integrated",
@@ -4320,7 +4709,12 @@ window.ACUMELO = {
       "goal": {
         "ko": "가상 브랜드의 영상 두 편을 검수하고 예시 성과 데이터로 후속 편집 방향을 정합니다.",
         "en": "Review two fictional brand edits and plan a follow-up cut using sample performance data."
-      }
+      },
+      "outcomeIds": [
+        "video",
+        "docs",
+        "analytics"
+      ]
     },
     {
       "id": "public-design",
@@ -4397,7 +4791,10 @@ window.ACUMELO = {
       "goal": {
         "ko": "기관 지침에서 업무 판단 기준을 뽑아 직원이 직접 연습할 활동을 설계합니다.",
         "en": "Turn policy criteria into a scenario-based activity for staff."
-      }
+      },
+      "outcomeIds": [
+        "design"
+      ]
     },
     {
       "id": "public-automation",
@@ -4474,7 +4871,10 @@ window.ACUMELO = {
       "goal": {
         "ko": "가상 요청을 담당 부서로 나누고 개인 식별 정보 없는 보고 초안을 작성합니다.",
         "en": "Route fictional requests and draft a status report without identifying information."
-      }
+      },
+      "outcomeIds": [
+        "docs"
+      ]
     },
     {
       "id": "public-analytics",
@@ -4551,7 +4951,10 @@ window.ACUMELO = {
       "goal": {
         "ko": "참여율과 설문 응답 편향을 함께 살피고 다음 연수의 개선 과제를 정합니다.",
         "en": "Examine participation and survey bias to inform the next staff workshop."
-      }
+      },
+      "outcomeIds": [
+        "analytics"
+      ]
     },
     {
       "id": "public-development",
@@ -4628,7 +5031,11 @@ window.ACUMELO = {
       "goal": {
         "ko": "공개 규정의 시행 시점과 조항을 검색하고 근거가 부족하면 담당 부서를 안내합니다.",
         "en": "Find applicable public clauses by date and refer uncertain requests to the responsible office."
-      }
+      },
+      "outcomeIds": [
+        "agent",
+        "app"
+      ]
     },
     {
       "id": "public-integrated",
@@ -4747,7 +5154,6042 @@ window.ACUMELO = {
       "goal": {
         "ko": "한 회차의 직원 연수를 가정해 교안과 접수 흐름을 만들고 설문 결과를 검토합니다.",
         "en": "Plan a staff workshop, prepare materials and registration, then evaluate sample feedback."
+      },
+      "outcomeIds": [
+        "design",
+        "docs",
+        "analytics"
+      ]
+    },
+    {
+      "id": "food-design",
+      "industryId": "food",
+      "fieldIds": [
+        "design"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "신메뉴 홍보영상 제작",
+        "en": "Menu Launch Videos"
+      },
+      "audience": {
+        "ko": "콘텐츠 기획·홍보 담당자",
+        "en": "Communications and creative teams"
+      },
+      "output": {
+        "ko": "메뉴 릴스와 썸네일",
+        "en": "Menu reel and thumbnail"
+      },
+      "tools": "ChatGPT · Canva · CapCut",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본 검토",
+            "en": "Source review"
+          },
+          "task": {
+            "ko": "메뉴 원본과 실제 제공량 대조",
+            "en": "Check portions against real servings"
+          }
+        },
+        {
+          "title": {
+            "ko": "장면 구성",
+            "en": "Creative direction"
+          },
+          "task": {
+            "ko": "대표 메뉴와 가격이 보이는 세로 콘티 구성",
+            "en": "Storyboard a vertical menu and price reveal"
+          }
+        },
+        {
+          "title": {
+            "ko": "시안 제작",
+            "en": "Production"
+          },
+          "task": {
+            "ko": "원본의 재료를 유지하며 카메라 이동 효과 편집",
+            "en": "Edit a camera move without altering ingredients"
+          }
+        },
+        {
+          "title": {
+            "ko": "공개 전 검수",
+            "en": "Final checks"
+          },
+          "task": {
+            "ko": "무음으로 재생해 가격과 주문 안내 확인",
+            "en": "Check prices and ordering instructions with sound off"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "음식 사진으로 식감을 보여주려면?",
+        "en": "How can a photo convey texture?"
+      },
+      "goal": {
+        "ko": "실제 음식의 양과 재료를 그대로 살려 주문 방법이 담긴 세로형 영상을 만듭니다.",
+        "en": "Storyboard a vertical menu and price reveal. Check prices and ordering instructions with sound off."
+      },
+      "outcomeIds": [
+        "video",
+        "design"
+      ]
+    },
+    {
+      "id": "food-automation",
+      "industryId": "food",
+      "fieldIds": [
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "매장 SNS 게시 준비 자동화",
+        "en": "Social Campaign Scheduling"
+      },
+      "audience": {
+        "ko": "고객지원·운영 담당자",
+        "en": "Service and operations teams"
+      },
+      "output": {
+        "ko": "승인형 SNS 게시 캘린더",
+        "en": "Social calendar with approval queue"
+      },
+      "tools": "ChatGPT · Google Sheets · Make",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "입력 설계",
+            "en": "Input design"
+          },
+          "task": {
+            "ko": "영업일과 품절 메뉴 입력",
+            "en": "Record opening days and sold-out dishes"
+          }
+        },
+        {
+          "title": {
+            "ko": "요청 분류",
+            "en": "Triage"
+          },
+          "task": {
+            "ko": "메뉴표에서 채널별 문구 생성",
+            "en": "Generate channel copy from menu data"
+          }
+        },
+        {
+          "title": {
+            "ko": "업무 연결",
+            "en": "Workflow"
+          },
+          "task": {
+            "ko": "승인된 게시물만 예약 목록에 등록",
+            "en": "Queue approved posts only"
+          }
+        },
+        {
+          "title": {
+            "ko": "예외 검토",
+            "en": "Exception checks"
+          },
+          "task": {
+            "ko": "휴무일과 가격 변경 상황 시험",
+            "en": "Test closures and price changes"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "매주 행사 게시물을 다시 쓰고 있나요?",
+        "en": "Rewriting weekly specials?"
+      },
+      "goal": {
+        "ko": "영업일과 메뉴 재고를 기준으로 게시 문구를 만들고 승인 일정을 연결합니다.",
+        "en": "Generate channel copy from menu data. Test closures and price changes."
+      },
+      "outcomeIds": [
+        "social"
+      ]
+    },
+    {
+      "id": "food-analytics",
+      "industryId": "food",
+      "fieldIds": [
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "판매량과 식재료 소진 분석",
+        "en": "Ingredient Demand Analysis"
+      },
+      "audience": {
+        "ko": "기획·데이터 분석 담당자",
+        "en": "Planners and analysts"
+      },
+      "output": {
+        "ko": "요일별 소진량과 발주 검토표",
+        "en": "Ingredient usage and order sheet"
+      },
+      "tools": "Excel · Power BI · Copilot",
+      "level": {
+        "ko": "중급",
+        "en": "Intermediate"
+      },
+      "hours": 16,
+      "sessions": [
+        {
+          "title": {
+            "ko": "자료 정제",
+            "en": "Data preparation"
+          },
+          "task": {
+            "ko": "POS 주문과 취소 구분",
+            "en": "Separate orders and cancellations"
+          }
+        },
+        {
+          "title": {
+            "ko": "지표 설정",
+            "en": "Metrics"
+          },
+          "task": {
+            "ko": "메뉴별 레시피와 판매량 연결",
+            "en": "Join recipes to sales volumes"
+          }
+        },
+        {
+          "title": {
+            "ko": "비교 분석",
+            "en": "Comparison"
+          },
+          "task": {
+            "ko": "요일별 소진량과 폐기량 비교",
+            "en": "Compare daily usage and waste"
+          }
+        },
+        {
+          "title": {
+            "ko": "결과 검토",
+            "en": "Interpretation"
+          },
+          "task": {
+            "ko": "납품 주기를 반영한 발주량 점검",
+            "en": "Review orders against lead times"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "발주량을 어떻게 조정할까요?",
+        "en": "How much stock should you order?"
+      },
+      "goal": {
+        "ko": "판매 이력으로 재료별 소진량을 계산하고 다음 발주에 필요한 수량을 검토합니다.",
+        "en": "Join recipes to sales volumes. Review orders against lead times."
+      },
+      "outcomeIds": [
+        "analytics"
+      ]
+    },
+    {
+      "id": "food-development",
+      "industryId": "food",
+      "fieldIds": [
+        "development"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "다국어 메뉴 웹앱 개발",
+        "en": "Multilingual Menu App"
+      },
+      "audience": {
+        "ko": "서비스 기획자·개발자",
+        "en": "Product teams and developers"
+      },
+      "output": {
+        "ko": "QR 메뉴 웹앱 시제품",
+        "en": "QR menu prototype"
+      },
+      "tools": "JavaScript · SQL · GitHub Copilot",
+      "level": {
+        "ko": "중급~고급",
+        "en": "Intermediate to advanced"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "데이터 설계",
+            "en": "Data model"
+          },
+          "task": {
+            "ko": "메뉴별 원재료와 가격 정의",
+            "en": "Model prices and ingredients"
+          }
+        },
+        {
+          "title": {
+            "ko": "핵심 기능",
+            "en": "Core feature"
+          },
+          "task": {
+            "ko": "언어별 승인 문구와 사진 표시",
+            "en": "Show approved translations and photos"
+          }
+        },
+        {
+          "title": {
+            "ko": "화면 연결",
+            "en": "Interface"
+          },
+          "task": {
+            "ko": "품절 표시와 QR 접속 연결",
+            "en": "Connect QR access and availability"
+          }
+        },
+        {
+          "title": {
+            "ko": "기능 검증",
+            "en": "Validation"
+          },
+          "task": {
+            "ko": "알레르기 정보 누락 시 직원 안내로 전환",
+            "en": "Refer missing allergen details to staff"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "관광객에게 메뉴를 설명하려면?",
+        "en": "How can visitors explore your menu?"
+      },
+      "goal": {
+        "ko": "여행객이 휴대전화로 가격과 원재료를 확인할 수 있는 메뉴판을 만듭니다.",
+        "en": "Show approved translations and photos. Refer missing allergen details to staff."
+      },
+      "outcomeIds": [
+        "app"
+      ]
+    },
+    {
+      "id": "food-integrated",
+      "industryId": "food",
+      "fieldIds": [
+        "design",
+        "automation",
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "신메뉴 출시 통합 실무",
+        "en": "Menu Launch Studio"
+      },
+      "audience": {
+        "ko": "기획·운영·홍보 협업팀",
+        "en": "Planning, operations and communications teams"
+      },
+      "output": {
+        "ko": "메뉴 영상, 게시 일정, 판매 현황판",
+        "en": "Menu film, social calendar and sales dashboard"
+      },
+      "tools": "Canva · ChatGPT · Make · Excel",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본 검토",
+            "en": "Source review"
+          },
+          "task": {
+            "ko": "메뉴 원본과 실제 제공량 대조",
+            "en": "Check portions against real servings"
+          }
+        },
+        {
+          "title": {
+            "ko": "장면 구성",
+            "en": "Creative direction"
+          },
+          "task": {
+            "ko": "대표 메뉴와 가격이 보이는 세로 콘티 구성",
+            "en": "Storyboard a vertical menu and price reveal"
+          }
+        },
+        {
+          "title": {
+            "ko": "시안 제작",
+            "en": "Production"
+          },
+          "task": {
+            "ko": "원본의 재료를 유지하며 카메라 이동 효과 편집",
+            "en": "Edit a camera move without altering ingredients"
+          }
+        },
+        {
+          "title": {
+            "ko": "요청 분류",
+            "en": "Triage"
+          },
+          "task": {
+            "ko": "메뉴표에서 채널별 문구 생성",
+            "en": "Generate channel copy from menu data"
+          }
+        },
+        {
+          "title": {
+            "ko": "업무 연결",
+            "en": "Workflow"
+          },
+          "task": {
+            "ko": "승인된 게시물만 예약 목록에 등록",
+            "en": "Queue approved posts only"
+          }
+        },
+        {
+          "title": {
+            "ko": "지표 설정",
+            "en": "Metrics"
+          },
+          "task": {
+            "ko": "메뉴별 레시피와 판매량 연결",
+            "en": "Join recipes to sales volumes"
+          }
+        },
+        {
+          "title": {
+            "ko": "비교 분석",
+            "en": "Comparison"
+          },
+          "task": {
+            "ko": "요일별 소진량과 폐기량 비교",
+            "en": "Compare daily usage and waste"
+          }
+        },
+        {
+          "title": {
+            "ko": "시연과 결과 보고",
+            "en": "Demonstration and handover"
+          },
+          "task": {
+            "ko": "팀 결과물을 시연하고 활용 조건과 남은 과제를 한 장으로 정리합니다.",
+            "en": "Demonstrate the work and summarise its use and open questions on one page."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "출시 이후 판매 추이를 보려면?",
+        "en": "What happens after launch?"
+      },
+      "goal": {
+        "ko": "메뉴 사진으로 숏폼을 만들고, 게시 일정을 관리하며, 주문 이력으로 다음 발주를 준비합니다.",
+        "en": "Turn menu photos into clips, schedule posts and plan the next ingredient order."
+      },
+      "outcomeIds": [
+        "video",
+        "social",
+        "analytics"
+      ]
+    },
+    {
+      "id": "beauty-design",
+      "industryId": "beauty",
+      "fieldIds": [
+        "design"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "스타일 포트폴리오 릴스",
+        "en": "Style Portfolio Reels"
+      },
+      "audience": {
+        "ko": "콘텐츠 기획·홍보 담당자",
+        "en": "Communications and creative teams"
+      },
+      "output": {
+        "ko": "시즌 스타일 릴스와 가격 카드",
+        "en": "Seasonal reel and price card"
+      },
+      "tools": "ChatGPT · Canva · CapCut",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본 검토",
+            "en": "Source review"
+          },
+          "task": {
+            "ko": "촬영·게시 동의 범위와 식별 요소 확인",
+            "en": "Review release scope and identifying details"
+          }
+        },
+        {
+          "title": {
+            "ko": "장면 구성",
+            "en": "Creative direction"
+          },
+          "task": {
+            "ko": "작품 중심으로 화면을 자르고 색상 대조",
+            "en": "Crop to the work and check colour accuracy"
+          }
+        },
+        {
+          "title": {
+            "ko": "시안 제작",
+            "en": "Production"
+          },
+          "task": {
+            "ko": "서비스별 전환과 예상 시간을 자막 처리",
+            "en": "Add transitions and service duration captions"
+          }
+        },
+        {
+          "title": {
+            "ko": "공개 전 검수",
+            "en": "Final checks"
+          },
+          "task": {
+            "ko": "과장된 보정과 예약 조건 누락 점검",
+            "en": "Check for misleading edits and missing terms"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "고객 얼굴 없이 스타일을 소개하려면?",
+        "en": "How can you show a style without showing faces?"
+      },
+      "goal": {
+        "ko": "얼굴 노출을 최소화하면서 서비스별 스타일과 소요 시간을 보여줍니다.",
+        "en": "Crop to the work and check colour accuracy. Check for misleading edits and missing terms."
+      },
+      "outcomeIds": [
+        "video",
+        "design"
+      ]
+    },
+    {
+      "id": "beauty-automation",
+      "industryId": "beauty",
+      "fieldIds": [
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "예약 변경·재방문 알림",
+        "en": "Booking and Return Reminders"
+      },
+      "audience": {
+        "ko": "고객지원·운영 담당자",
+        "en": "Service and operations teams"
+      },
+      "output": {
+        "ko": "예약 변경 대장과 알림 초안",
+        "en": "Booking change log and reminder drafts"
+      },
+      "tools": "ChatGPT · Google Sheets · Make",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "입력 설계",
+            "en": "Input design"
+          },
+          "task": {
+            "ko": "가상 예약의 시간과 담당자 등록",
+            "en": "Enter sample slots and staff"
+          }
+        },
+        {
+          "title": {
+            "ko": "요청 분류",
+            "en": "Triage"
+          },
+          "task": {
+            "ko": "취소와 변경 요청 분류",
+            "en": "Classify cancellations and changes"
+          }
+        },
+        {
+          "title": {
+            "ko": "업무 연결",
+            "en": "Workflow"
+          },
+          "task": {
+            "ko": "동의 범위별 안내 초안 작성",
+            "en": "Draft notices based on consent"
+          }
+        },
+        {
+          "title": {
+            "ko": "예외 검토",
+            "en": "Exception checks"
+          },
+          "task": {
+            "ko": "중복 발송과 수신 거부 조건 시험",
+            "en": "Test duplicates and opt-outs"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "예약 변경을 놓치고 있나요?",
+        "en": "Missing appointment changes?"
+      },
+      "goal": {
+        "ko": "예약 변경과 취소 내역을 반영해 중복 안내를 줄이는 흐름을 만듭니다.",
+        "en": "Classify cancellations and changes. Test duplicates and opt-outs."
+      },
+      "outcomeIds": [
+        "crm"
+      ]
+    },
+    {
+      "id": "beauty-analytics",
+      "industryId": "beauty",
+      "fieldIds": [
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "서비스별 재방문 분석",
+        "en": "Repeat Visit Analysis"
+      },
+      "audience": {
+        "ko": "기획·데이터 분석 담당자",
+        "en": "Planners and analysts"
+      },
+      "output": {
+        "ko": "서비스별 재방문 주기표",
+        "en": "Return interval dashboard"
+      },
+      "tools": "Excel · Power BI · Copilot",
+      "level": {
+        "ko": "중급",
+        "en": "Intermediate"
+      },
+      "hours": 16,
+      "sessions": [
+        {
+          "title": {
+            "ko": "자료 정제",
+            "en": "Data preparation"
+          },
+          "task": {
+            "ko": "가상 고객 ID로 예약 이력 구성",
+            "en": "Build visits using mock IDs"
+          }
+        },
+        {
+          "title": {
+            "ko": "지표 설정",
+            "en": "Metrics"
+          },
+          "task": {
+            "ko": "신규와 재방문 기준 설정",
+            "en": "Define first and repeat visits"
+          }
+        },
+        {
+          "title": {
+            "ko": "비교 분석",
+            "en": "Comparison"
+          },
+          "task": {
+            "ko": "서비스별 재방문 간격 비교",
+            "en": "Compare intervals by service"
+          }
+        },
+        {
+          "title": {
+            "ko": "결과 검토",
+            "en": "Interpretation"
+          },
+          "task": {
+            "ko": "소규모 표본과 누락 이력 표시",
+            "en": "Flag small samples and missing visits"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "어떤 서비스의 재방문이 많을까요?",
+        "en": "Which services generate repeat visits?"
+      },
+      "goal": {
+        "ko": "가상 방문 기록에서 서비스별 재방문 주기를 비교합니다.",
+        "en": "Define first and repeat visits. Flag small samples and missing visits."
+      },
+      "outcomeIds": [
+        "analytics"
+      ]
+    },
+    {
+      "id": "beauty-development",
+      "industryId": "beauty",
+      "fieldIds": [
+        "development"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "스타일 상담 웹 도구 개발",
+        "en": "Style Consultation App"
+      },
+      "audience": {
+        "ko": "서비스 기획자·개발자",
+        "en": "Product teams and developers"
+      },
+      "output": {
+        "ko": "스타일 선택과 상담 요청 웹앱",
+        "en": "Visual consultation form"
+      },
+      "tools": "JavaScript · SQL · GitHub Copilot",
+      "level": {
+        "ko": "중급~고급",
+        "en": "Intermediate to advanced"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "데이터 설계",
+            "en": "Data model"
+          },
+          "task": {
+            "ko": "승인된 작품에 스타일 태그 부여",
+            "en": "Tag approved portfolio images"
+          }
+        },
+        {
+          "title": {
+            "ko": "핵심 기능",
+            "en": "Core feature"
+          },
+          "task": {
+            "ko": "기장과 색상 선택 화면 구현",
+            "en": "Build length and colour selectors"
+          }
+        },
+        {
+          "title": {
+            "ko": "화면 연결",
+            "en": "Interface"
+          },
+          "task": {
+            "ko": "선택 내용을 상담 카드로 변환",
+            "en": "Convert choices into a consultation card"
+          }
+        },
+        {
+          "title": {
+            "ko": "기능 검증",
+            "en": "Validation"
+          },
+          "task": {
+            "ko": "저장 전 동의와 삭제 절차 시험",
+            "en": "Test consent and deletion"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "고객의 선호 스타일을 정리하려면?",
+        "en": "How can clients share preferences?"
+      },
+      "goal": {
+        "ko": "고객이 선택한 작품과 희망 조건을 상담 전 한 장으로 정리합니다.",
+        "en": "Build length and colour selectors. Test consent and deletion."
+      },
+      "outcomeIds": [
+        "app"
+      ]
+    },
+    {
+      "id": "beauty-integrated",
+      "industryId": "beauty",
+      "fieldIds": [
+        "design",
+        "automation",
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "시즌 프로모션과 예약 관리",
+        "en": "Seasonal Salon Campaign"
+      },
+      "audience": {
+        "ko": "기획·운영·홍보 협업팀",
+        "en": "Planning, operations and communications teams"
+      },
+      "output": {
+        "ko": "스타일 영상, 예약 알림, 재방문 분석표",
+        "en": "Style video, reminders and return analysis"
+      },
+      "tools": "Canva · ChatGPT · Make · Excel",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본 검토",
+            "en": "Source review"
+          },
+          "task": {
+            "ko": "촬영·게시 동의 범위와 식별 요소 확인",
+            "en": "Review release scope and identifying details"
+          }
+        },
+        {
+          "title": {
+            "ko": "장면 구성",
+            "en": "Creative direction"
+          },
+          "task": {
+            "ko": "작품 중심으로 화면을 자르고 색상 대조",
+            "en": "Crop to the work and check colour accuracy"
+          }
+        },
+        {
+          "title": {
+            "ko": "시안 제작",
+            "en": "Production"
+          },
+          "task": {
+            "ko": "서비스별 전환과 예상 시간을 자막 처리",
+            "en": "Add transitions and service duration captions"
+          }
+        },
+        {
+          "title": {
+            "ko": "요청 분류",
+            "en": "Triage"
+          },
+          "task": {
+            "ko": "취소와 변경 요청 분류",
+            "en": "Classify cancellations and changes"
+          }
+        },
+        {
+          "title": {
+            "ko": "업무 연결",
+            "en": "Workflow"
+          },
+          "task": {
+            "ko": "동의 범위별 안내 초안 작성",
+            "en": "Draft notices based on consent"
+          }
+        },
+        {
+          "title": {
+            "ko": "지표 설정",
+            "en": "Metrics"
+          },
+          "task": {
+            "ko": "신규와 재방문 기준 설정",
+            "en": "Define first and repeat visits"
+          }
+        },
+        {
+          "title": {
+            "ko": "비교 분석",
+            "en": "Comparison"
+          },
+          "task": {
+            "ko": "서비스별 재방문 간격 비교",
+            "en": "Compare intervals by service"
+          }
+        },
+        {
+          "title": {
+            "ko": "시연과 결과 보고",
+            "en": "Demonstration and handover"
+          },
+          "task": {
+            "ko": "팀 결과물을 시연하고 활용 조건과 남은 과제를 한 장으로 정리합니다.",
+            "en": "Demonstrate the work and summarise its use and open questions on one page."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "이벤트에서 재방문까지 어떻게 관리할까요?",
+        "en": "How can seasonal offers lead to return visits?"
+      },
+      "goal": {
+        "ko": "고객 동의를 받은 작품 사진으로 스타일을 소개하고 예약과 재방문 기록을 관리합니다.",
+        "en": "Present styles using approved photos and manage bookings and repeat visits."
+      },
+      "outcomeIds": [
+        "video",
+        "crm",
+        "analytics"
+      ]
+    },
+    {
+      "id": "education-design",
+      "industryId": "education",
+      "fieldIds": [
+        "design"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "강좌 소개·설명회 콘텐츠",
+        "en": "Course Preview Videos"
+      },
+      "audience": {
+        "ko": "콘텐츠 기획·홍보 담당자",
+        "en": "Communications and creative teams"
+      },
+      "output": {
+        "ko": "강좌 소개영상과 설명회 카드",
+        "en": "Course trailer and open day card"
+      },
+      "tools": "ChatGPT · Canva · CapCut",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본 검토",
+            "en": "Source review"
+          },
+          "task": {
+            "ko": "승인된 교안과 강좌 일정 검토",
+            "en": "Review authorised material and dates"
+          }
+        },
+        {
+          "title": {
+            "ko": "장면 구성",
+            "en": "Creative direction"
+          },
+          "task": {
+            "ko": "수업 목표와 활동을 장면으로 연결",
+            "en": "Map learning goals to scenes"
+          }
+        },
+        {
+          "title": {
+            "ko": "시안 제작",
+            "en": "Production"
+          },
+          "task": {
+            "ko": "학생 개인정보 없이 예시 화면 편집",
+            "en": "Edit examples without learner identifiers"
+          }
+        },
+        {
+          "title": {
+            "ko": "공개 전 검수",
+            "en": "Final checks"
+          },
+          "task": {
+            "ko": "입시 실적·인용 근거와 문의처 대조",
+            "en": "Verify claims, quotations and contact details"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "강의 특징을 짧게 보여주려면?",
+        "en": "How can you preview a course quickly?"
+      },
+      "goal": {
+        "ko": "교육 목표와 실습 화면을 연결해 설명회에서 사용할 소개영상을 만듭니다.",
+        "en": "Map learning goals to scenes. Verify claims, quotations and contact details."
+      },
+      "outcomeIds": [
+        "video",
+        "design"
+      ]
+    },
+    {
+      "id": "education-automation",
+      "industryId": "education",
+      "fieldIds": [
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "교육 상담 접수 자동화",
+        "en": "Training Enquiry Routing"
+      },
+      "audience": {
+        "ko": "고객지원·운영 담당자",
+        "en": "Service and operations teams"
+      },
+      "output": {
+        "ko": "상담 접수표와 답변 초안",
+        "en": "Enquiry tracker and response drafts"
+      },
+      "tools": "ChatGPT · Google Sheets · Make",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "입력 설계",
+            "en": "Input design"
+          },
+          "task": {
+            "ko": "상담 양식에서 필수 정보만 선별",
+            "en": "Minimise enquiry form fields"
+          }
+        },
+        {
+          "title": {
+            "ko": "요청 분류",
+            "en": "Triage"
+          },
+          "task": {
+            "ko": "과목과 희망 시간대별로 분류",
+            "en": "Group by subject and time slot"
+          }
+        },
+        {
+          "title": {
+            "ko": "업무 연결",
+            "en": "Workflow"
+          },
+          "task": {
+            "ko": "잔여 좌석 확인 후 답변 초안 작성",
+            "en": "Draft replies after checking availability"
+          }
+        },
+        {
+          "title": {
+            "ko": "예외 검토",
+            "en": "Exception checks"
+          },
+          "task": {
+            "ko": "미성년자 정보와 중복 요청 처리 점검",
+            "en": "Check treatment of minors’ data and duplicates"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "반복되는 강좌 문의를 분류하려면?",
+        "en": "How can course enquiries be routed?"
+      },
+      "goal": {
+        "ko": "강좌 문의를 과목과 시간대로 분류해 상담자가 검토할 답변을 작성합니다.",
+        "en": "Group by subject and time slot. Check treatment of minors’ data and duplicates."
+      },
+      "outcomeIds": [
+        "crm"
+      ]
+    },
+    {
+      "id": "education-analytics",
+      "industryId": "education",
+      "fieldIds": [
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "강좌 운영과 수요 분석",
+        "en": "Class Capacity Planning"
+      },
+      "audience": {
+        "ko": "기획·데이터 분석 담당자",
+        "en": "Planners and analysts"
+      },
+      "output": {
+        "ko": "시간대별 등록·충원 대시보드",
+        "en": "Enrolment and capacity dashboard"
+      },
+      "tools": "Excel · Power BI · Copilot",
+      "level": {
+        "ko": "중급",
+        "en": "Intermediate"
+      },
+      "hours": 16,
+      "sessions": [
+        {
+          "title": {
+            "ko": "자료 정제",
+            "en": "Data preparation"
+          },
+          "task": {
+            "ko": "가상 등록과 취소 기록 정제",
+            "en": "Clean sample registration data"
+          }
+        },
+        {
+          "title": {
+            "ko": "지표 설정",
+            "en": "Metrics"
+          },
+          "task": {
+            "ko": "정원 대비 실제 참석 비율 산출",
+            "en": "Calculate attendance versus capacity"
+          }
+        },
+        {
+          "title": {
+            "ko": "비교 분석",
+            "en": "Comparison"
+          },
+          "task": {
+            "ko": "과목과 시간대별 대기 인원 비교",
+            "en": "Compare waiting lists by subject and slot"
+          }
+        },
+        {
+          "title": {
+            "ko": "결과 검토",
+            "en": "Interpretation"
+          },
+          "task": {
+            "ko": "강의실 재배정 시나리오 검토",
+            "en": "Review room allocation options"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "강의실 공석을 어떻게 줄일까요?",
+        "en": "Where are places going unused?"
+      },
+      "goal": {
+        "ko": "강좌별 등록과 출석 차이를 계산해 강의실 배정 대안을 비교합니다.",
+        "en": "Calculate attendance versus capacity. Review room allocation options."
+      },
+      "outcomeIds": [
+        "analytics"
+      ]
+    },
+    {
+      "id": "education-development",
+      "industryId": "education",
+      "fieldIds": [
+        "development"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "교직원용 교안 검색 도구",
+        "en": "Teaching Materials Assistant"
+      },
+      "audience": {
+        "ko": "서비스 기획자·개발자",
+        "en": "Product teams and developers"
+      },
+      "output": {
+        "ko": "출처가 표시되는 교안 검색 시제품",
+        "en": "Teaching material finder with citations"
+      },
+      "tools": "Python · RAG · LLM API",
+      "level": {
+        "ko": "중급~고급",
+        "en": "Intermediate to advanced"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "데이터 설계",
+            "en": "Data model"
+          },
+          "task": {
+            "ko": "사용 가능한 교재와 판본 목록 작성",
+            "en": "List licensed teaching materials and editions"
+          }
+        },
+        {
+          "title": {
+            "ko": "핵심 기능",
+            "en": "Core feature"
+          },
+          "task": {
+            "ko": "학습 목표와 페이지별 색인 생성",
+            "en": "Index objectives and pages"
+          }
+        },
+        {
+          "title": {
+            "ko": "화면 연결",
+            "en": "Interface"
+          },
+          "task": {
+            "ko": "검색 결과를 원문과 함께 표시",
+            "en": "Return results with source excerpts"
+          }
+        },
+        {
+          "title": {
+            "ko": "기능 검증",
+            "en": "Validation"
+          },
+          "task": {
+            "ko": "제한 자료 노출과 근거 없는 응답 점검",
+            "en": "Check permissions and unsupported answers"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "강사가 필요한 수업 자료를 찾으려면?",
+        "en": "How can instructors locate teaching materials?"
+      },
+      "goal": {
+        "ko": "교직원이 사용 허가를 받은 자료에서 목표에 맞는 수업 예시를 검색하도록 구현합니다.",
+        "en": "Index objectives and pages. Check permissions and unsupported answers."
+      },
+      "outcomeIds": [
+        "agent",
+        "app"
+      ]
+    },
+    {
+      "id": "education-integrated",
+      "industryId": "education",
+      "fieldIds": [
+        "design",
+        "automation",
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "강좌 홍보·상담 운영 통합 실무",
+        "en": "Course Campaign Studio"
+      },
+      "audience": {
+        "ko": "기획·운영·홍보 협업팀",
+        "en": "Planning, operations and communications teams"
+      },
+      "output": {
+        "ko": "강좌 영상, 상담 흐름, 충원 현황표",
+        "en": "Course video, enquiry workflow and capacity tracker"
+      },
+      "tools": "Canva · ChatGPT · Make · Excel",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본 검토",
+            "en": "Source review"
+          },
+          "task": {
+            "ko": "승인된 교안과 강좌 일정 검토",
+            "en": "Review authorised material and dates"
+          }
+        },
+        {
+          "title": {
+            "ko": "장면 구성",
+            "en": "Creative direction"
+          },
+          "task": {
+            "ko": "수업 목표와 활동을 장면으로 연결",
+            "en": "Map learning goals to scenes"
+          }
+        },
+        {
+          "title": {
+            "ko": "시안 제작",
+            "en": "Production"
+          },
+          "task": {
+            "ko": "학생 개인정보 없이 예시 화면 편집",
+            "en": "Edit examples without learner identifiers"
+          }
+        },
+        {
+          "title": {
+            "ko": "요청 분류",
+            "en": "Triage"
+          },
+          "task": {
+            "ko": "과목과 희망 시간대별로 분류",
+            "en": "Group by subject and time slot"
+          }
+        },
+        {
+          "title": {
+            "ko": "업무 연결",
+            "en": "Workflow"
+          },
+          "task": {
+            "ko": "잔여 좌석 확인 후 답변 초안 작성",
+            "en": "Draft replies after checking availability"
+          }
+        },
+        {
+          "title": {
+            "ko": "지표 설정",
+            "en": "Metrics"
+          },
+          "task": {
+            "ko": "정원 대비 실제 참석 비율 산출",
+            "en": "Calculate attendance versus capacity"
+          }
+        },
+        {
+          "title": {
+            "ko": "비교 분석",
+            "en": "Comparison"
+          },
+          "task": {
+            "ko": "과목과 시간대별 대기 인원 비교",
+            "en": "Compare waiting lists by subject and slot"
+          }
+        },
+        {
+          "title": {
+            "ko": "시연과 결과 보고",
+            "en": "Demonstration and handover"
+          },
+          "task": {
+            "ko": "팀 결과물을 시연하고 활용 조건과 남은 과제를 한 장으로 정리합니다.",
+            "en": "Demonstrate the work and summarise its use and open questions on one page."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "설명회 이후 문의를 어떻게 이어갈까요?",
+        "en": "How do you follow up after an open day?"
+      },
+      "goal": {
+        "ko": "실제 수업의 특징을 소개하고 설명회 접수부터 강의실 배정까지 운영 과정을 점검합니다.",
+        "en": "Highlight course activities and trace enquiries through classroom planning."
+      },
+      "outcomeIds": [
+        "video",
+        "crm",
+        "analytics"
+      ]
+    },
+    {
+      "id": "fitness-design",
+      "industryId": "fitness",
+      "fieldIds": [
+        "design"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "체험 수업과 시설 홍보영상",
+        "en": "Trial Class Videos"
+      },
+      "audience": {
+        "ko": "콘텐츠 기획·홍보 담당자",
+        "en": "Communications and creative teams"
+      },
+      "output": {
+        "ko": "시설 투어와 체험 수업 릴스",
+        "en": "Facility tour and trial class reel"
+      },
+      "tools": "ChatGPT · Canva · CapCut",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본 검토",
+            "en": "Source review"
+          },
+          "task": {
+            "ko": "촬영 가능한 시설과 동의받은 장면 선별",
+            "en": "Select authorised facility footage"
+          }
+        },
+        {
+          "title": {
+            "ko": "장면 구성",
+            "en": "Creative direction"
+          },
+          "task": {
+            "ko": "입장부터 수업까지 동선 기획",
+            "en": "Plan the route from reception to class"
+          }
+        },
+        {
+          "title": {
+            "ko": "시안 제작",
+            "en": "Production"
+          },
+          "task": {
+            "ko": "시간표와 준비물 자막 편집",
+            "en": "Add schedules and equipment captions"
+          }
+        },
+        {
+          "title": {
+            "ko": "공개 전 검수",
+            "en": "Final checks"
+          },
+          "task": {
+            "ko": "신체 변화 보장 문구와 배경 인물 점검",
+            "en": "Check claims and bystander privacy"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "첫 방문자에게 수업을 소개하려면?",
+        "en": "What should a first-time visitor expect?"
+      },
+      "goal": {
+        "ko": "처음 방문하는 회원에게 시설 동선과 수업 준비물을 소개합니다.",
+        "en": "Plan the route from reception to class. Check claims and bystander privacy."
+      },
+      "outcomeIds": [
+        "video",
+        "design"
+      ]
+    },
+    {
+      "id": "fitness-automation",
+      "industryId": "fitness",
+      "fieldIds": [
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "체험 예약·회원관리 자동화",
+        "en": "Trial Booking Workflows"
+      },
+      "audience": {
+        "ko": "고객지원·운영 담당자",
+        "en": "Service and operations teams"
+      },
+      "output": {
+        "ko": "체험 예약표와 후속 상담 알림",
+        "en": "Trial booking sheet and follow-up alerts"
+      },
+      "tools": "ChatGPT · Google Sheets · Make",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "입력 설계",
+            "en": "Input design"
+          },
+          "task": {
+            "ko": "가상 회원과 체험 시간 등록",
+            "en": "Enter mock members and slots"
+          }
+        },
+        {
+          "title": {
+            "ko": "요청 분류",
+            "en": "Triage"
+          },
+          "task": {
+            "ko": "노쇼와 재예약 상태 분리",
+            "en": "Separate no-shows from rebookings"
+          }
+        },
+        {
+          "title": {
+            "ko": "업무 연결",
+            "en": "Workflow"
+          },
+          "task": {
+            "ko": "코치별 후속 상담 할 일 생성",
+            "en": "Create follow-up tasks by coach"
+          }
+        },
+        {
+          "title": {
+            "ko": "예외 검토",
+            "en": "Exception checks"
+          },
+          "task": {
+            "ko": "수신 동의와 취소 처리 시험",
+            "en": "Test consent and cancellations"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "체험 후 문의를 놓치고 있나요?",
+        "en": "Do trial requests go unanswered?"
+      },
+      "goal": {
+        "ko": "체험을 마친 회원과 재예약이 필요한 회원을 구분해 코치의 상담 일정을 정리합니다.",
+        "en": "Separate no-shows from rebookings. Test consent and cancellations."
+      },
+      "outcomeIds": [
+        "crm"
+      ]
+    },
+    {
+      "id": "fitness-analytics",
+      "industryId": "fitness",
+      "fieldIds": [
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "수업 가동률 분석",
+        "en": "Class Utilisation Analysis"
+      },
+      "audience": {
+        "ko": "기획·데이터 분석 담당자",
+        "en": "Planners and analysts"
+      },
+      "output": {
+        "ko": "코치·시간대별 수업 가동률표",
+        "en": "Utilisation by coach and time slot"
+      },
+      "tools": "Excel · Power BI · Copilot",
+      "level": {
+        "ko": "중급",
+        "en": "Intermediate"
+      },
+      "hours": 16,
+      "sessions": [
+        {
+          "title": {
+            "ko": "자료 정제",
+            "en": "Data preparation"
+          },
+          "task": {
+            "ko": "중복 출석 기록 정리",
+            "en": "Deduplicate attendance records"
+          }
+        },
+        {
+          "title": {
+            "ko": "지표 설정",
+            "en": "Metrics"
+          },
+          "task": {
+            "ko": "정원과 예약, 출석 수 연결",
+            "en": "Join capacity, bookings and attendance"
+          }
+        },
+        {
+          "title": {
+            "ko": "비교 분석",
+            "en": "Comparison"
+          },
+          "task": {
+            "ko": "시간대별 대기와 결석 비교",
+            "en": "Compare waitlists and absences"
+          }
+        },
+        {
+          "title": {
+            "ko": "결과 검토",
+            "en": "Interpretation"
+          },
+          "task": {
+            "ko": "수업 이동 전후 잔여 좌석 검토",
+            "en": "Model open places after timetable changes"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "어느 시간대에 수업을 늘릴까요?",
+        "en": "Where should you add classes?"
+      },
+      "goal": {
+        "ko": "수업별 출석과 대기 기록으로 시간표를 바꿀 때의 영향을 비교합니다.",
+        "en": "Join capacity, bookings and attendance. Model open places after timetable changes."
+      },
+      "outcomeIds": [
+        "analytics"
+      ]
+    },
+    {
+      "id": "fitness-development",
+      "industryId": "fitness",
+      "fieldIds": [
+        "development"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "소그룹 수업 예약 앱",
+        "en": "Small Group Booking App"
+      },
+      "audience": {
+        "ko": "서비스 기획자·개발자",
+        "en": "Product teams and developers"
+      },
+      "output": {
+        "ko": "수업 예약·대기 웹앱",
+        "en": "Booking and waitlist prototype"
+      },
+      "tools": "JavaScript · SQL · GitHub Copilot",
+      "level": {
+        "ko": "중급~고급",
+        "en": "Intermediate to advanced"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "데이터 설계",
+            "en": "Data model"
+          },
+          "task": {
+            "ko": "코치와 강의실 정원 모델링",
+            "en": "Model staff and room limits"
+          }
+        },
+        {
+          "title": {
+            "ko": "핵심 기능",
+            "en": "Core feature"
+          },
+          "task": {
+            "ko": "잔여 좌석 달력 구현",
+            "en": "Build an availability calendar"
+          }
+        },
+        {
+          "title": {
+            "ko": "화면 연결",
+            "en": "Interface"
+          },
+          "task": {
+            "ko": "취소 시 대기 순서 반영",
+            "en": "Handle cancellations in waitlist order"
+          }
+        },
+        {
+          "title": {
+            "ko": "기능 검증",
+            "en": "Validation"
+          },
+          "task": {
+            "ko": "동시 신청과 취소 마감 시험",
+            "en": "Test concurrent bookings and cutoffs"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "마지막 한 자리를 중복 예약하지 않으려면?",
+        "en": "How can you avoid double bookings?"
+      },
+      "goal": {
+        "ko": "수업 정원과 대기 순서를 실시간으로 반영하는 예약 시제품을 만듭니다.",
+        "en": "Build an availability calendar. Test concurrent bookings and cutoffs."
+      },
+      "outcomeIds": [
+        "app"
+      ]
+    },
+    {
+      "id": "fitness-integrated",
+      "industryId": "fitness",
+      "fieldIds": [
+        "design",
+        "automation",
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "체험 수업 모집·회원 운영",
+        "en": "Trial Class Operations"
+      },
+      "audience": {
+        "ko": "기획·운영·홍보 협업팀",
+        "en": "Planning, operations and communications teams"
+      },
+      "output": {
+        "ko": "체험 영상, 회원 상담표, 가동률 보고서",
+        "en": "Trial reel, member follow-up and utilisation report"
+      },
+      "tools": "Canva · ChatGPT · Make · Excel",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본 검토",
+            "en": "Source review"
+          },
+          "task": {
+            "ko": "촬영 가능한 시설과 동의받은 장면 선별",
+            "en": "Select authorised facility footage"
+          }
+        },
+        {
+          "title": {
+            "ko": "장면 구성",
+            "en": "Creative direction"
+          },
+          "task": {
+            "ko": "입장부터 수업까지 동선 기획",
+            "en": "Plan the route from reception to class"
+          }
+        },
+        {
+          "title": {
+            "ko": "시안 제작",
+            "en": "Production"
+          },
+          "task": {
+            "ko": "시간표와 준비물 자막 편집",
+            "en": "Add schedules and equipment captions"
+          }
+        },
+        {
+          "title": {
+            "ko": "요청 분류",
+            "en": "Triage"
+          },
+          "task": {
+            "ko": "노쇼와 재예약 상태 분리",
+            "en": "Separate no-shows from rebookings"
+          }
+        },
+        {
+          "title": {
+            "ko": "업무 연결",
+            "en": "Workflow"
+          },
+          "task": {
+            "ko": "코치별 후속 상담 할 일 생성",
+            "en": "Create follow-up tasks by coach"
+          }
+        },
+        {
+          "title": {
+            "ko": "지표 설정",
+            "en": "Metrics"
+          },
+          "task": {
+            "ko": "정원과 예약, 출석 수 연결",
+            "en": "Join capacity, bookings and attendance"
+          }
+        },
+        {
+          "title": {
+            "ko": "비교 분석",
+            "en": "Comparison"
+          },
+          "task": {
+            "ko": "시간대별 대기와 결석 비교",
+            "en": "Compare waitlists and absences"
+          }
+        },
+        {
+          "title": {
+            "ko": "시연과 결과 보고",
+            "en": "Demonstration and handover"
+          },
+          "task": {
+            "ko": "팀 결과물을 시연하고 활용 조건과 남은 과제를 한 장으로 정리합니다.",
+            "en": "Demonstrate the work and summarise its use and open questions on one page."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "체험 행사 후 시간표를 개선하려면?",
+        "en": "What can trial sessions teach you about scheduling?"
+      },
+      "goal": {
+        "ko": "첫 수업에 필요한 정보를 영상으로 전달하고 체험 예약부터 시간표 조정까지 실습합니다.",
+        "en": "Show newcomers what to expect and connect trial bookings to timetable planning."
+      },
+      "outcomeIds": [
+        "video",
+        "crm",
+        "analytics"
+      ]
+    },
+    {
+      "id": "hospitality-design",
+      "industryId": "hospitality",
+      "fieldIds": [
+        "design"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "시즌별 객실 투어 영상",
+        "en": "Seasonal Room Tours"
+      },
+      "audience": {
+        "ko": "콘텐츠 기획·홍보 담당자",
+        "en": "Communications and creative teams"
+      },
+      "output": {
+        "ko": "객실 투어 릴스와 시즌 배너",
+        "en": "Room reel and seasonal banner"
+      },
+      "tools": "ChatGPT · Canva · CapCut",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본 검토",
+            "en": "Source review"
+          },
+          "task": {
+            "ko": "실제 편의시설과 객실 유형 검증",
+            "en": "Verify actual amenities and room types"
+          }
+        },
+        {
+          "title": {
+            "ko": "장면 구성",
+            "en": "Creative direction"
+          },
+          "task": {
+            "ko": "도착부터 전망까지 시점 구성",
+            "en": "Plan a sequence from arrival to the view"
+          }
+        },
+        {
+          "title": {
+            "ko": "시안 제작",
+            "en": "Production"
+          },
+          "task": {
+            "ko": "야간 연출 장면은 가상 이미지로 표시",
+            "en": "Label simulated night scenes"
+          }
+        },
+        {
+          "title": {
+            "ko": "공개 전 검수",
+            "en": "Final checks"
+          },
+          "task": {
+            "ko": "예약 조건과 오해할 만한 장면 검수",
+            "en": "Check booking terms and misleading scenes"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "사진으로 객실 분위기를 전하려면?",
+        "en": "Can a photo convey the mood of a stay?"
+      },
+      "goal": {
+        "ko": "객실별 전망과 편의시설을 구분해 예약 전에 볼 수 있는 영상으로 편집합니다.",
+        "en": "Plan a sequence from arrival to the view. Check booking terms and misleading scenes."
+      },
+      "outcomeIds": [
+        "video",
+        "design"
+      ]
+    },
+    {
+      "id": "hospitality-automation",
+      "industryId": "hospitality",
+      "fieldIds": [
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "다국어 투숙객 안내 자동화",
+        "en": "Multilingual Guest Workflows"
+      },
+      "audience": {
+        "ko": "고객지원·운영 담당자",
+        "en": "Service and operations teams"
+      },
+      "output": {
+        "ko": "체크인 안내 초안과 컨시어지 요청표",
+        "en": "Arrival messages and concierge queue"
+      },
+      "tools": "ChatGPT · Google Sheets · Make",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "입력 설계",
+            "en": "Input design"
+          },
+          "task": {
+            "ko": "승인된 체크인 안내와 예외 조건 수집",
+            "en": "Collect approved check-in rules and exceptions"
+          }
+        },
+        {
+          "title": {
+            "ko": "요청 분류",
+            "en": "Triage"
+          },
+          "task": {
+            "ko": "언어별 용어집을 사용해 안내 초안 생성",
+            "en": "Draft messages using approved terminology"
+          }
+        },
+        {
+          "title": {
+            "ko": "업무 연결",
+            "en": "Workflow"
+          },
+          "task": {
+            "ko": "특별 요청을 담당자에게 배정",
+            "en": "Route special requests to staff"
+          }
+        },
+        {
+          "title": {
+            "ko": "예외 검토",
+            "en": "Exception checks"
+          },
+          "task": {
+            "ko": "날짜·시간대·번역을 직원이 검토하도록 설정",
+            "en": "Require date, time zone and language review"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "반복되는 체크인 문의에 대응하려면?",
+        "en": "How can teams handle recurring check-in questions?"
+      },
+      "goal": {
+        "ko": "승인된 체크인 규정에 따라 언어별 안내를 작성하고 특별 요청은 직원에게 연결합니다.",
+        "en": "Draft messages using approved terminology. Require date, time zone and language review."
+      },
+      "outcomeIds": [
+        "crm",
+        "docs"
+      ]
+    },
+    {
+      "id": "hospitality-analytics",
+      "industryId": "hospitality",
+      "fieldIds": [
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "객실 예약과 취소 분석",
+        "en": "Booking and Cancellation Analysis"
+      },
+      "audience": {
+        "ko": "기획·데이터 분석 담당자",
+        "en": "Planners and analysts"
+      },
+      "output": {
+        "ko": "채널별 점유율과 취소율 보고서",
+        "en": "Occupancy and cancellation report"
+      },
+      "tools": "Excel · Power BI · Copilot",
+      "level": {
+        "ko": "중급",
+        "en": "Intermediate"
+      },
+      "hours": 16,
+      "sessions": [
+        {
+          "title": {
+            "ko": "자료 정제",
+            "en": "Data preparation"
+          },
+          "task": {
+            "ko": "예약일과 숙박일 구분",
+            "en": "Separate booking dates from stay dates"
+          }
+        },
+        {
+          "title": {
+            "ko": "지표 설정",
+            "en": "Metrics"
+          },
+          "task": {
+            "ko": "채널별 판매 가능 객실 수 확인",
+            "en": "Verify inventory by channel"
+          }
+        },
+        {
+          "title": {
+            "ko": "비교 분석",
+            "en": "Comparison"
+          },
+          "task": {
+            "ko": "예약 선행 기간과 취소 비율 비교",
+            "en": "Compare booking lead times and cancellations"
+          }
+        },
+        {
+          "title": {
+            "ko": "결과 검토",
+            "en": "Interpretation"
+          },
+          "task": {
+            "ko": "성수기 운영 계획과 자료 한계 기록",
+            "en": "Document seasonal plans and data limitations"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "성수기 예약 취소 패턴은 어떨까요?",
+        "en": "When do peak-season bookings fall through?"
+      },
+      "goal": {
+        "ko": "숙박일을 기준으로 채널별 점유율과 취소 추이를 비교합니다.",
+        "en": "Verify inventory by channel. Document seasonal plans and data limitations."
+      },
+      "outcomeIds": [
+        "analytics"
+      ]
+    },
+    {
+      "id": "hospitality-development",
+      "industryId": "hospitality",
+      "fieldIds": [
+        "development"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "Unity 공간 투어 개발",
+        "en": "Unity Venue Tour"
+      },
+      "audience": {
+        "ko": "서비스 기획자·개발자",
+        "en": "Product teams and developers"
+      },
+      "output": {
+        "ko": "인터랙티브 3D 객실 투어",
+        "en": "Interactive 3D room tour"
+      },
+      "tools": "Unity · C# · GitHub Copilot",
+      "level": {
+        "ko": "중급~고급",
+        "en": "Intermediate to advanced"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "데이터 설계",
+            "en": "Data model"
+          },
+          "task": {
+            "ko": "평면도에서 공개 가능한 공간 선별",
+            "en": "Identify public areas on a plan"
+          }
+        },
+        {
+          "title": {
+            "ko": "핵심 기능",
+            "en": "Core feature"
+          },
+          "task": {
+            "ko": "Unity에서 실제 치수 기준으로 공간 배치",
+            "en": "Block out rooms to scale in Unity"
+          }
+        },
+        {
+          "title": {
+            "ko": "화면 연결",
+            "en": "Interface"
+          },
+          "task": {
+            "ko": "이동 지점과 시설 설명 연결",
+            "en": "Link navigation points to amenity labels"
+          }
+        },
+        {
+          "title": {
+            "ko": "기능 검증",
+            "en": "Validation"
+          },
+          "task": {
+            "ko": "기기별 조작과 실사 차이 고지 확인",
+            "en": "Test controls and simulation labels"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "예약 전 공간 구조를 보여주려면?",
+        "en": "How can guests explore a venue before booking?"
+      },
+      "goal": {
+        "ko": "공간을 실제 치수에 맞춰 구성하고 예약 전 둘러볼 수 있는 가상 투어를 구현합니다.",
+        "en": "Block out rooms to scale in Unity. Test controls and simulation labels."
+      },
+      "outcomeIds": [
+        "xr",
+        "app"
+      ]
+    },
+    {
+      "id": "hospitality-integrated",
+      "industryId": "hospitality",
+      "fieldIds": [
+        "design",
+        "automation",
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "숙박 시즌 캠페인 통합 실무",
+        "en": "Hospitality Campaign Studio"
+      },
+      "audience": {
+        "ko": "기획·운영·홍보 협업팀",
+        "en": "Planning, operations and communications teams"
+      },
+      "output": {
+        "ko": "객실 홍보영상, 안내 초안, 예약 분석표",
+        "en": "Room video, arrival guide and booking analysis"
+      },
+      "tools": "Canva · ChatGPT · Make · Excel",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본 검토",
+            "en": "Source review"
+          },
+          "task": {
+            "ko": "실제 편의시설과 객실 유형 검증",
+            "en": "Verify actual amenities and room types"
+          }
+        },
+        {
+          "title": {
+            "ko": "장면 구성",
+            "en": "Creative direction"
+          },
+          "task": {
+            "ko": "도착부터 전망까지 시점 구성",
+            "en": "Plan a sequence from arrival to the view"
+          }
+        },
+        {
+          "title": {
+            "ko": "시안 제작",
+            "en": "Production"
+          },
+          "task": {
+            "ko": "야간 연출 장면은 가상 이미지로 표시",
+            "en": "Label simulated night scenes"
+          }
+        },
+        {
+          "title": {
+            "ko": "요청 분류",
+            "en": "Triage"
+          },
+          "task": {
+            "ko": "언어별 용어집을 사용해 안내 초안 생성",
+            "en": "Draft messages using approved terminology"
+          }
+        },
+        {
+          "title": {
+            "ko": "업무 연결",
+            "en": "Workflow"
+          },
+          "task": {
+            "ko": "특별 요청을 담당자에게 배정",
+            "en": "Route special requests to staff"
+          }
+        },
+        {
+          "title": {
+            "ko": "지표 설정",
+            "en": "Metrics"
+          },
+          "task": {
+            "ko": "채널별 판매 가능 객실 수 확인",
+            "en": "Verify inventory by channel"
+          }
+        },
+        {
+          "title": {
+            "ko": "비교 분석",
+            "en": "Comparison"
+          },
+          "task": {
+            "ko": "예약 선행 기간과 취소 비율 비교",
+            "en": "Compare booking lead times and cancellations"
+          }
+        },
+        {
+          "title": {
+            "ko": "시연과 결과 보고",
+            "en": "Demonstration and handover"
+          },
+          "task": {
+            "ko": "팀 결과물을 시연하고 활용 조건과 남은 과제를 한 장으로 정리합니다.",
+            "en": "Demonstrate the work and summarise its use and open questions on one page."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "홍보부터 체크인까지 연결하려면?",
+        "en": "How can a campaign carry through to check-in?"
+      },
+      "goal": {
+        "ko": "객실과 공간을 영상으로 보여주고, 다국어 방문 안내부터 시즌별 예약 분석까지 연결합니다.",
+        "en": "Connect room tours with multilingual arrival instructions and seasonal booking analysis."
+      },
+      "outcomeIds": [
+        "video",
+        "crm",
+        "analytics"
+      ]
+    },
+    {
+      "id": "automotive-design",
+      "industryId": "automotive",
+      "fieldIds": [
+        "design"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "차량 소개·시공 숏폼",
+        "en": "Vehicle Walkaround Videos"
+      },
+      "audience": {
+        "ko": "콘텐츠 기획·홍보 담당자",
+        "en": "Communications and creative teams"
+      },
+      "output": {
+        "ko": "차량 소개 쇼츠와 사양 카드",
+        "en": "Walkaround short and spec card"
+      },
+      "tools": "ChatGPT · Canva · CapCut",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본 검토",
+            "en": "Source review"
+          },
+          "task": {
+            "ko": "차대번호와 번호판 등 식별 정보 가리기",
+            "en": "Mask plates and identifying numbers"
+          }
+        },
+        {
+          "title": {
+            "ko": "장면 구성",
+            "en": "Creative direction"
+          },
+          "task": {
+            "ko": "차량 등급과 실제 옵션 대조",
+            "en": "Verify trim and fitted options"
+          }
+        },
+        {
+          "title": {
+            "ko": "시안 제작",
+            "en": "Production"
+          },
+          "task": {
+            "ko": "내외관 사진에 자막과 이동 효과 추가",
+            "en": "Add captions and movement to exterior and interior images"
+          }
+        },
+        {
+          "title": {
+            "ko": "공개 전 검수",
+            "en": "Final checks"
+          },
+          "task": {
+            "ko": "흠집이나 시공 상태가 왜곡되지 않았는지 점검",
+            "en": "Check that damage and finish remain accurate"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "차량의 특징을 짧게 보여주려면?",
+        "en": "How do you show vehicle features quickly?"
+      },
+      "goal": {
+        "ko": "차량의 실제 상태와 옵션을 정확히 보여주는 짧은 소개영상을 만듭니다.",
+        "en": "Verify trim and fitted options. Check that damage and finish remain accurate."
+      },
+      "outcomeIds": [
+        "video",
+        "design"
+      ]
+    },
+    {
+      "id": "automotive-automation",
+      "industryId": "automotive",
+      "fieldIds": [
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "정비 접수·예약 알림 자동화",
+        "en": "Service Booking Workflows"
+      },
+      "audience": {
+        "ko": "고객지원·운영 담당자",
+        "en": "Service and operations teams"
+      },
+      "output": {
+        "ko": "작업 접수표와 예약 확인 초안",
+        "en": "Service log and appointment drafts"
+      },
+      "tools": "ChatGPT · Google Sheets · Make",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "입력 설계",
+            "en": "Input design"
+          },
+          "task": {
+            "ko": "가상 작업 요청과 희망 시간 정리",
+            "en": "Log fictional service requests and slots"
+          }
+        },
+        {
+          "title": {
+            "ko": "요청 분류",
+            "en": "Triage"
+          },
+          "task": {
+            "ko": "점검과 일반 문의 분류",
+            "en": "Separate inspection requests from general queries"
+          }
+        },
+        {
+          "title": {
+            "ko": "업무 연결",
+            "en": "Workflow"
+          },
+          "task": {
+            "ko": "예약 가능 시간과 담당자 연결",
+            "en": "Match available staff and times"
+          }
+        },
+        {
+          "title": {
+            "ko": "예외 검토",
+            "en": "Exception checks"
+          },
+          "task": {
+            "ko": "확인 전 진단이나 비용 확정 문구 차단",
+            "en": "Flag unverified diagnoses and cost commitments"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "정비 요청을 담당자에게 연결하려면?",
+        "en": "How should service requests reach technicians?"
+      },
+      "goal": {
+        "ko": "점검 요청을 분류하고 담당자가 확인할 수 있는 예약 초안을 작성합니다.",
+        "en": "Separate inspection requests from general queries. Flag unverified diagnoses and cost commitments."
+      },
+      "outcomeIds": [
+        "crm"
+      ]
+    },
+    {
+      "id": "automotive-analytics",
+      "industryId": "automotive",
+      "fieldIds": [
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "정비소 작업시간 분석",
+        "en": "Workshop Capacity Analysis"
+      },
+      "audience": {
+        "ko": "기획·데이터 분석 담당자",
+        "en": "Planners and analysts"
+      },
+      "output": {
+        "ko": "작업별 소요시간과 대기 분석표",
+        "en": "Service duration and queue analysis"
+      },
+      "tools": "Excel · Power BI · Copilot",
+      "level": {
+        "ko": "중급",
+        "en": "Intermediate"
+      },
+      "hours": 16,
+      "sessions": [
+        {
+          "title": {
+            "ko": "자료 정제",
+            "en": "Data preparation"
+          },
+          "task": {
+            "ko": "작업 시작·종료 기록 검증",
+            "en": "Verify job start and finish times"
+          }
+        },
+        {
+          "title": {
+            "ko": "지표 설정",
+            "en": "Metrics"
+          },
+          "task": {
+            "ko": "부품 대기와 작업 시간을 분리",
+            "en": "Separate parts delays from active work"
+          }
+        },
+        {
+          "title": {
+            "ko": "비교 분석",
+            "en": "Comparison"
+          },
+          "task": {
+            "ko": "작업 유형별 소요시간 비교",
+            "en": "Compare durations by job type"
+          }
+        },
+        {
+          "title": {
+            "ko": "결과 검토",
+            "en": "Interpretation"
+          },
+          "task": {
+            "ko": "정비 공간 배정 시나리오 검토",
+            "en": "Review service bay allocation"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "어떤 작업이 출고를 지연시킬까요?",
+        "en": "Which jobs delay collection?"
+      },
+      "goal": {
+        "ko": "차량별 대기 원인을 나누고 정비 공간 배정에 따른 지연을 비교합니다.",
+        "en": "Separate parts delays from active work. Review service bay allocation."
+      },
+      "outcomeIds": [
+        "analytics"
+      ]
+    },
+    {
+      "id": "automotive-development",
+      "industryId": "automotive",
+      "fieldIds": [
+        "development"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "Unreal Engine 차량 옵션 뷰어",
+        "en": "Unreal Engine Vehicle Configurator"
+      },
+      "audience": {
+        "ko": "서비스 기획자·개발자",
+        "en": "Product teams and developers"
+      },
+      "output": {
+        "ko": "실시간 3D 차량 옵션 시제품",
+        "en": "Real-time vehicle configurator"
+      },
+      "tools": "Unreal Engine · Blueprints · Copilot",
+      "level": {
+        "ko": "중급~고급",
+        "en": "Intermediate to advanced"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "데이터 설계",
+            "en": "Data model"
+          },
+          "task": {
+            "ko": "허가된 차량 모델과 재질 정리",
+            "en": "Prepare licensed vehicles and materials"
+          }
+        },
+        {
+          "title": {
+            "ko": "핵심 기능",
+            "en": "Core feature"
+          },
+          "task": {
+            "ko": "Unreal에서 도장 재질 전환 구현",
+            "en": "Implement paint switching in Unreal"
+          }
+        },
+        {
+          "title": {
+            "ko": "화면 연결",
+            "en": "Interface"
+          },
+          "task": {
+            "ko": "휠 선택과 회전 카메라 연결",
+            "en": "Add wheel selection and an orbit camera"
+          }
+        },
+        {
+          "title": {
+            "ko": "기능 검증",
+            "en": "Validation"
+          },
+          "task": {
+            "ko": "지원하지 않는 조합과 가상 이미지 표시 확인",
+            "en": "Test invalid combinations and visual disclaimers"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "도장 색상과 휠을 미리 비교하려면?",
+        "en": "How can buyers preview colours and wheels?"
+      },
+      "goal": {
+        "ko": "차량의 색상과 휠을 변경해 가며 비교할 수 있는 3D 뷰어를 만듭니다.",
+        "en": "Implement paint switching in Unreal. Test invalid combinations and visual disclaimers."
+      },
+      "outcomeIds": [
+        "xr",
+        "app"
+      ]
+    },
+    {
+      "id": "automotive-integrated",
+      "industryId": "automotive",
+      "fieldIds": [
+        "design",
+        "automation",
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "자동차 매장 홍보·입고 관리",
+        "en": "Auto Service Campaign Studio"
+      },
+      "audience": {
+        "ko": "기획·운영·홍보 협업팀",
+        "en": "Planning, operations and communications teams"
+      },
+      "output": {
+        "ko": "시공 홍보영상, 예약표, 대기 분석표",
+        "en": "Service reel, bookings and wait analysis"
+      },
+      "tools": "Canva · ChatGPT · Make · Excel",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본 검토",
+            "en": "Source review"
+          },
+          "task": {
+            "ko": "차대번호와 번호판 등 식별 정보 가리기",
+            "en": "Mask plates and identifying numbers"
+          }
+        },
+        {
+          "title": {
+            "ko": "장면 구성",
+            "en": "Creative direction"
+          },
+          "task": {
+            "ko": "차량 등급과 실제 옵션 대조",
+            "en": "Verify trim and fitted options"
+          }
+        },
+        {
+          "title": {
+            "ko": "시안 제작",
+            "en": "Production"
+          },
+          "task": {
+            "ko": "내외관 사진에 자막과 이동 효과 추가",
+            "en": "Add captions and movement to exterior and interior images"
+          }
+        },
+        {
+          "title": {
+            "ko": "요청 분류",
+            "en": "Triage"
+          },
+          "task": {
+            "ko": "점검과 일반 문의 분류",
+            "en": "Separate inspection requests from general queries"
+          }
+        },
+        {
+          "title": {
+            "ko": "업무 연결",
+            "en": "Workflow"
+          },
+          "task": {
+            "ko": "예약 가능 시간과 담당자 연결",
+            "en": "Match available staff and times"
+          }
+        },
+        {
+          "title": {
+            "ko": "지표 설정",
+            "en": "Metrics"
+          },
+          "task": {
+            "ko": "부품 대기와 작업 시간을 분리",
+            "en": "Separate parts delays from active work"
+          }
+        },
+        {
+          "title": {
+            "ko": "비교 분석",
+            "en": "Comparison"
+          },
+          "task": {
+            "ko": "작업 유형별 소요시간 비교",
+            "en": "Compare durations by job type"
+          }
+        },
+        {
+          "title": {
+            "ko": "시연과 결과 보고",
+            "en": "Demonstration and handover"
+          },
+          "task": {
+            "ko": "팀 결과물을 시연하고 활용 조건과 남은 과제를 한 장으로 정리합니다.",
+            "en": "Demonstrate the work and summarise its use and open questions on one page."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "홍보 문의부터 작업 완료까지 추적하려면?",
+        "en": "Can you trace enquiries through service completion?"
+      },
+      "goal": {
+        "ko": "차량 사진과 시공 기록을 홍보영상으로 만들고 예약·입고부터 출고까지 흐름을 점검합니다.",
+        "en": "Use vehicle photos and job records to connect promotions with booking and service operations."
+      },
+      "outcomeIds": [
+        "video",
+        "crm",
+        "analytics"
+      ]
+    },
+    {
+      "id": "finance-design",
+      "industryId": "finance",
+      "fieldIds": [
+        "design"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "시장 브리핑 시각화",
+        "en": "Financial Brief Design"
+      },
+      "audience": {
+        "ko": "리서치·보고 담당자",
+        "en": "Research and reporting teams"
+      },
+      "output": {
+        "ko": "출처와 기준일을 담은 브리핑 카드",
+        "en": "Source-linked market briefing card"
+      },
+      "tools": "Excel · PowerPoint · Copilot",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본 검토",
+            "en": "Source review"
+          },
+          "task": {
+            "ko": "공개 통계의 기준일과 단위 확인",
+            "en": "Verify dates and units in public data"
+          }
+        },
+        {
+          "title": {
+            "ko": "장면 구성",
+            "en": "Creative direction"
+          },
+          "task": {
+            "ko": "사실과 해석을 분리한 문안 구성",
+            "en": "Separate facts from interpretation"
+          }
+        },
+        {
+          "title": {
+            "ko": "시안 제작",
+            "en": "Production"
+          },
+          "task": {
+            "ko": "축과 통화가 명확한 차트 편집",
+            "en": "Label axes and currency clearly"
+          }
+        },
+        {
+          "title": {
+            "ko": "공개 전 검수",
+            "en": "Final checks"
+          },
+          "task": {
+            "ko": "오해할 수 있는 수익 보장 표현 검토",
+            "en": "Review wording for implied guarantees"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "시장 변동을 한 장으로 설명하려면?",
+        "en": "How can a market move fit on one page?"
+      },
+      "goal": {
+        "ko": "공개 통계를 활용해 수치의 근거와 해석을 구분한 브리핑을 작성합니다.",
+        "en": "Separate facts from interpretation. Review wording for implied guarantees."
+      },
+      "outcomeIds": [
+        "design",
+        "docs"
+      ]
+    },
+    {
+      "id": "finance-automation",
+      "industryId": "finance",
+      "fieldIds": [
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "준법 문서 변경 검토 자동화",
+        "en": "Compliance Change Tracking"
+      },
+      "audience": {
+        "ko": "준법 지원팀",
+        "en": "Compliance teams"
+      },
+      "output": {
+        "ko": "조항 변경 대장과 담당자 검토 목록",
+        "en": "Change register and reviewer queue"
+      },
+      "tools": "ChatGPT · Google Sheets · Make",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "입력 설계",
+            "en": "Input design"
+          },
+          "task": {
+            "ko": "공개 규정 두 판본 수집",
+            "en": "Collect two public versions"
+          }
+        },
+        {
+          "title": {
+            "ko": "요청 분류",
+            "en": "Triage"
+          },
+          "task": {
+            "ko": "변경 문구와 원문 위치 묶기",
+            "en": "Link modified text to source locations"
+          }
+        },
+        {
+          "title": {
+            "ko": "업무 연결",
+            "en": "Workflow"
+          },
+          "task": {
+            "ko": "검토 대상 조항 담당자 배정",
+            "en": "Assign clauses for human review"
+          }
+        },
+        {
+          "title": {
+            "ko": "예외 검토",
+            "en": "Exception checks"
+          },
+          "task": {
+            "ko": "판단 보류와 승인 이력 확인",
+            "en": "Check escalation and approval history"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "규정 개정 사항을 놓치지 않으려면?",
+        "en": "How can reviewers track amendments?"
+      },
+      "goal": {
+        "ko": "개정 전후 조항을 연결해 준법 담당자가 검토할 변경 목록을 만듭니다.",
+        "en": "Link modified text to source locations. Check escalation and approval history."
+      },
+      "outcomeIds": [
+        "docs"
+      ]
+    },
+    {
+      "id": "finance-analytics",
+      "industryId": "finance",
+      "fieldIds": [
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "보험 업무 처리 지표 분석",
+        "en": "Insurance Operations Analytics"
+      },
+      "audience": {
+        "ko": "보험 운영·분석 담당자",
+        "en": "Insurance analysts"
+      },
+      "output": {
+        "ko": "가상 접수 건 처리시간 대시보드",
+        "en": "Mock case turnaround dashboard"
+      },
+      "tools": "Excel · Power BI · Copilot",
+      "level": {
+        "ko": "중급",
+        "en": "Intermediate"
+      },
+      "hours": 16,
+      "sessions": [
+        {
+          "title": {
+            "ko": "자료 정제",
+            "en": "Data preparation"
+          },
+          "task": {
+            "ko": "가상 접수 이력에서 중복 제거",
+            "en": "Deduplicate fictional case records"
+          }
+        },
+        {
+          "title": {
+            "ko": "지표 설정",
+            "en": "Metrics"
+          },
+          "task": {
+            "ko": "처리일과 대기일 구분",
+            "en": "Separate active and waiting days"
+          }
+        },
+        {
+          "title": {
+            "ko": "비교 분석",
+            "en": "Comparison"
+          },
+          "task": {
+            "ko": "단계별 지연 분포 비교",
+            "en": "Compare delays across stages"
+          }
+        },
+        {
+          "title": {
+            "ko": "결과 검토",
+            "en": "Interpretation"
+          },
+          "task": {
+            "ko": "개인별 결정 없이 집계 결과 검토",
+            "en": "Review aggregates without individual decisions"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "처리가 지연되는 단계는 어디일까요?",
+        "en": "Which processing stages have delays?"
+      },
+      "goal": {
+        "ko": "가상 보험 업무 기록을 집계해 검토가 길어지는 단계를 찾습니다.",
+        "en": "Separate active and waiting days. Review aggregates without individual decisions."
+      },
+      "outcomeIds": [
+        "analytics"
+      ]
+    },
+    {
+      "id": "finance-development",
+      "industryId": "finance",
+      "fieldIds": [
+        "development"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "금융 리서치 자료 검색 도구",
+        "en": "Research Source Assistant"
+      },
+      "audience": {
+        "ko": "리서치 시스템 개발자",
+        "en": "Research software developers"
+      },
+      "output": {
+        "ko": "출처 대조용 리서치 검색 시제품",
+        "en": "Research assistant with source checks"
+      },
+      "tools": "Python · RAG · LLM API",
+      "level": {
+        "ko": "중급~고급",
+        "en": "Intermediate to advanced"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "데이터 설계",
+            "en": "Data model"
+          },
+          "task": {
+            "ko": "공개 공시와 보고서 범위 정의",
+            "en": "Scope public disclosures and reports"
+          }
+        },
+        {
+          "title": {
+            "ko": "핵심 기능",
+            "en": "Core feature"
+          },
+          "task": {
+            "ko": "발행일과 페이지 정보 색인",
+            "en": "Index dates and pages"
+          }
+        },
+        {
+          "title": {
+            "ko": "화면 연결",
+            "en": "Interface"
+          },
+          "task": {
+            "ko": "인용 근거를 원문과 나란히 표시",
+            "en": "Display excerpts next to source pages"
+          }
+        },
+        {
+          "title": {
+            "ko": "기능 검증",
+            "en": "Validation"
+          },
+          "task": {
+            "ko": "비공개 정보와 투자 권유 요청 이관",
+            "en": "Escalate private data and advice requests"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "요약문의 근거를 빠르게 검증하려면?",
+        "en": "Where is the evidence for a summary?"
+      },
+      "goal": {
+        "ko": "리서치 자료의 기준일과 원문 위치를 답변과 함께 확인하도록 구현합니다.",
+        "en": "Index dates and pages. Escalate private data and advice requests."
+      },
+      "outcomeIds": [
+        "agent",
+        "app"
+      ]
+    },
+    {
+      "id": "finance-integrated",
+      "industryId": "finance",
+      "fieldIds": [
+        "design",
+        "automation",
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "금융 운영 보고 통합 실무",
+        "en": "Finance Reporting Studio"
+      },
+      "audience": {
+        "ko": "금융 운영·준법 지원팀",
+        "en": "Finance operations and compliance staff"
+      },
+      "output": {
+        "ko": "지표 카드, 검토 대장, 운영 대시보드",
+        "en": "Metric cards, review log and operations dashboard"
+      },
+      "tools": "Canva · ChatGPT · Make · Excel",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본 검토",
+            "en": "Source review"
+          },
+          "task": {
+            "ko": "공개 통계의 기준일과 단위 확인",
+            "en": "Verify dates and units in public data"
+          }
+        },
+        {
+          "title": {
+            "ko": "장면 구성",
+            "en": "Creative direction"
+          },
+          "task": {
+            "ko": "사실과 해석을 분리한 문안 구성",
+            "en": "Separate facts from interpretation"
+          }
+        },
+        {
+          "title": {
+            "ko": "시안 제작",
+            "en": "Production"
+          },
+          "task": {
+            "ko": "축과 통화가 명확한 차트 편집",
+            "en": "Label axes and currency clearly"
+          }
+        },
+        {
+          "title": {
+            "ko": "요청 분류",
+            "en": "Triage"
+          },
+          "task": {
+            "ko": "변경 문구와 원문 위치 묶기",
+            "en": "Link modified text to source locations"
+          }
+        },
+        {
+          "title": {
+            "ko": "업무 연결",
+            "en": "Workflow"
+          },
+          "task": {
+            "ko": "검토 대상 조항 담당자 배정",
+            "en": "Assign clauses for human review"
+          }
+        },
+        {
+          "title": {
+            "ko": "지표 설정",
+            "en": "Metrics"
+          },
+          "task": {
+            "ko": "처리일과 대기일 구분",
+            "en": "Separate active and waiting days"
+          }
+        },
+        {
+          "title": {
+            "ko": "비교 분석",
+            "en": "Comparison"
+          },
+          "task": {
+            "ko": "단계별 지연 분포 비교",
+            "en": "Compare delays across stages"
+          }
+        },
+        {
+          "title": {
+            "ko": "시연과 결과 보고",
+            "en": "Demonstration and handover"
+          },
+          "task": {
+            "ko": "팀 결과물을 시연하고 활용 조건과 남은 과제를 한 장으로 정리합니다.",
+            "en": "Demonstrate the work and summarise its use and open questions on one page."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "운영 보고서 검토를 체계화하려면?",
+        "en": "How can operating reports be reviewed consistently?"
+      },
+      "goal": {
+        "ko": "공개 자료와 가상 업무 기록으로 출처를 검증하고 문서 검토와 보고 과정을 설계합니다.",
+        "en": "Practise source verification, review and reporting on public data and fictional records."
+      },
+      "outcomeIds": [
+        "docs",
+        "analytics",
+        "design"
+      ]
+    },
+    {
+      "id": "logistics-design",
+      "industryId": "logistics",
+      "fieldIds": [
+        "design"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "해외 바이어용 서비스 영상",
+        "en": "Freight Service Films"
+      },
+      "audience": {
+        "ko": "콘텐츠 기획·홍보 담당자",
+        "en": "Communications and creative teams"
+      },
+      "output": {
+        "ko": "운송 경로 소개영상과 자막",
+        "en": "Route explainer video with captions"
+      },
+      "tools": "ChatGPT · Canva · CapCut",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본 검토",
+            "en": "Source review"
+          },
+          "task": {
+            "ko": "공개 가능한 노선과 서비스 범위 확인",
+            "en": "Check routes and permitted claims"
+          }
+        },
+        {
+          "title": {
+            "ko": "장면 구성",
+            "en": "Creative direction"
+          },
+          "task": {
+            "ko": "지도에 운송 단계와 인계 지점 배치",
+            "en": "Map stages and handovers"
+          }
+        },
+        {
+          "title": {
+            "ko": "시안 제작",
+            "en": "Production"
+          },
+          "task": {
+            "ko": "언어별 자막 길이와 용어 조정",
+            "en": "Adapt terminology and subtitle timing"
+          }
+        },
+        {
+          "title": {
+            "ko": "공개 전 검수",
+            "en": "Final checks"
+          },
+          "task": {
+            "ko": "운송 기간과 예외 조건 대조",
+            "en": "Verify transit estimates and exceptions"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "운송 과정을 해외 고객에게 설명하려면?",
+        "en": "How can global buyers understand a freight route?"
+      },
+      "goal": {
+        "ko": "운송 경로와 인계 조건을 지도와 다국어 자막으로 설명합니다.",
+        "en": "Map stages and handovers. Verify transit estimates and exceptions."
+      },
+      "outcomeIds": [
+        "video",
+        "design"
+      ]
+    },
+    {
+      "id": "logistics-automation",
+      "industryId": "logistics",
+      "fieldIds": [
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "선적 서류·메일 분류 자동화",
+        "en": "Shipping Document Triage"
+      },
+      "audience": {
+        "ko": "고객지원·운영 담당자",
+        "en": "Service and operations teams"
+      },
+      "output": {
+        "ko": "서류 대조표와 바이어 회신 초안",
+        "en": "Document checklist and buyer reply drafts"
+      },
+      "tools": "ChatGPT · Google Sheets · Make",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "입력 설계",
+            "en": "Input design"
+          },
+          "task": {
+            "ko": "샘플 인보이스와 포장명세서 정리",
+            "en": "Prepare mock invoices and packing lists"
+          }
+        },
+        {
+          "title": {
+            "ko": "요청 분류",
+            "en": "Triage"
+          },
+          "task": {
+            "ko": "선적번호와 수량 불일치 탐지",
+            "en": "Flag shipment and quantity mismatches"
+          }
+        },
+        {
+          "title": {
+            "ko": "업무 연결",
+            "en": "Workflow"
+          },
+          "task": {
+            "ko": "누락 자료 요청 메일 초안 작성",
+            "en": "Draft a request for missing records"
+          }
+        },
+        {
+          "title": {
+            "ko": "예외 검토",
+            "en": "Exception checks"
+          },
+          "task": {
+            "ko": "불명확한 항목을 담당자 검토로 이관",
+            "en": "Route uncertain items for review"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "선적 서류 누락을 확인하려면?",
+        "en": "How can missing shipment files be flagged?"
+      },
+      "goal": {
+        "ko": "선적 서류 간 차이를 찾아 담당자가 검토할 바이어 회신 초안을 작성합니다.",
+        "en": "Flag shipment and quantity mismatches. Route uncertain items for review."
+      },
+      "outcomeIds": [
+        "docs",
+        "crm"
+      ]
+    },
+    {
+      "id": "logistics-analytics",
+      "industryId": "logistics",
+      "fieldIds": [
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "노선별 운송시간 분석",
+        "en": "Transit Time Analysis"
+      },
+      "audience": {
+        "ko": "기획·데이터 분석 담당자",
+        "en": "Planners and analysts"
+      },
+      "output": {
+        "ko": "구간별 지연 대시보드",
+        "en": "Transit delay dashboard"
+      },
+      "tools": "Excel · Power BI · Copilot",
+      "level": {
+        "ko": "중급",
+        "en": "Intermediate"
+      },
+      "hours": 16,
+      "sessions": [
+        {
+          "title": {
+            "ko": "자료 정제",
+            "en": "Data preparation"
+          },
+          "task": {
+            "ko": "출발과 도착 기록의 시간대 통일",
+            "en": "Align timestamps to a common zone"
+          }
+        },
+        {
+          "title": {
+            "ko": "지표 설정",
+            "en": "Metrics"
+          },
+          "task": {
+            "ko": "구간별 계획 시간과 실적 비교",
+            "en": "Compare scheduled and actual durations"
+          }
+        },
+        {
+          "title": {
+            "ko": "비교 분석",
+            "en": "Comparison"
+          },
+          "task": {
+            "ko": "환적 대기와 운송 시간 분리",
+            "en": "Separate transfer waits from travel time"
+          }
+        },
+        {
+          "title": {
+            "ko": "결과 검토",
+            "en": "Interpretation"
+          },
+          "task": {
+            "ko": "지연 구간별 개선 질문 작성",
+            "en": "Draft investigation questions by leg"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "운송 지연이 어느 구간에서 발생할까요?",
+        "en": "Which legs account for delays?"
+      },
+      "goal": {
+        "ko": "운송 기록의 시간대를 통일해 구간별 지연을 분석합니다.",
+        "en": "Compare scheduled and actual durations. Draft investigation questions by leg."
+      },
+      "outcomeIds": [
+        "analytics"
+      ]
+    },
+    {
+      "id": "logistics-development",
+      "industryId": "logistics",
+      "fieldIds": [
+        "development"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "화물 상태 조회 서비스 개발",
+        "en": "Shipment Status Assistant"
+      },
+      "audience": {
+        "ko": "서비스 기획자·개발자",
+        "en": "Product teams and developers"
+      },
+      "output": {
+        "ko": "가상 운송 조회 웹앱",
+        "en": "Mock shipment tracking app"
+      },
+      "tools": "Python · RAG · LLM API",
+      "level": {
+        "ko": "중급~고급",
+        "en": "Intermediate to advanced"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "데이터 설계",
+            "en": "Data model"
+          },
+          "task": {
+            "ko": "가상 주문과 상태 이력 정의",
+            "en": "Model mock orders and events"
+          }
+        },
+        {
+          "title": {
+            "ko": "핵심 기능",
+            "en": "Core feature"
+          },
+          "task": {
+            "ko": "주문별 조회 권한 구성",
+            "en": "Scope access per order"
+          }
+        },
+        {
+          "title": {
+            "ko": "화면 연결",
+            "en": "Interface"
+          },
+          "task": {
+            "ko": "최근 상태와 확인 시각을 응답에 표시",
+            "en": "Show latest event and verification time"
+          }
+        },
+        {
+          "title": {
+            "ko": "기능 검증",
+            "en": "Validation"
+          },
+          "task": {
+            "ko": "미확인 운송 정보는 담당자에게 이관",
+            "en": "Refer unverified events to staff"
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "바이어가 배송 상태를 조회하려면?",
+        "en": "How can buyers check shipment status?"
+      },
+      "goal": {
+        "ko": "주문별로 확인된 배송 상태와 시각을 표시하고 추가 문의를 담당자에게 전달합니다.",
+        "en": "Scope access per order. Refer unverified events to staff."
+      },
+      "outcomeIds": [
+        "agent",
+        "app"
+      ]
+    },
+    {
+      "id": "logistics-integrated",
+      "industryId": "logistics",
+      "fieldIds": [
+        "design",
+        "automation",
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "국제 물류 제안·운영 통합 실무",
+        "en": "International Freight Studio"
+      },
+      "audience": {
+        "ko": "기획·운영·홍보 협업팀",
+        "en": "Planning, operations and communications teams"
+      },
+      "output": {
+        "ko": "노선 영상, 서류 점검표, 지연 보고서",
+        "en": "Route video, file checklist and delay report"
+      },
+      "tools": "Canva · ChatGPT · Make · Excel",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본 검토",
+            "en": "Source review"
+          },
+          "task": {
+            "ko": "공개 가능한 노선과 서비스 범위 확인",
+            "en": "Check routes and permitted claims"
+          }
+        },
+        {
+          "title": {
+            "ko": "장면 구성",
+            "en": "Creative direction"
+          },
+          "task": {
+            "ko": "지도에 운송 단계와 인계 지점 배치",
+            "en": "Map stages and handovers"
+          }
+        },
+        {
+          "title": {
+            "ko": "시안 제작",
+            "en": "Production"
+          },
+          "task": {
+            "ko": "언어별 자막 길이와 용어 조정",
+            "en": "Adapt terminology and subtitle timing"
+          }
+        },
+        {
+          "title": {
+            "ko": "요청 분류",
+            "en": "Triage"
+          },
+          "task": {
+            "ko": "선적번호와 수량 불일치 탐지",
+            "en": "Flag shipment and quantity mismatches"
+          }
+        },
+        {
+          "title": {
+            "ko": "업무 연결",
+            "en": "Workflow"
+          },
+          "task": {
+            "ko": "누락 자료 요청 메일 초안 작성",
+            "en": "Draft a request for missing records"
+          }
+        },
+        {
+          "title": {
+            "ko": "지표 설정",
+            "en": "Metrics"
+          },
+          "task": {
+            "ko": "구간별 계획 시간과 실적 비교",
+            "en": "Compare scheduled and actual durations"
+          }
+        },
+        {
+          "title": {
+            "ko": "비교 분석",
+            "en": "Comparison"
+          },
+          "task": {
+            "ko": "환적 대기와 운송 시간 분리",
+            "en": "Separate transfer waits from travel time"
+          }
+        },
+        {
+          "title": {
+            "ko": "시연과 결과 보고",
+            "en": "Demonstration and handover"
+          },
+          "task": {
+            "ko": "팀 결과물을 시연하고 활용 조건과 남은 과제를 한 장으로 정리합니다.",
+            "en": "Demonstrate the work and summarise its use and open questions on one page."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "제안서의 운송 조건을 실무에 반영하려면?",
+        "en": "How do proposed routes translate into operations?"
+      },
+      "goal": {
+        "ko": "노선 소개와 바이어 안내에 필요한 콘텐츠를 만들고 선적 서류와 지연 기록을 대조합니다.",
+        "en": "Explain freight routes to buyers and cross-check shipment records and delays."
+      },
+      "outcomeIds": [
+        "video",
+        "docs",
+        "analytics"
+      ]
+    },
+    {
+      "id": "food-starter",
+      "industryId": "food",
+      "tier": "Starter",
+      "fieldIds": [
+        "design"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "신메뉴 숏폼 · Starter",
+        "en": "New menu shorts · Starter"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 1편 · 이미지 2장 · 게시 문구",
+        "en": "1 short video draft, 2 images and captions"
+      },
+      "tools": "ChatGPT · Canva · CapCut",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 2,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "대표 메뉴 사진과 가격표에서 대표 컷을 고르고 매장 방문과 포장 주문 문구를 작성합니다.",
+            "en": "Select from your source material (menu photos and prices) and draft copy for in-store visits and takeaway."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "템플릿에 사진을 넣고 영상과 썸네일을 만듭니다. 실제 재료와 제공량을 바꾸지 않고 질감을 강조합니다. 검토 항목은 영업시간과 품절 여부입니다.",
+            "en": "Edit clips and thumbnails. Emphasise texture without changing ingredients or portions. Review opening hours and stock."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "2시간 · Starter",
+        "en": "2 h · Starter"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design"
+      ]
+    },
+    {
+      "id": "food-standard",
+      "industryId": "food",
+      "tier": "Standard",
+      "fieldIds": [
+        "design",
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "신메뉴 숏폼 · Standard",
+        "en": "New menu shorts · Standard"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 3편 · 이미지 5장 · 게시 문구",
+        "en": "3 short video drafts, 5 images and captions"
+      },
+      "tools": "ChatGPT · Canva · CapCut",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 4,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "대표 메뉴 사진과 가격표에서 대표 컷을 고르고 매장 방문과 포장 주문 문구를 작성합니다.",
+            "en": "Select from your source material (menu photos and prices) and draft copy for in-store visits and takeaway."
+          }
+        },
+        {
+          "title": {
+            "ko": "채널별 편집",
+            "en": "Channel edits"
+          },
+          "task": {
+            "ko": "릴스·쇼츠·네이버 클립에 맞춰 첫 장면과 자막 위치를 바꾸고 맞춤 템플릿에서 게시 문구 초안을 자동 생성합니다.",
+            "en": "Adapt openings and captions for Reels, Shorts and Naver Clip. Use a custom template to generate post drafts."
+          }
+        },
+        {
+          "title": {
+            "ko": "썸네일과 게시 일정",
+            "en": "Thumbnails and posting plan"
+          },
+          "task": {
+            "ko": "영상에서 대표 장면을 골라 다섯 가지 표지 시안을 만들고 채널별 게시 순서를 정합니다.",
+            "en": "Select key frames, design five thumbnail variations and plan the posting order for each channel."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "영상과 썸네일을 만듭니다. 실제 재료와 제공량을 바꾸지 않고 질감을 강조합니다. 검토 항목은 영업시간과 품절 여부입니다.",
+            "en": "Edit clips and thumbnails. Emphasise texture without changing ingredients or portions. Review opening hours and stock."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "4시간 · Standard",
+        "en": "4 h · Standard"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design",
+        "social"
+      ]
+    },
+    {
+      "id": "food-premium",
+      "industryId": "food",
+      "tier": "Premium",
+      "fieldIds": [
+        "design",
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "신메뉴 숏폼 · Premium",
+        "en": "New menu shorts · Premium"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 5편 · 이미지 10장 · 게시 문구 · 게시 일정 자동화",
+        "en": "5 short video drafts, 10 images and captions and an automated content calendar"
+      },
+      "tools": "ChatGPT · Canva · CapCut · Make",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 8,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "대표 메뉴 사진과 가격표에서 대표 컷을 고르고 매장 방문과 포장 주문 문구를 작성합니다.",
+            "en": "Select from your source material (menu photos and prices) and draft copy for in-store visits and takeaway."
+          }
+        },
+        {
+          "title": {
+            "ko": "채널별 편집",
+            "en": "Channel edits"
+          },
+          "task": {
+            "ko": "릴스·쇼츠·네이버 클립에 맞춰 첫 장면과 자막 위치를 바꾸고 템플릿을 저장합니다.",
+            "en": "Adapt the opening and captions for Reels, Shorts and Naver Clip and save a template."
+          }
+        },
+        {
+          "title": {
+            "ko": "게시 일정 자동화",
+            "en": "Automated content calendar"
+          },
+          "task": {
+            "ko": "당근과 SNS용 변형 시안과 이미지 10장 구성을 만들고, 승인된 문구만 게시 일정표로 옮기는 자동화를 시험합니다.",
+            "en": "Plan ten stills, add Karrot and social variants and test routing approved copy into a posting calendar."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "영상과 썸네일을 만듭니다. 실제 재료와 제공량을 바꾸지 않고 질감을 강조합니다. 검토 항목은 영업시간과 품절 여부입니다.",
+            "en": "Edit clips and thumbnails. Emphasise texture without changing ingredients or portions. Review opening hours and stock."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "8시간 · Premium",
+        "en": "8 h · Premium"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design",
+        "social"
+      ]
+    },
+    {
+      "id": "beauty-starter",
+      "industryId": "beauty",
+      "tier": "Starter",
+      "fieldIds": [
+        "design"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "시즌 스타일 숏폼 · Starter",
+        "en": "Seasonal style shorts · Starter"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 1편 · 이미지 2장 · 게시 문구",
+        "en": "1 short video draft, 2 images and captions"
+      },
+      "tools": "ChatGPT · Canva · CapCut",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 2,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "동의받은 헤어·네일 작품 사진에서 대표 컷을 고르고 스타일 상담과 예약 문구를 작성합니다.",
+            "en": "Select from your source material (authorised hair or nail photos) and draft copy for style consultations and bookings."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "템플릿에 사진을 넣고 영상과 썸네일을 만듭니다. 얼굴과 식별 정보를 제외하고 실제 색과 질감을 유지합니다. 검토 항목은 게시 동의와 추가 요금입니다.",
+            "en": "Edit clips and thumbnails. Exclude identifying details and retain true colour and texture. Review publishing consent and surcharges."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "2시간 · Starter",
+        "en": "2 h · Starter"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design"
+      ]
+    },
+    {
+      "id": "beauty-standard",
+      "industryId": "beauty",
+      "tier": "Standard",
+      "fieldIds": [
+        "design",
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "시즌 스타일 숏폼 · Standard",
+        "en": "Seasonal style shorts · Standard"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 3편 · 이미지 5장 · 게시 문구",
+        "en": "3 short video drafts, 5 images and captions"
+      },
+      "tools": "ChatGPT · Canva · CapCut",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 4,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "동의받은 헤어·네일 작품 사진에서 대표 컷을 고르고 스타일 상담과 예약 문구를 작성합니다.",
+            "en": "Select from your source material (authorised hair or nail photos) and draft copy for style consultations and bookings."
+          }
+        },
+        {
+          "title": {
+            "ko": "채널별 편집",
+            "en": "Channel edits"
+          },
+          "task": {
+            "ko": "릴스·쇼츠·네이버 클립에 맞춰 첫 장면과 자막 위치를 바꾸고 맞춤 템플릿에서 게시 문구 초안을 자동 생성합니다.",
+            "en": "Adapt openings and captions for Reels, Shorts and Naver Clip. Use a custom template to generate post drafts."
+          }
+        },
+        {
+          "title": {
+            "ko": "썸네일과 게시 일정",
+            "en": "Thumbnails and posting plan"
+          },
+          "task": {
+            "ko": "영상에서 대표 장면을 골라 다섯 가지 표지 시안을 만들고 채널별 게시 순서를 정합니다.",
+            "en": "Select key frames, design five thumbnail variations and plan the posting order for each channel."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "영상과 썸네일을 만듭니다. 얼굴과 식별 정보를 제외하고 실제 색과 질감을 유지합니다. 검토 항목은 게시 동의와 추가 요금입니다.",
+            "en": "Edit clips and thumbnails. Exclude identifying details and retain true colour and texture. Review publishing consent and surcharges."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "4시간 · Standard",
+        "en": "4 h · Standard"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design",
+        "social"
+      ]
+    },
+    {
+      "id": "beauty-premium",
+      "industryId": "beauty",
+      "tier": "Premium",
+      "fieldIds": [
+        "design",
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "시즌 스타일 숏폼 · Premium",
+        "en": "Seasonal style shorts · Premium"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 5편 · 이미지 10장 · 게시 문구 · 게시 일정 자동화",
+        "en": "5 short video drafts, 10 images and captions and an automated content calendar"
+      },
+      "tools": "ChatGPT · Canva · CapCut · Make",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 8,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "동의받은 헤어·네일 작품 사진에서 대표 컷을 고르고 스타일 상담과 예약 문구를 작성합니다.",
+            "en": "Select from your source material (authorised hair or nail photos) and draft copy for style consultations and bookings."
+          }
+        },
+        {
+          "title": {
+            "ko": "채널별 편집",
+            "en": "Channel edits"
+          },
+          "task": {
+            "ko": "릴스·쇼츠·네이버 클립에 맞춰 첫 장면과 자막 위치를 바꾸고 템플릿을 저장합니다.",
+            "en": "Adapt the opening and captions for Reels, Shorts and Naver Clip and save a template."
+          }
+        },
+        {
+          "title": {
+            "ko": "게시 일정 자동화",
+            "en": "Automated content calendar"
+          },
+          "task": {
+            "ko": "당근과 SNS용 변형 시안과 이미지 10장 구성을 만들고, 승인된 문구만 게시 일정표로 옮기는 자동화를 시험합니다.",
+            "en": "Plan ten stills, add Karrot and social variants and test routing approved copy into a posting calendar."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "영상과 썸네일을 만듭니다. 얼굴과 식별 정보를 제외하고 실제 색과 질감을 유지합니다. 검토 항목은 게시 동의와 추가 요금입니다.",
+            "en": "Edit clips and thumbnails. Exclude identifying details and retain true colour and texture. Review publishing consent and surcharges."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "8시간 · Premium",
+        "en": "8 h · Premium"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design",
+        "social"
+      ]
+    },
+    {
+      "id": "real-estate-starter",
+      "industryId": "real-estate",
+      "tier": "Starter",
+      "fieldIds": [
+        "design"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "매물 투어 숏폼 · Starter",
+        "en": "Property tour shorts · Starter"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 1편 · 이미지 2장 · 게시 문구",
+        "en": "1 short video draft, 2 images and captions"
+      },
+      "tools": "ChatGPT · Canva · CapCut",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 2,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "공개 가능한 매물 사진과 평면도에서 대표 컷을 고르고 방문 예약과 매물 문의 문구를 작성합니다.",
+            "en": "Select from your source material (approved listing photos and plans) and draft copy for viewings and listing enquiries."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "템플릿에 사진을 넣고 영상과 썸네일을 만듭니다. 공간을 넓게 왜곡하지 않고 가상 연출은 별도로 표시합니다. 검토 항목은 거래 조건과 필수 광고 표기입니다.",
+            "en": "Edit clips and thumbnails. Respect room proportions and label virtual staging. Review listing terms and required disclosures."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "2시간 · Starter",
+        "en": "2 h · Starter"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design"
+      ]
+    },
+    {
+      "id": "real-estate-standard",
+      "industryId": "real-estate",
+      "tier": "Standard",
+      "fieldIds": [
+        "design",
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "매물 투어 숏폼 · Standard",
+        "en": "Property tour shorts · Standard"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 3편 · 이미지 5장 · 게시 문구",
+        "en": "3 short video drafts, 5 images and captions"
+      },
+      "tools": "ChatGPT · Canva · CapCut",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 4,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "공개 가능한 매물 사진과 평면도에서 대표 컷을 고르고 방문 예약과 매물 문의 문구를 작성합니다.",
+            "en": "Select from your source material (approved listing photos and plans) and draft copy for viewings and listing enquiries."
+          }
+        },
+        {
+          "title": {
+            "ko": "채널별 편집",
+            "en": "Channel edits"
+          },
+          "task": {
+            "ko": "릴스·쇼츠·네이버 클립에 맞춰 첫 장면과 자막 위치를 바꾸고 맞춤 템플릿에서 게시 문구 초안을 자동 생성합니다.",
+            "en": "Adapt openings and captions for Reels, Shorts and Naver Clip. Use a custom template to generate post drafts."
+          }
+        },
+        {
+          "title": {
+            "ko": "썸네일과 게시 일정",
+            "en": "Thumbnails and posting plan"
+          },
+          "task": {
+            "ko": "영상에서 대표 장면을 골라 다섯 가지 표지 시안을 만들고 채널별 게시 순서를 정합니다.",
+            "en": "Select key frames, design five thumbnail variations and plan the posting order for each channel."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "영상과 썸네일을 만듭니다. 공간을 넓게 왜곡하지 않고 가상 연출은 별도로 표시합니다. 검토 항목은 거래 조건과 필수 광고 표기입니다.",
+            "en": "Edit clips and thumbnails. Respect room proportions and label virtual staging. Review listing terms and required disclosures."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "4시간 · Standard",
+        "en": "4 h · Standard"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design",
+        "social"
+      ]
+    },
+    {
+      "id": "real-estate-premium",
+      "industryId": "real-estate",
+      "tier": "Premium",
+      "fieldIds": [
+        "design",
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "매물 투어 숏폼 · Premium",
+        "en": "Property tour shorts · Premium"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 5편 · 이미지 10장 · 게시 문구 · 게시 일정 자동화",
+        "en": "5 short video drafts, 10 images and captions and an automated content calendar"
+      },
+      "tools": "ChatGPT · Canva · CapCut · Make",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 8,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "공개 가능한 매물 사진과 평면도에서 대표 컷을 고르고 방문 예약과 매물 문의 문구를 작성합니다.",
+            "en": "Select from your source material (approved listing photos and plans) and draft copy for viewings and listing enquiries."
+          }
+        },
+        {
+          "title": {
+            "ko": "채널별 편집",
+            "en": "Channel edits"
+          },
+          "task": {
+            "ko": "릴스·쇼츠·네이버 클립에 맞춰 첫 장면과 자막 위치를 바꾸고 템플릿을 저장합니다.",
+            "en": "Adapt the opening and captions for Reels, Shorts and Naver Clip and save a template."
+          }
+        },
+        {
+          "title": {
+            "ko": "게시 일정 자동화",
+            "en": "Automated content calendar"
+          },
+          "task": {
+            "ko": "당근과 SNS용 변형 시안과 이미지 10장 구성을 만들고, 승인된 문구만 게시 일정표로 옮기는 자동화를 시험합니다.",
+            "en": "Plan ten stills, add Karrot and social variants and test routing approved copy into a posting calendar."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "영상과 썸네일을 만듭니다. 공간을 넓게 왜곡하지 않고 가상 연출은 별도로 표시합니다. 검토 항목은 거래 조건과 필수 광고 표기입니다.",
+            "en": "Edit clips and thumbnails. Respect room proportions and label virtual staging. Review listing terms and required disclosures."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "8시간 · Premium",
+        "en": "8 h · Premium"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design",
+        "social"
+      ]
+    },
+    {
+      "id": "health-starter",
+      "industryId": "health",
+      "tier": "Starter",
+      "fieldIds": [
+        "design"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "병원 이용 안내 숏폼 · Starter",
+        "en": "Clinic visit guide shorts · Starter"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 1편 · 이미지 2장 · 게시 문구",
+        "en": "1 short video draft, 2 images and captions"
+      },
+      "tools": "ChatGPT · Canva · CapCut",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 2,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "환자가 없는 시설 사진과 승인 안내문에서 대표 컷을 고르고 접수 위치와 방문 문의 문구를 작성합니다.",
+            "en": "Select from your source material (empty facility photos and approved notices) and draft copy for reception location and visitor enquiries."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "템플릿에 사진을 넣고 영상과 썸네일을 만듭니다. 진료 효과나 환자 사례 없이 시설 이용 순서를 안내합니다. 공개 전 광고 심의 대상 여부를 확인합니다. 검토 항목은 기관 승인과 의료광고 검토입니다.",
+            "en": "Edit clips and thumbnails. Explain visitor steps without patient stories or treatment claims. Check review requirements before release. Review institutional and advertising review."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "2시간 · Starter",
+        "en": "2 h · Starter"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design"
+      ]
+    },
+    {
+      "id": "health-standard",
+      "industryId": "health",
+      "tier": "Standard",
+      "fieldIds": [
+        "design",
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "병원 이용 안내 숏폼 · Standard",
+        "en": "Clinic visit guide shorts · Standard"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 3편 · 이미지 5장 · 게시 문구",
+        "en": "3 short video drafts, 5 images and captions"
+      },
+      "tools": "ChatGPT · Canva · CapCut",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 4,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "환자가 없는 시설 사진과 승인 안내문에서 대표 컷을 고르고 접수 위치와 방문 문의 문구를 작성합니다.",
+            "en": "Select from your source material (empty facility photos and approved notices) and draft copy for reception location and visitor enquiries."
+          }
+        },
+        {
+          "title": {
+            "ko": "채널별 편집",
+            "en": "Channel edits"
+          },
+          "task": {
+            "ko": "릴스·쇼츠·네이버 클립에 맞춰 첫 장면과 자막 위치를 바꾸고 맞춤 템플릿에서 게시 문구 초안을 자동 생성합니다.",
+            "en": "Adapt openings and captions for Reels, Shorts and Naver Clip. Use a custom template to generate post drafts."
+          }
+        },
+        {
+          "title": {
+            "ko": "썸네일과 게시 일정",
+            "en": "Thumbnails and posting plan"
+          },
+          "task": {
+            "ko": "영상에서 대표 장면을 골라 다섯 가지 표지 시안을 만들고 채널별 게시 순서를 정합니다.",
+            "en": "Select key frames, design five thumbnail variations and plan the posting order for each channel."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "영상과 썸네일을 만듭니다. 진료 효과나 환자 사례 없이 시설 이용 순서를 안내합니다. 공개 전 광고 심의 대상 여부를 확인합니다. 검토 항목은 기관 승인과 의료광고 검토입니다.",
+            "en": "Edit clips and thumbnails. Explain visitor steps without patient stories or treatment claims. Check review requirements before release. Review institutional and advertising review."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "4시간 · Standard",
+        "en": "4 h · Standard"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design",
+        "social"
+      ]
+    },
+    {
+      "id": "health-premium",
+      "industryId": "health",
+      "tier": "Premium",
+      "fieldIds": [
+        "design",
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "병원 이용 안내 숏폼 · Premium",
+        "en": "Clinic visit guide shorts · Premium"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 5편 · 이미지 10장 · 게시 문구 · 게시 일정 자동화",
+        "en": "5 short video drafts, 10 images and captions and an automated content calendar"
+      },
+      "tools": "ChatGPT · Canva · CapCut · Make",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 8,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "환자가 없는 시설 사진과 승인 안내문에서 대표 컷을 고르고 접수 위치와 방문 문의 문구를 작성합니다.",
+            "en": "Select from your source material (empty facility photos and approved notices) and draft copy for reception location and visitor enquiries."
+          }
+        },
+        {
+          "title": {
+            "ko": "채널별 편집",
+            "en": "Channel edits"
+          },
+          "task": {
+            "ko": "릴스·쇼츠·네이버 클립에 맞춰 첫 장면과 자막 위치를 바꾸고 템플릿을 저장합니다.",
+            "en": "Adapt the opening and captions for Reels, Shorts and Naver Clip and save a template."
+          }
+        },
+        {
+          "title": {
+            "ko": "게시 일정 자동화",
+            "en": "Automated content calendar"
+          },
+          "task": {
+            "ko": "당근과 SNS용 변형 시안과 이미지 10장 구성을 만들고, 승인된 문구만 게시 일정표로 옮기는 자동화를 시험합니다.",
+            "en": "Plan ten stills, add Karrot and social variants and test routing approved copy into a posting calendar."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "영상과 썸네일을 만듭니다. 진료 효과나 환자 사례 없이 시설 이용 순서를 안내합니다. 공개 전 광고 심의 대상 여부를 확인합니다. 검토 항목은 기관 승인과 의료광고 검토입니다.",
+            "en": "Edit clips and thumbnails. Explain visitor steps without patient stories or treatment claims. Check review requirements before release. Review institutional and advertising review."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "8시간 · Premium",
+        "en": "8 h · Premium"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design",
+        "social"
+      ]
+    },
+    {
+      "id": "retail-starter",
+      "industryId": "retail",
+      "tier": "Starter",
+      "fieldIds": [
+        "design"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "상품 소개 숏폼 · Starter",
+        "en": "Product spotlight shorts · Starter"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 1편 · 이미지 2장 · 게시 문구",
+        "en": "1 short video draft, 2 images and captions"
+      },
+      "tools": "ChatGPT · Canva · CapCut",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 2,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "직접 촬영한 제품과 포장 사진에서 대표 컷을 고르고 옵션 비교와 구매 안내 문구를 작성합니다.",
+            "en": "Select from your source material (original product and packaging photos) and draft copy for option comparisons and purchasing."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "템플릿에 사진을 넣고 영상과 썸네일을 만듭니다. 크기와 구성품을 과장하지 않고 사용 장면과 실제 옵션을 구분합니다. 검토 항목은 판매가와 구성품입니다.",
+            "en": "Edit clips and thumbnails. Keep scale accurate and distinguish props from included options. Review prices and included items."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "2시간 · Starter",
+        "en": "2 h · Starter"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design"
+      ]
+    },
+    {
+      "id": "retail-standard",
+      "industryId": "retail",
+      "tier": "Standard",
+      "fieldIds": [
+        "design",
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "상품 소개 숏폼 · Standard",
+        "en": "Product spotlight shorts · Standard"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 3편 · 이미지 5장 · 게시 문구",
+        "en": "3 short video drafts, 5 images and captions"
+      },
+      "tools": "ChatGPT · Canva · CapCut",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 4,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "직접 촬영한 제품과 포장 사진에서 대표 컷을 고르고 옵션 비교와 구매 안내 문구를 작성합니다.",
+            "en": "Select from your source material (original product and packaging photos) and draft copy for option comparisons and purchasing."
+          }
+        },
+        {
+          "title": {
+            "ko": "채널별 편집",
+            "en": "Channel edits"
+          },
+          "task": {
+            "ko": "릴스·쇼츠·네이버 클립에 맞춰 첫 장면과 자막 위치를 바꾸고 맞춤 템플릿에서 게시 문구 초안을 자동 생성합니다.",
+            "en": "Adapt openings and captions for Reels, Shorts and Naver Clip. Use a custom template to generate post drafts."
+          }
+        },
+        {
+          "title": {
+            "ko": "썸네일과 게시 일정",
+            "en": "Thumbnails and posting plan"
+          },
+          "task": {
+            "ko": "영상에서 대표 장면을 골라 다섯 가지 표지 시안을 만들고 채널별 게시 순서를 정합니다.",
+            "en": "Select key frames, design five thumbnail variations and plan the posting order for each channel."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "영상과 썸네일을 만듭니다. 크기와 구성품을 과장하지 않고 사용 장면과 실제 옵션을 구분합니다. 검토 항목은 판매가와 구성품입니다.",
+            "en": "Edit clips and thumbnails. Keep scale accurate and distinguish props from included options. Review prices and included items."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "4시간 · Standard",
+        "en": "4 h · Standard"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design",
+        "social"
+      ]
+    },
+    {
+      "id": "retail-premium",
+      "industryId": "retail",
+      "tier": "Premium",
+      "fieldIds": [
+        "design",
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "상품 소개 숏폼 · Premium",
+        "en": "Product spotlight shorts · Premium"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 5편 · 이미지 10장 · 게시 문구 · 게시 일정 자동화",
+        "en": "5 short video drafts, 10 images and captions and an automated content calendar"
+      },
+      "tools": "ChatGPT · Canva · CapCut · Make",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 8,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "직접 촬영한 제품과 포장 사진에서 대표 컷을 고르고 옵션 비교와 구매 안내 문구를 작성합니다.",
+            "en": "Select from your source material (original product and packaging photos) and draft copy for option comparisons and purchasing."
+          }
+        },
+        {
+          "title": {
+            "ko": "채널별 편집",
+            "en": "Channel edits"
+          },
+          "task": {
+            "ko": "릴스·쇼츠·네이버 클립에 맞춰 첫 장면과 자막 위치를 바꾸고 템플릿을 저장합니다.",
+            "en": "Adapt the opening and captions for Reels, Shorts and Naver Clip and save a template."
+          }
+        },
+        {
+          "title": {
+            "ko": "게시 일정 자동화",
+            "en": "Automated content calendar"
+          },
+          "task": {
+            "ko": "당근과 SNS용 변형 시안과 이미지 10장 구성을 만들고, 승인된 문구만 게시 일정표로 옮기는 자동화를 시험합니다.",
+            "en": "Plan ten stills, add Karrot and social variants and test routing approved copy into a posting calendar."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "영상과 썸네일을 만듭니다. 크기와 구성품을 과장하지 않고 사용 장면과 실제 옵션을 구분합니다. 검토 항목은 판매가와 구성품입니다.",
+            "en": "Edit clips and thumbnails. Keep scale accurate and distinguish props from included options. Review prices and included items."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "8시간 · Premium",
+        "en": "8 h · Premium"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design",
+        "social"
+      ]
+    },
+    {
+      "id": "education-starter",
+      "industryId": "education",
+      "tier": "Starter",
+      "fieldIds": [
+        "design"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "학원 강좌 숏폼 · Starter",
+        "en": "Course preview shorts · Starter"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 1편 · 이미지 2장 · 게시 문구",
+        "en": "1 short video draft, 2 images and captions"
+      },
+      "tools": "ChatGPT · Canva · CapCut",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 2,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "강의실 사진과 사용 허가된 교안에서 대표 컷을 고르고 설명회 예약과 강좌 상담 문구를 작성합니다.",
+            "en": "Select from your source material (classroom photos and licensed lesson materials) and draft copy for open day bookings and course enquiries."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "템플릿에 사진을 넣고 영상과 썸네일을 만듭니다. 학생 얼굴과 성적표를 사용하지 않고 실제 수업 활동을 보여줍니다. 검토 항목은 개강일과 수강료입니다.",
+            "en": "Edit clips and thumbnails. Illustrate actual activities without student faces or grades. Review start dates and fees."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "2시간 · Starter",
+        "en": "2 h · Starter"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design"
+      ]
+    },
+    {
+      "id": "education-standard",
+      "industryId": "education",
+      "tier": "Standard",
+      "fieldIds": [
+        "design",
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "학원 강좌 숏폼 · Standard",
+        "en": "Course preview shorts · Standard"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 3편 · 이미지 5장 · 게시 문구",
+        "en": "3 short video drafts, 5 images and captions"
+      },
+      "tools": "ChatGPT · Canva · CapCut",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 4,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "강의실 사진과 사용 허가된 교안에서 대표 컷을 고르고 설명회 예약과 강좌 상담 문구를 작성합니다.",
+            "en": "Select from your source material (classroom photos and licensed lesson materials) and draft copy for open day bookings and course enquiries."
+          }
+        },
+        {
+          "title": {
+            "ko": "채널별 편집",
+            "en": "Channel edits"
+          },
+          "task": {
+            "ko": "릴스·쇼츠·네이버 클립에 맞춰 첫 장면과 자막 위치를 바꾸고 맞춤 템플릿에서 게시 문구 초안을 자동 생성합니다.",
+            "en": "Adapt openings and captions for Reels, Shorts and Naver Clip. Use a custom template to generate post drafts."
+          }
+        },
+        {
+          "title": {
+            "ko": "썸네일과 게시 일정",
+            "en": "Thumbnails and posting plan"
+          },
+          "task": {
+            "ko": "영상에서 대표 장면을 골라 다섯 가지 표지 시안을 만들고 채널별 게시 순서를 정합니다.",
+            "en": "Select key frames, design five thumbnail variations and plan the posting order for each channel."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "영상과 썸네일을 만듭니다. 학생 얼굴과 성적표를 사용하지 않고 실제 수업 활동을 보여줍니다. 검토 항목은 개강일과 수강료입니다.",
+            "en": "Edit clips and thumbnails. Illustrate actual activities without student faces or grades. Review start dates and fees."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "4시간 · Standard",
+        "en": "4 h · Standard"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design",
+        "social"
+      ]
+    },
+    {
+      "id": "education-premium",
+      "industryId": "education",
+      "tier": "Premium",
+      "fieldIds": [
+        "design",
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "학원 강좌 숏폼 · Premium",
+        "en": "Course preview shorts · Premium"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 5편 · 이미지 10장 · 게시 문구 · 게시 일정 자동화",
+        "en": "5 short video drafts, 10 images and captions and an automated content calendar"
+      },
+      "tools": "ChatGPT · Canva · CapCut · Make",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 8,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "강의실 사진과 사용 허가된 교안에서 대표 컷을 고르고 설명회 예약과 강좌 상담 문구를 작성합니다.",
+            "en": "Select from your source material (classroom photos and licensed lesson materials) and draft copy for open day bookings and course enquiries."
+          }
+        },
+        {
+          "title": {
+            "ko": "채널별 편집",
+            "en": "Channel edits"
+          },
+          "task": {
+            "ko": "릴스·쇼츠·네이버 클립에 맞춰 첫 장면과 자막 위치를 바꾸고 템플릿을 저장합니다.",
+            "en": "Adapt the opening and captions for Reels, Shorts and Naver Clip and save a template."
+          }
+        },
+        {
+          "title": {
+            "ko": "게시 일정 자동화",
+            "en": "Automated content calendar"
+          },
+          "task": {
+            "ko": "당근과 SNS용 변형 시안과 이미지 10장 구성을 만들고, 승인된 문구만 게시 일정표로 옮기는 자동화를 시험합니다.",
+            "en": "Plan ten stills, add Karrot and social variants and test routing approved copy into a posting calendar."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "영상과 썸네일을 만듭니다. 학생 얼굴과 성적표를 사용하지 않고 실제 수업 활동을 보여줍니다. 검토 항목은 개강일과 수강료입니다.",
+            "en": "Edit clips and thumbnails. Illustrate actual activities without student faces or grades. Review start dates and fees."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "8시간 · Premium",
+        "en": "8 h · Premium"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design",
+        "social"
+      ]
+    },
+    {
+      "id": "fitness-starter",
+      "industryId": "fitness",
+      "tier": "Starter",
+      "fieldIds": [
+        "design"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "체험 수업 숏폼 · Starter",
+        "en": "Trial session shorts · Starter"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 1편 · 이미지 2장 · 게시 문구",
+        "en": "1 short video draft, 2 images and captions"
+      },
+      "tools": "ChatGPT · Canva · CapCut",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 2,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "공개 가능한 시설 사진과 시간표에서 대표 컷을 고르고 체험 신청과 시간표 확인 문구를 작성합니다.",
+            "en": "Select from your source material (authorised venue photos and timetable) and draft copy for trial bookings and schedule checks."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "템플릿에 사진을 넣고 영상과 썸네일을 만듭니다. 신체 변화에 대한 보장 없이 수업 동선과 준비물을 소개합니다. 검토 항목은 체험 기간과 참여 조건입니다.",
+            "en": "Edit clips and thumbnails. Show the class route and equipment without promising physical results. Review trial dates and eligibility."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "2시간 · Starter",
+        "en": "2 h · Starter"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design"
+      ]
+    },
+    {
+      "id": "fitness-standard",
+      "industryId": "fitness",
+      "tier": "Standard",
+      "fieldIds": [
+        "design",
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "체험 수업 숏폼 · Standard",
+        "en": "Trial session shorts · Standard"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 3편 · 이미지 5장 · 게시 문구",
+        "en": "3 short video drafts, 5 images and captions"
+      },
+      "tools": "ChatGPT · Canva · CapCut",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 4,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "공개 가능한 시설 사진과 시간표에서 대표 컷을 고르고 체험 신청과 시간표 확인 문구를 작성합니다.",
+            "en": "Select from your source material (authorised venue photos and timetable) and draft copy for trial bookings and schedule checks."
+          }
+        },
+        {
+          "title": {
+            "ko": "채널별 편집",
+            "en": "Channel edits"
+          },
+          "task": {
+            "ko": "릴스·쇼츠·네이버 클립에 맞춰 첫 장면과 자막 위치를 바꾸고 맞춤 템플릿에서 게시 문구 초안을 자동 생성합니다.",
+            "en": "Adapt openings and captions for Reels, Shorts and Naver Clip. Use a custom template to generate post drafts."
+          }
+        },
+        {
+          "title": {
+            "ko": "썸네일과 게시 일정",
+            "en": "Thumbnails and posting plan"
+          },
+          "task": {
+            "ko": "영상에서 대표 장면을 골라 다섯 가지 표지 시안을 만들고 채널별 게시 순서를 정합니다.",
+            "en": "Select key frames, design five thumbnail variations and plan the posting order for each channel."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "영상과 썸네일을 만듭니다. 신체 변화에 대한 보장 없이 수업 동선과 준비물을 소개합니다. 검토 항목은 체험 기간과 참여 조건입니다.",
+            "en": "Edit clips and thumbnails. Show the class route and equipment without promising physical results. Review trial dates and eligibility."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "4시간 · Standard",
+        "en": "4 h · Standard"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design",
+        "social"
+      ]
+    },
+    {
+      "id": "fitness-premium",
+      "industryId": "fitness",
+      "tier": "Premium",
+      "fieldIds": [
+        "design",
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "체험 수업 숏폼 · Premium",
+        "en": "Trial session shorts · Premium"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 5편 · 이미지 10장 · 게시 문구 · 게시 일정 자동화",
+        "en": "5 short video drafts, 10 images and captions and an automated content calendar"
+      },
+      "tools": "ChatGPT · Canva · CapCut · Make",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 8,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "공개 가능한 시설 사진과 시간표에서 대표 컷을 고르고 체험 신청과 시간표 확인 문구를 작성합니다.",
+            "en": "Select from your source material (authorised venue photos and timetable) and draft copy for trial bookings and schedule checks."
+          }
+        },
+        {
+          "title": {
+            "ko": "채널별 편집",
+            "en": "Channel edits"
+          },
+          "task": {
+            "ko": "릴스·쇼츠·네이버 클립에 맞춰 첫 장면과 자막 위치를 바꾸고 템플릿을 저장합니다.",
+            "en": "Adapt the opening and captions for Reels, Shorts and Naver Clip and save a template."
+          }
+        },
+        {
+          "title": {
+            "ko": "게시 일정 자동화",
+            "en": "Automated content calendar"
+          },
+          "task": {
+            "ko": "당근과 SNS용 변형 시안과 이미지 10장 구성을 만들고, 승인된 문구만 게시 일정표로 옮기는 자동화를 시험합니다.",
+            "en": "Plan ten stills, add Karrot and social variants and test routing approved copy into a posting calendar."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "영상과 썸네일을 만듭니다. 신체 변화에 대한 보장 없이 수업 동선과 준비물을 소개합니다. 검토 항목은 체험 기간과 참여 조건입니다.",
+            "en": "Edit clips and thumbnails. Show the class route and equipment without promising physical results. Review trial dates and eligibility."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "8시간 · Premium",
+        "en": "8 h · Premium"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design",
+        "social"
+      ]
+    },
+    {
+      "id": "hospitality-starter",
+      "industryId": "hospitality",
+      "tier": "Starter",
+      "fieldIds": [
+        "design"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "숙소·공간 투어 숏폼 · Starter",
+        "en": "Venue tour shorts · Starter"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 1편 · 이미지 2장 · 게시 문구",
+        "en": "1 short video draft, 2 images and captions"
+      },
+      "tools": "ChatGPT · Canva · CapCut",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 2,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "객실과 공용시설 사진에서 대표 컷을 고르고 객실 예약과 대관 문의 문구를 작성합니다.",
+            "en": "Select from your source material (room and shared facility photos) and draft copy for room bookings and venue hire."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "템플릿에 사진을 넣고 영상과 썸네일을 만듭니다. 실제 전망과 공용 공간을 구분하고 가상 야간 장면은 명시합니다. 검토 항목은 정원과 추가 비용입니다.",
+            "en": "Edit clips and thumbnails. Distinguish actual views from shared spaces and label simulated night scenes. Review capacity and extra charges."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "2시간 · Starter",
+        "en": "2 h · Starter"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design"
+      ]
+    },
+    {
+      "id": "hospitality-standard",
+      "industryId": "hospitality",
+      "tier": "Standard",
+      "fieldIds": [
+        "design",
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "숙소·공간 투어 숏폼 · Standard",
+        "en": "Venue tour shorts · Standard"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 3편 · 이미지 5장 · 게시 문구",
+        "en": "3 short video drafts, 5 images and captions"
+      },
+      "tools": "ChatGPT · Canva · CapCut",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 4,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "객실과 공용시설 사진에서 대표 컷을 고르고 객실 예약과 대관 문의 문구를 작성합니다.",
+            "en": "Select from your source material (room and shared facility photos) and draft copy for room bookings and venue hire."
+          }
+        },
+        {
+          "title": {
+            "ko": "채널별 편집",
+            "en": "Channel edits"
+          },
+          "task": {
+            "ko": "릴스·쇼츠·네이버 클립에 맞춰 첫 장면과 자막 위치를 바꾸고 맞춤 템플릿에서 게시 문구 초안을 자동 생성합니다.",
+            "en": "Adapt openings and captions for Reels, Shorts and Naver Clip. Use a custom template to generate post drafts."
+          }
+        },
+        {
+          "title": {
+            "ko": "썸네일과 게시 일정",
+            "en": "Thumbnails and posting plan"
+          },
+          "task": {
+            "ko": "영상에서 대표 장면을 골라 다섯 가지 표지 시안을 만들고 채널별 게시 순서를 정합니다.",
+            "en": "Select key frames, design five thumbnail variations and plan the posting order for each channel."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "영상과 썸네일을 만듭니다. 실제 전망과 공용 공간을 구분하고 가상 야간 장면은 명시합니다. 검토 항목은 정원과 추가 비용입니다.",
+            "en": "Edit clips and thumbnails. Distinguish actual views from shared spaces and label simulated night scenes. Review capacity and extra charges."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "4시간 · Standard",
+        "en": "4 h · Standard"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design",
+        "social"
+      ]
+    },
+    {
+      "id": "hospitality-premium",
+      "industryId": "hospitality",
+      "tier": "Premium",
+      "fieldIds": [
+        "design",
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "숙소·공간 투어 숏폼 · Premium",
+        "en": "Venue tour shorts · Premium"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 5편 · 이미지 10장 · 게시 문구 · 게시 일정 자동화",
+        "en": "5 short video drafts, 10 images and captions and an automated content calendar"
+      },
+      "tools": "ChatGPT · Canva · CapCut · Make",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 8,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "객실과 공용시설 사진에서 대표 컷을 고르고 객실 예약과 대관 문의 문구를 작성합니다.",
+            "en": "Select from your source material (room and shared facility photos) and draft copy for room bookings and venue hire."
+          }
+        },
+        {
+          "title": {
+            "ko": "채널별 편집",
+            "en": "Channel edits"
+          },
+          "task": {
+            "ko": "릴스·쇼츠·네이버 클립에 맞춰 첫 장면과 자막 위치를 바꾸고 템플릿을 저장합니다.",
+            "en": "Adapt the opening and captions for Reels, Shorts and Naver Clip and save a template."
+          }
+        },
+        {
+          "title": {
+            "ko": "게시 일정 자동화",
+            "en": "Automated content calendar"
+          },
+          "task": {
+            "ko": "당근과 SNS용 변형 시안과 이미지 10장 구성을 만들고, 승인된 문구만 게시 일정표로 옮기는 자동화를 시험합니다.",
+            "en": "Plan ten stills, add Karrot and social variants and test routing approved copy into a posting calendar."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "영상과 썸네일을 만듭니다. 실제 전망과 공용 공간을 구분하고 가상 야간 장면은 명시합니다. 검토 항목은 정원과 추가 비용입니다.",
+            "en": "Edit clips and thumbnails. Distinguish actual views from shared spaces and label simulated night scenes. Review capacity and extra charges."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "8시간 · Premium",
+        "en": "8 h · Premium"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design",
+        "social"
+      ]
+    },
+    {
+      "id": "architecture-starter",
+      "industryId": "architecture",
+      "tier": "Starter",
+      "fieldIds": [
+        "design"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "시공 전후 숏폼 · Starter",
+        "en": "Renovation reveal shorts · Starter"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 1편 · 이미지 2장 · 게시 문구",
+        "en": "1 short video draft, 2 images and captions"
+      },
+      "tools": "ChatGPT · Canva · CapCut",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 2,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "공개 허가를 받은 공사 전후 사진에서 대표 컷을 고르고 견적 요청과 현장 상담 문구를 작성합니다.",
+            "en": "Select from your source material (approved photos before and after work) and draft copy for quotes and site consultations."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "템플릿에 사진을 넣고 영상과 썸네일을 만듭니다. 동일한 시점의 실제 시공 사진을 비교하고 예상 이미지는 구분합니다. 검토 항목은 고객 주소 노출과 작업 범위입니다.",
+            "en": "Edit clips and thumbnails. Compare real work from matching angles and label simulations. Review address privacy and scope of work."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "2시간 · Starter",
+        "en": "2 h · Starter"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design"
+      ]
+    },
+    {
+      "id": "architecture-standard",
+      "industryId": "architecture",
+      "tier": "Standard",
+      "fieldIds": [
+        "design",
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "시공 전후 숏폼 · Standard",
+        "en": "Renovation reveal shorts · Standard"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 3편 · 이미지 5장 · 게시 문구",
+        "en": "3 short video drafts, 5 images and captions"
+      },
+      "tools": "ChatGPT · Canva · CapCut",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 4,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "공개 허가를 받은 공사 전후 사진에서 대표 컷을 고르고 견적 요청과 현장 상담 문구를 작성합니다.",
+            "en": "Select from your source material (approved photos before and after work) and draft copy for quotes and site consultations."
+          }
+        },
+        {
+          "title": {
+            "ko": "채널별 편집",
+            "en": "Channel edits"
+          },
+          "task": {
+            "ko": "릴스·쇼츠·네이버 클립에 맞춰 첫 장면과 자막 위치를 바꾸고 맞춤 템플릿에서 게시 문구 초안을 자동 생성합니다.",
+            "en": "Adapt openings and captions for Reels, Shorts and Naver Clip. Use a custom template to generate post drafts."
+          }
+        },
+        {
+          "title": {
+            "ko": "썸네일과 게시 일정",
+            "en": "Thumbnails and posting plan"
+          },
+          "task": {
+            "ko": "영상에서 대표 장면을 골라 다섯 가지 표지 시안을 만들고 채널별 게시 순서를 정합니다.",
+            "en": "Select key frames, design five thumbnail variations and plan the posting order for each channel."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "영상과 썸네일을 만듭니다. 동일한 시점의 실제 시공 사진을 비교하고 예상 이미지는 구분합니다. 검토 항목은 고객 주소 노출과 작업 범위입니다.",
+            "en": "Edit clips and thumbnails. Compare real work from matching angles and label simulations. Review address privacy and scope of work."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "4시간 · Standard",
+        "en": "4 h · Standard"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design",
+        "social"
+      ]
+    },
+    {
+      "id": "architecture-premium",
+      "industryId": "architecture",
+      "tier": "Premium",
+      "fieldIds": [
+        "design",
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "시공 전후 숏폼 · Premium",
+        "en": "Renovation reveal shorts · Premium"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 5편 · 이미지 10장 · 게시 문구 · 게시 일정 자동화",
+        "en": "5 short video drafts, 10 images and captions and an automated content calendar"
+      },
+      "tools": "ChatGPT · Canva · CapCut · Make",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 8,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "공개 허가를 받은 공사 전후 사진에서 대표 컷을 고르고 견적 요청과 현장 상담 문구를 작성합니다.",
+            "en": "Select from your source material (approved photos before and after work) and draft copy for quotes and site consultations."
+          }
+        },
+        {
+          "title": {
+            "ko": "채널별 편집",
+            "en": "Channel edits"
+          },
+          "task": {
+            "ko": "릴스·쇼츠·네이버 클립에 맞춰 첫 장면과 자막 위치를 바꾸고 템플릿을 저장합니다.",
+            "en": "Adapt the opening and captions for Reels, Shorts and Naver Clip and save a template."
+          }
+        },
+        {
+          "title": {
+            "ko": "게시 일정 자동화",
+            "en": "Automated content calendar"
+          },
+          "task": {
+            "ko": "당근과 SNS용 변형 시안과 이미지 10장 구성을 만들고, 승인된 문구만 게시 일정표로 옮기는 자동화를 시험합니다.",
+            "en": "Plan ten stills, add Karrot and social variants and test routing approved copy into a posting calendar."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "영상과 썸네일을 만듭니다. 동일한 시점의 실제 시공 사진을 비교하고 예상 이미지는 구분합니다. 검토 항목은 고객 주소 노출과 작업 범위입니다.",
+            "en": "Edit clips and thumbnails. Compare real work from matching angles and label simulations. Review address privacy and scope of work."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "8시간 · Premium",
+        "en": "8 h · Premium"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design",
+        "social"
+      ]
+    },
+    {
+      "id": "automotive-starter",
+      "industryId": "automotive",
+      "tier": "Starter",
+      "fieldIds": [
+        "design"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "차량·시공 소개 숏폼 · Starter",
+        "en": "Vehicle showcase shorts · Starter"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 1편 · 이미지 2장 · 게시 문구",
+        "en": "1 short video draft, 2 images and captions"
+      },
+      "tools": "ChatGPT · Canva · CapCut",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 2,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "차량 내외관과 작업 사진에서 대표 컷을 고르고 차량 문의와 시공 예약 문구를 작성합니다.",
+            "en": "Select from your source material (vehicle and workshop photos) and draft copy for vehicle enquiries and service bookings."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "템플릿에 사진을 넣고 영상과 썸네일을 만듭니다. 번호판을 가리고 차량의 실제 흠집과 옵션을 그대로 유지합니다. 검토 항목은 연식과 옵션 정보입니다.",
+            "en": "Edit clips and thumbnails. Mask plates and retain actual damage and equipment. Review model year and options."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "2시간 · Starter",
+        "en": "2 h · Starter"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design"
+      ]
+    },
+    {
+      "id": "automotive-standard",
+      "industryId": "automotive",
+      "tier": "Standard",
+      "fieldIds": [
+        "design",
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "차량·시공 소개 숏폼 · Standard",
+        "en": "Vehicle showcase shorts · Standard"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 3편 · 이미지 5장 · 게시 문구",
+        "en": "3 short video drafts, 5 images and captions"
+      },
+      "tools": "ChatGPT · Canva · CapCut",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 4,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "차량 내외관과 작업 사진에서 대표 컷을 고르고 차량 문의와 시공 예약 문구를 작성합니다.",
+            "en": "Select from your source material (vehicle and workshop photos) and draft copy for vehicle enquiries and service bookings."
+          }
+        },
+        {
+          "title": {
+            "ko": "채널별 편집",
+            "en": "Channel edits"
+          },
+          "task": {
+            "ko": "릴스·쇼츠·네이버 클립에 맞춰 첫 장면과 자막 위치를 바꾸고 맞춤 템플릿에서 게시 문구 초안을 자동 생성합니다.",
+            "en": "Adapt openings and captions for Reels, Shorts and Naver Clip. Use a custom template to generate post drafts."
+          }
+        },
+        {
+          "title": {
+            "ko": "썸네일과 게시 일정",
+            "en": "Thumbnails and posting plan"
+          },
+          "task": {
+            "ko": "영상에서 대표 장면을 골라 다섯 가지 표지 시안을 만들고 채널별 게시 순서를 정합니다.",
+            "en": "Select key frames, design five thumbnail variations and plan the posting order for each channel."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "영상과 썸네일을 만듭니다. 번호판을 가리고 차량의 실제 흠집과 옵션을 그대로 유지합니다. 검토 항목은 연식과 옵션 정보입니다.",
+            "en": "Edit clips and thumbnails. Mask plates and retain actual damage and equipment. Review model year and options."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "4시간 · Standard",
+        "en": "4 h · Standard"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design",
+        "social"
+      ]
+    },
+    {
+      "id": "automotive-premium",
+      "industryId": "automotive",
+      "tier": "Premium",
+      "fieldIds": [
+        "design",
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "차량·시공 소개 숏폼 · Premium",
+        "en": "Vehicle showcase shorts · Premium"
+      },
+      "audience": {
+        "ko": "소상공인 대표·매장 홍보 담당자",
+        "en": "Small business owners and local marketing staff"
+      },
+      "output": {
+        "ko": "숏폼 시안 5편 · 이미지 10장 · 게시 문구 · 게시 일정 자동화",
+        "en": "5 short video drafts, 10 images and captions and an automated content calendar"
+      },
+      "tools": "ChatGPT · Canva · CapCut · Make",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 8,
+      "sessions": [
+        {
+          "title": {
+            "ko": "원본과 메시지",
+            "en": "Source and message"
+          },
+          "task": {
+            "ko": "차량 내외관과 작업 사진에서 대표 컷을 고르고 차량 문의와 시공 예약 문구를 작성합니다.",
+            "en": "Select from your source material (vehicle and workshop photos) and draft copy for vehicle enquiries and service bookings."
+          }
+        },
+        {
+          "title": {
+            "ko": "채널별 편집",
+            "en": "Channel edits"
+          },
+          "task": {
+            "ko": "릴스·쇼츠·네이버 클립에 맞춰 첫 장면과 자막 위치를 바꾸고 템플릿을 저장합니다.",
+            "en": "Adapt the opening and captions for Reels, Shorts and Naver Clip and save a template."
+          }
+        },
+        {
+          "title": {
+            "ko": "게시 일정 자동화",
+            "en": "Automated content calendar"
+          },
+          "task": {
+            "ko": "당근과 SNS용 변형 시안과 이미지 10장 구성을 만들고, 승인된 문구만 게시 일정표로 옮기는 자동화를 시험합니다.",
+            "en": "Plan ten stills, add Karrot and social variants and test routing approved copy into a posting calendar."
+          }
+        },
+        {
+          "title": {
+            "ko": "숏폼 제작과 검수",
+            "en": "Edit and review"
+          },
+          "task": {
+            "ko": "영상과 썸네일을 만듭니다. 번호판을 가리고 차량의 실제 흠집과 옵션을 그대로 유지합니다. 검토 항목은 연식과 옵션 정보입니다.",
+            "en": "Edit clips and thumbnails. Mask plates and retain actual damage and equipment. Review model year and options."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "8시간 · Premium",
+        "en": "8 h · Premium"
+      },
+      "goal": {
+        "ko": "사용 권한이 있는 사진으로 직접 편집합니다. 목표 수량은 자막·비율 등을 바꾼 시안까지 합한 예시입니다.",
+        "en": "Edit your own or licensed photos. Example counts include versions with different captions and aspect ratios."
+      },
+      "outcomeIds": [
+        "video",
+        "design",
+        "social"
+      ]
+    }
+  ],
+  "markets": {
+    "kr": [
+      "food",
+      "beauty",
+      "real-estate",
+      "health",
+      "retail",
+      "education",
+      "fitness",
+      "hospitality",
+      "architecture",
+      "automotive",
+      "media",
+      "professional",
+      "manufacturing",
+      "finance",
+      "logistics",
+      "public"
+    ],
+    "uae": [
+      "real-estate",
+      "hospitality",
+      "public",
+      "architecture",
+      "health",
+      "logistics",
+      "finance",
+      "media",
+      "retail",
+      "education",
+      "manufacturing",
+      "professional",
+      "automotive",
+      "food",
+      "beauty",
+      "fitness"
+    ]
+  },
+  "outcomes": [
+    {
+      "id": "video",
+      "title": {
+        "ko": "AI 홍보영상",
+        "en": "Promotional videos"
+      },
+      "summary": {
+        "ko": "메뉴 릴스 · 매물 투어",
+        "en": "Menu reels and property tours"
+      }
+    },
+    {
+      "id": "design",
+      "title": {
+        "ko": "AI 광고 디자인",
+        "en": "Graphics and ads"
+      },
+      "summary": {
+        "ko": "배너 · 상품 이미지",
+        "en": "Banners and product visuals"
+      }
+    },
+    {
+      "id": "social",
+      "title": {
+        "ko": "SNS 마케팅 자동화",
+        "en": "Social media automation"
+      },
+      "summary": {
+        "ko": "홍보 문구 · 게시 일정",
+        "en": "Post drafts and scheduling"
+      }
+    },
+    {
+      "id": "docs",
+      "title": {
+        "ko": "문서·보고서 자동화",
+        "en": "Document workflows"
+      },
+      "summary": {
+        "ko": "서류 분류 · 보고 초안",
+        "en": "File triage and draft reports"
+      }
+    },
+    {
+      "id": "crm",
+      "title": {
+        "ko": "고객관리 자동화",
+        "en": "Customer workflows"
+      },
+      "summary": {
+        "ko": "상담 · 예약 · 후속 연락",
+        "en": "Enquiries, bookings and reminders"
+      }
+    },
+    {
+      "id": "analytics",
+      "title": {
+        "ko": "데이터 분석",
+        "en": "Data analytics"
+      },
+      "summary": {
+        "ko": "판매 예측 · 운영 대시보드",
+        "en": "Forecasts and dashboards"
+      }
+    },
+    {
+      "id": "app",
+      "title": {
+        "ko": "웹·앱 개발",
+        "en": "Web and app development"
+      },
+      "summary": {
+        "ko": "예약 앱 · 검색 서비스",
+        "en": "Booking apps and search"
+      }
+    },
+    {
+      "id": "agent",
+      "title": {
+        "ko": "AI 에이전트",
+        "en": "AI agents"
+      },
+      "summary": {
+        "ko": "사내 자료 검색 · 상담 지원",
+        "en": "Knowledge search and support"
+      }
+    },
+    {
+      "id": "xr",
+      "title": {
+        "ko": "3D·XR 콘텐츠",
+        "en": "3D and XR"
+      },
+      "summary": {
+        "ko": "공간 투어 · 가상 쇼룸",
+        "en": "Virtual tours and showrooms"
       }
     }
-  ]
+  ],
+  "outcomeOrder": {
+    "kr": [
+      "video",
+      "design",
+      "social",
+      "docs",
+      "crm",
+      "analytics",
+      "app",
+      "agent",
+      "xr"
+    ],
+    "uae": [
+      "docs",
+      "video",
+      "crm",
+      "design",
+      "analytics",
+      "agent",
+      "social",
+      "app",
+      "xr"
+    ]
+  }
 };
