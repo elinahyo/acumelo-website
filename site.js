@@ -176,8 +176,8 @@
     return icon;
   }
   function sectorEnquiry(industry,program) {
-    const link = pageLink('contact',label('맞춤 교육 문의','Enquire about training')+' ↗','line-link');
-    link.href += '&industry='+industry.id+(program ? '&program='+program.id : '');
+    const link = pageLink('contact',label('맞춤 교육 문의','Enquire about training')+' →','line-link');
+    link.href += '&kind=education&industry='+industry.id+(program ? '&program='+program.id : '');
     return link;
   }
   const marketId = () => routeUrl().searchParams.get('market') === 'uae' ? 'uae' : 'kr';
@@ -210,12 +210,13 @@
       button.onclick = () => {
         if (id===marketId()) return;
         const url = routeUrl();
+        if(activePage==='contact') url.searchParams.set('kind',enquiryKind());
         url.searchParams.set('page',activePage);
         url.searchParams.set('market',id);
         url.searchParams.set('lang',lang);
         history.pushState({},'',browserHref(url));
         setLanguage(lang,false);
-        document.querySelector('[data-market="'+id+'"]')?.focus({preventScroll:true});
+        document.querySelector('main > section:not([hidden]) [data-market="'+id+'"]')?.focus({preventScroll:true});
       };
       bar.append(button);
     }
@@ -241,17 +242,17 @@
       programs.some(p=>p.industryId===industry.id && p.tier);
     const summary = marketId()==='uae' && industry.uaeSummary || industry.summary;
     body.append(el('span','sector-action',number(i+1)+'  /  '+(short ?
-      label('단기 과정 포함','Short workshops available') : label('패키지 살펴보기','Explore programmes'))),
+      label('단기 과정 포함','Short workshops available') : label('서비스 살펴보기','Explore services'))),
       el('h2','',local(industry.title)),el('p','',local(summary)));
     link.append(sectorIcon(industry.id),body,el('span','','→'));
     return link;
   }
   function homeDiscovery() {
+    studio.hero();
     const box = $('#discover');
     box.replaceChildren();
-    const top = el('div','section-heading');
-    top.append(el('span','small-caps','ACUMELO   /   PROJECTS'),marketSwitch());
-    const heading = el('h2','page-title',label('무엇을 만들고 싶으신가요?','What do you want to create?'));
+    studio.discovery(box);
+    const heading = el('h2','discover-title',label('결과물로 교육 찾기','Find training by output'));
     const grid = el('div','outcome-grid');
     for (const item of orderedOutcomes()) {
       const link = catalogLink('industries',undefined,'package-card outcome-card',new URLSearchParams({view:'results',outcome:item.id}));
@@ -261,7 +262,7 @@
       link.append(visual,body,el('span','','→'));
       grid.append(link);
     }
-    box.append(top,heading,grid);
+    box.append(heading,grid);
     const feature = el('div','short-feature');
     const text = el('div');
     text.append(el('h3','',label('소상공인 숏폼 실습','Short video workshops for small businesses')),
@@ -270,30 +271,30 @@
     const title = el('h2','discover-title',marketName(marketId())+label(' 추천 산업',' · Featured industries'));
     const sectors = el('div','course-list');
     marketIndustries().slice(0,4).forEach((s,i)=>sectors.append(sectorCard(s,i,new URLSearchParams())));
-    const more = pageLink('industries',label('산업별 교육 보기','Explore industries')+' →','line-link other-sector');
+    const more = pageLink('industries',label('산업별 서비스 보기','Explore industries')+' →','line-link other-sector');
     if (marketId()==='kr') box.append(feature,title,sectors,more);
-    else box.append(title,sectors,more,feature);
+    else box.append(title,sectors,more,studio.featured(),feature);
   }
   function industryList(section) {
     const top = el('div','section-heading');
     const index = el('p','section-index');
-    index.append(el('span','','02'),el('span','',t('navIndustries')));
+    index.append(el('span','','03'),el('span','',t('navIndustries')));
     top.append(index,marketSwitch());
     const intro = el('div','section-intro');
-    const views = {sectors:label('산업별 교육','Industries'), results:label('결과물로 찾기','By output'), short:label('소상공인 단기 과정','Short workshops')};
+    const views = {sectors:label('산업별 서비스','Industries'), results:label('결과물로 찾기','By output'), short:label('소상공인 단기 과정','Short workshops')};
     const params = routeUrl().searchParams;
     const view = Object.hasOwn(views,params.get('view')) ? params.get('view') : 'sectors';
     const short = view==='short', bySector = view==='sectors';
-    const heading = bySector ? label('우리 산업에 맞는 AI,\n우리 업무에 필요한 교육.','AI for your industry.\nBuilt around your work.') :
+    const heading = bySector ? label('산업에 맞는 AI 서비스','AI for your industry') :
       short ? label('소상공인 숏폼 실습','Short video workshops') : label('무엇을 만들고 싶으신가요?','What do you want to create?');
     const lead = bySector ? (marketId()==='kr' ?
-      label('매장 홍보영상부터 예약 관리까지, 업종을 선택하고 실습에서 만들 결과물을 살펴보세요.','Explore local business projects from promotional videos to booking workflows.') :
-      label('다국어 콘텐츠 제작과 문서 자동화 등 팀의 업무에 맞는 프로젝트를 살펴보세요.','Explore multilingual content, document workflows and other team projects for the UAE.')) :
+      label('업종을 선택해 제작 대행, 직접 배우는 교육, 업무 자동화를 비교하세요.','Choose an industry to compare production, training and automation.') :
+      label('기업 교육부터 다국어 영상 제작과 문서 자동화까지 팀에 맞는 서비스를 살펴보세요.','Find training, multilingual production and document automation for UAE teams.')) :
       short ? label('2시간 Starter, 4시간 Standard, 8시간 Premium 중에서 선택하세요. 직접 편집하는 교육으로, 제시된 수량은 변형 시안을 포함한 실습 목표입니다.','Choose Starter (2 h), Standard (4 h) or Premium (8 h). You edit your own content. Sample quantities include variations.') :
         label('필요한 결과물과 산업을 선택해 관련 교육 패키지 예시를 비교하세요.','Choose a deliverable and an industry to compare relevant sample programmes.');
     intro.append(el('h1','page-title',heading),el('p','',lead));
     const nav = el('nav','learning-tabs sector-tabs catalog-views');
-    nav.setAttribute('aria-label',label('교육 탐색','Browse programmes'));
+    nav.setAttribute('aria-label',label('산업과 교육 탐색','Browse industries and programmes'));
     for (const [key,name] of Object.entries(views)) {
       const link = pageLink('industries',name,'learning-tab');
       link.dataset.view=key;
@@ -354,7 +355,7 @@
     const more = el('button','line-link other-sector');
     more.type='button';
     more.onclick=()=>change('all',params.has('all')?'':'1');
-    section.append(top,intro,nav,controls,status,grid,more,pageLink('contact',label('맞춤 교육 문의하기','Discuss tailored training')+' ↗','line-link other-sector'));
+    section.append(top,intro,nav,controls,status,grid,more,pageLink('contact',label('서비스 문의','Contact us')+' →','line-link other-sector'));
     function change(key,value) {
       if (key!=='all') params.delete('all');
       if (value) params.set(key,value); else params.delete(key);
@@ -386,6 +387,7 @@
         if (type!=='all' && !industry.customers.includes(type)) continue;
         if (selected('sector') && selected('sector')!==industry.id) continue;
         const context = [...Object.values(industry.summary), ...Object.values(industry.uaeSummary || {})];
+        if(bySector) context.push(...Object.values(content.studio.sectors[industry.id]).flatMap(value=>Object.values(value)));
         const list=available.filter(p=>{
           if (!short && p.tier && teamOnly(params)) return false;
           if (p.industryId!==industry.id) return false;
@@ -454,10 +456,12 @@
     if (source) back.href += '&packages='+filter;
     else if (program && !direct) back.href += '&tab=programs';
     const top = el('div','section-heading');
-    top.append(back,el('span','small-caps',label('교육 구성 예시','SAMPLE PROGRAMME')));
+    top.append(back,program ? el('span','small-caps',label('교육 구성 예시','SAMPLE PROGRAMME')) : marketSwitch());
     const hero = el('header','sector-heading');
     hero.append(sectorIcon(industry.id),el('h1','page-title',sectorTitle()));
-    section.append(top,hero,el('p','course-lead',program ? local(program.goal) : local(industry.intro)));
+    section.append(top,hero);
+    if (!program && !studio.industryView(section,industry)) return;
+    section.append(el('p','course-lead',program ? local(program.goal) : local(industry.intro)));
     const info = el('dl','learning-field-summary');
     const row = (k,v) => info.append(el('dt','',k),el('dd','',v));
     row(copy.audience,local((program || industry).audience));
@@ -528,9 +532,48 @@
     }
     panel.append(sectorEnquiry(industry,program));
   }
+  function enquiryKind() {
+    const params=routeUrl().searchParams;
+    if (Object.hasOwn(studio.kinds(),params.get('kind'))) return params.get('kind');
+    return marketId()==='uae' || ['program','industry','field','instructor'].some(key=>params.has(key)) ? 'education':'production';
+  }
+  function enquiryHeader(kind,industry) {
+    const titles = {
+      production:label('무엇을 만들어 드릴까요?','What can we create for you?'),
+      automation:label('어떤 일을 반복하시나요?','Which tasks repeat?'),
+      development:label('프로젝트를 소개해 주세요.','Tell us about your project.'),
+      education:t('contactTitle')
+    };
+    const prompts = {
+      production:label('제품, 목표 고객, 참고할 영상이나 이미지, 게시 채널을 알려주세요.','Describe the product, audience, reference material and channels.'),
+      automation:label('지금 쓰는 도구와 반복 업무, 검토가 필요한 단계를 알려주세요. 개인정보나 기밀 자료는 제외해 주세요.','Describe your tools, repetitive tasks and review steps. Leave out confidential or personal data.'),
+      development:label('사용자와 실행 환경, 구현하고 싶은 기능을 알려주세요.','Describe the users, target devices and features you have in mind.'),
+      education:t('contactBody')
+    };
+    const nav=el('nav','learning-tabs sector-tabs');
+    nav.setAttribute('aria-label',label('문의 유형','Enquiry type'));
+    for(const [id,title] of Object.entries(studio.kinds())){
+      const a=pageLink('contact',title,'learning-tab');
+      a.href+='&kind='+id+(industry?'&industry='+industry.id:'');
+      if (id===kind) {
+        a.href=location.href;
+        a.setAttribute('aria-current','page');
+      }
+      nav.append(a);
+    }
+    $('#enquiry-kinds').replaceChildren(nav);
+    $('#contact-title').textContent=titles[kind];
+    $('[data-i18n=contactBody]').textContent=prompts[kind];
+    $('[data-i18n=formMessage]').textContent=kind==='education'?t('formMessage'):label('요청 내용 *','Project requirements *');
+    $('#enquiry').placeholder=kind==='education'?t('messagePlaceholder'):prompts[kind];
+    $('#download-enquiry').textContent=label('문안 저장 (.txt)','Save draft (.txt)');
+    $('#contact .section-heading').lastElementChild.replaceWith(marketSwitch());
+  }
   function industryForm() {
     const params = routeUrl().searchParams;
     const industry = findIndustry(params.get('industry'));
+    const kind=enquiryKind();
+    enquiryHeader(kind,industry);
     const items = programs.filter(p=>p.industryId === industry?.id);
     const program = items.find(p=>p.id === params.get('program'));
     const options = $('#industry-options');
@@ -549,7 +592,9 @@
       select.value = selected?.id || '';
       select.addEventListener('change',()=>{
         const url = routeUrl();
-        for (const key of ['program','field','instructor','topics']) url.searchParams.delete(key);
+        if (kind==='education') for (const key of ['program','field','instructor','topics']) url.searchParams.delete(key);
+        if (id==='industry' || id==='service') url.searchParams.delete('work');
+        url.searchParams.set('kind',kind);
         url.searchParams.set(id,select.value);
         history.replaceState({},'',browserHref(url));
         showPage('contact',false,false);
@@ -559,30 +604,53 @@
       options.append(row);
     }
     selectField('industry',label('산업 분야','Industry'),marketIndustries(),industry);
-    if (items.length) selectField('program',label('교육 패키지 예시','Sample programme'),items,program);
-    $('#topic').parentElement.hidden = Boolean(industry);
-    if (!industry) return;
-    const group = el('fieldset','interest');
-    group.append(el('legend','',t('formTopic')));
-    const ids = params.has('topics') ? params.get('topics').split(',') : program?.fieldIds || [];
-    for (const field of t('fields')) {
-      const box = el('input');
-      box.type = 'checkbox';
-      box.value = field.id;
-      box.checked = ids.includes(field.id);
-      const name = el('label');
-      name.append(box,field.title);
-      group.append(name);
+    const training = kind==='education';
+    $('#topic').parentElement.hidden = !training || Boolean(industry);
+    if (!training) {
+      const services = content.studio.services.filter(s=>s.kind===kind);
+      const service = services.find(s=>s.id===params.get('service')) || (!params.has('service') && services.length===1?services[0]:null);
+      selectField('service',label('희망 서비스','Service'),services,service);
+      if (kind==='production') {
+        const plans=content.studio.plans.map(p=>({id:p.id,title:studio.cycleLabel(p)+' · '+p.name+' · '+studio.amount(p)}));
+        const plan=studio.planById(params.get('plan'));
+        selectField('plan',label('제작 상품','Production plan'),plans,plan);
+        if (plan) details.append(el('p','quote-note',studio.units(plan)+' · '+local(plan.scope)+' · '+label('참고 견적','Estimate only')));
+      }
+      const work=studio.workById(params.get('work'));
+      if (work && work.industry===industry?.id && work.service===service?.id) {
+        const note=el('p','quote-note',label('참고 데모','Reference demo')+' · '+local(work.title));
+        note.id='demo-reference';
+        details.append(note);
+      }
+    } else if (industry) {
+      selectField('program',label('교육 패키지 예시','Sample programme'),items,program);
+      const group = el('fieldset','interest');
+      group.append(el('legend','',t('formTopic')));
+      const ids = params.has('topics') ? params.get('topics').split(',') : program?.fieldIds || [];
+      for (const field of t('fields')) {
+        const box = el('input');
+        box.type = 'checkbox';
+        box.value = field.id;
+        box.checked = ids.includes(field.id);
+        const name = el('label');
+        name.append(box,field.title);
+        group.append(name);
+      }
+      group.addEventListener('change',()=>{
+        const url = routeUrl();
+        url.searchParams.set('topics',[...group.querySelectorAll(':checked')].map(box=>box.value).join(','));
+        history.replaceState({},'',browserHref(url));
+      });
+      details.append(group);
     }
-    group.addEventListener('change',()=>{
-      const url = routeUrl();
-      url.searchParams.set('topics',[...group.querySelectorAll(':checked')].map(box=>box.value).join(','));
-      history.replaceState({},'',browserHref(url));
-    });
-    details.append(group);
-    for (const [id,ko,en] of [
-      ['audience','교육 대상','Participants'],['size','예상 인원','Group size'],['hours','희망 교육시간','Preferred duration'],
-      ['format','교육 방식','Delivery format'],['schedule','희망 일정','Preferred dates'],['output','희망 결과물','Desired output'],['reply','회신 연락처','Contact details']
+    const fields={
+      education:[['audience','교육 대상','Participants'],['size','예상 인원','Group size'],['hours','희망 교육시간','Preferred duration'],['format','교육 방식','Delivery format']],
+      production:[['channels','게시 채널','Channels'],['materials','보유 사진·영상·자료','Available assets']],
+      automation:[['systems','현재 사용 도구','Current tools'],['volume','업무 빈도·처리량','Frequency and volume']],
+      development:[['platform','플랫폼·기기','Platform and devices'],['scope','필수 기능','Core features']]
+    };
+    for (const [id,ko,en] of [...fields[kind],
+      ['schedule','희망 일정','Preferred dates'],['output','희망 결과물','Desired output'],['reply','회신 연락처','Contact details']
     ]) {
       const row = el('div','field');
       const name = el('label','',label(ko,en));
@@ -599,22 +667,29 @@
     }
   }
   function enquiryLines(topic) {
-    if (!$('#industry')?.value) return [t('formTopic') + ': ' + topic];
+    const kind=enquiryKind();
     const result = [label('시장','Market')+': '+marketName(marketId())];
     for (const select of document.querySelectorAll('#industry-options select')) {
       if (select.value) result.push(select.labels[0].textContent+': '+select.selectedOptions[0].text);
     }
+    const service = $('#service')?.value;
+    const industry = $('#industry')?.value;
+    if (industry && service && content.studio.sectors[industry][service]) {
+      result.push(label('참고 서비스','Service example')+': '+local(content.studio.sectors[industry][service]));
+    }
     const chosen = findProgram($('#program')?.value);
     if (chosen) result.push(label('과정 예시 시간','Sample duration')+': '+chosen.hours+label('시간',' h'));
     const interests = [...document.querySelectorAll('.interest :checked')].map(box=>box.parentElement.textContent);
-    result.push(t('formTopic')+': '+(interests.join(', ') || t('topicAny')));
+    if (kind==='education') result.push(t('formTopic')+': '+($('#industry')?.value?interests.join(', ')||t('topicAny'):topic));
+    for (const note of document.querySelectorAll('#industry-details .quote-note')) result.push(note.textContent);
     for (const input of document.querySelectorAll('#industry-details .field input')) {
       if (input.value.trim()) result.push(input.labels[0].textContent+': '+input.value.trim());
     }
     return result;
   }
   let selectedTeachingField = '';
-  const pages = ['home', 'lectures', 'people', 'about', 'contact', ...fieldIds, ...instructorIds, ...industryPages];
+  const dynamicPages = ['studio','portfolio', ...fieldIds, ...instructorIds, ...industryPages];
+  const pages = ['home','lectures','people','about','contact',...dynamicPages];
   function pauseVideos(except) {
     document.querySelectorAll('video').forEach(video => { if (video !== except) video.pause(); });
   }
@@ -622,7 +697,7 @@
     if (event.target instanceof HTMLVideoElement) pauseVideos(event.target);
   }, true);
   document.addEventListener('visibilitychange', () => { if (document.hidden) pauseVideos(); });
-  [...fieldIds, ...instructorIds, ...industryPages].forEach(id => {
+  dynamicPages.forEach(id => {
     const section = el('section', 'section ' + (instructorIds.includes(id) ? 'instructor-page' : 'course-page'));
     section.id = id; section.hidden = true;
     $('#lectures').after(section);
@@ -656,6 +731,12 @@
     return pages.includes(requested) ? requested : pages.includes(legacyHash) ? legacyHash : 'home';
   }
   function updatePageTitle() {
+    if (activePage==='studio' || activePage==='portfolio') {
+      const current = routeUrl().searchParams;
+      const detail = activePage==='studio'?studio.serviceById(current.get('service')):studio.workById(current.get('work'));
+      document.title = (detail?local(detail.title):activePage==='studio'?t('navStudio'):t('navPortfolio'))+' — Acumelo';
+      return;
+    }
     if (industryPages.includes(activePage)) {
       document.title = sectorTitle() + ' — Acumelo';
       return;
@@ -667,8 +748,7 @@
     document.title = activePage === 'home' ? t('title') : (course ? course.title : memberTitle || t(keys[activePage])) + ' — Acumelo';
   }
   function updatePageLinks() {
-    document.querySelectorAll('[data-page-link]').forEach(link => {
-      if (link.closest('.sector-tabs')) return;
+    document.querySelectorAll('.sidebar [data-page-link]').forEach(link => {
       if (link.dataset.pageLink === 'industries' && industryPages.includes(activePage)) link.setAttribute('aria-current','location');
       else if (link.dataset.pageLink === activePage) link.setAttribute('aria-current', 'page');
       else if (link.closest('.main-nav') && link.dataset.pageLink === 'lectures' && (fieldIds.includes(activePage))) link.setAttribute('aria-current', 'location');
@@ -689,7 +769,7 @@
       if (!field && !requested.has('industry')) $('#topic').value = '';
       if (fieldIds.includes(field) && (!member || member.teachingFieldIds.includes(field))) $('#topic').value = field;
       document.getElementById('enquiry-context')?.remove();
-      if (member && member.teachingFieldIds.includes(field)) {
+      if (enquiryKind()==='education' && member && member.teachingFieldIds.includes(field)) {
         const note = el('p', 'learning-note', member.name[lang] + ' · ' + t('fields').find(c => c.id === field).title);
         note.id = 'enquiry-context'; form.prepend(note);
       }
@@ -730,22 +810,25 @@
         if (!$('#enquiry-result').hidden) $('#enquiry-draft').value = buildDraft();
         $('#form-status').textContent = '';
       }
-      const samePage = activePage === page && !link.closest('.learning-panel,.profile-assignments,.catalog-views');
+      const samePage = activePage === page && link.closest('.sector-tabs') && !link.closest('.catalog-views');
       const target = new URL(link.href, location.href);
       if (target.href !== location.href) {
         try { history.pushState({ page }, '', target.href); }
         catch { location.href = link.href; return; }
       }
       showPage(page, true, !samePage);
-      if (link.closest('.sector-tabs') && !link.closest('.catalog-views')) {
-        const selected = $('.sector-tabs [aria-current=page]');
+      if (samePage) {
+        const selected = [...document.querySelectorAll('main > section:not([hidden]) .sector-tabs [aria-current=page]')].find(a=>a.href===target.href);
+        if (!selected) return;
         selected.focus({preventScroll:true});
         selected.closest('nav').scrollIntoView({block:'nearest'});
       }
   });
   window.addEventListener('popstate', () => {
     const page = pageFromLocation();
-    refreshLinks();
+    const next=routeUrl().searchParams.get('lang');
+    if (['ko','en'].includes(next) && next!==lang) setLanguage(next,false,false);
+    else refreshLinks();
     showPage(page, false, page !== activePage);
   });
   function pageLink(page, text, className = '') {
@@ -796,14 +879,23 @@
     icon.width = 48; icon.height = 48; icon.setAttribute('aria-hidden', 'true');
     return icon;
   }
+  const studio = window.createStudio({el,label,local,pageLink,routeUrl,marketId,marketSwitch,marketIndustries,
+    findIndustry,sectorIcon,fieldIcon,player,t,catalogLink,
+    filterPortfolio(href) {
+      history.pushState({},'',href);
+      showPage('portfolio',false,false);
+      $('.portfolio-tools select').focus({preventScroll:true});
+    }});
   function renderActivePage() {
     // Unmounted contexts contain no hidden media, captions or stale playback.
     pauseVideos();
-    [...fieldIds, ...instructorIds, ...industryPages].forEach(id => document.getElementById(id).replaceChildren());
+    dynamicPages.forEach(id => document.getElementById(id).replaceChildren());
     const member = content.members.find(m => m.id === activePage);
     const course = t('fields').find(c => c.id === activePage);
     $('#discover').replaceChildren();
     if (activePage === 'home') homeDiscovery();
+    else if (activePage === 'studio') studio.studioPage($('#studio'));
+    else if (activePage === 'portfolio') studio.portfolio($('#portfolio'));
     else if (activePage === 'industries') industryList($('#industries'));
     else if (industryPages.includes(activePage)) sectorDetail(document.getElementById(activePage));
     else if (member) renderInstructorPage(member, content.members.indexOf(member));
@@ -983,7 +1075,7 @@
           panel.append(links);
         }
         const enquiry = pageLink('contact', t('courseEnquiry') + ' →', 'line-link');
-        enquiry.href += '&field=' + course.id + (member ? '&instructor=' + member.id : '');
+        enquiry.href += '&kind=education&field=' + course.id + (member ? '&instructor=' + member.id : '');
         enquiry.dataset.course = course.id; panel.append(enquiry);
       } else renderRecords(panel,course,member,state.tab);
     }
@@ -1097,8 +1189,10 @@
     const selected = t('fields').find(c => c.id === $('#topic').value);
     const topic = selected ? selected.title + ' / ' + selected.subtitle : t('topicAny');
     const member = content.members.find(m => m.id === routeUrl().searchParams.get('instructor') && m.teachingFieldIds.includes(selected?.id));
-    return [t('subject'), '', t('formOrganization') + ': ' + org, ...enquiryLines(topic),
-      ...(member ? [t('profileLabel') + ': ' + member.name[lang]] : []), '', t('draftBodyLabel'), $('#enquiry').value.trim()].join('\n');
+    const training = enquiryKind()==='education';
+    const subject=training?t('subject'):'[Acumelo] '+studio.kinds()[enquiryKind()];
+    return [subject, '', t('formOrganization') + ': ' + org, ...enquiryLines(topic),
+      ...(training && member ? [t('profileLabel') + ': ' + member.name[lang]] : []), '', training?t('draftBodyLabel'):label('요청 내용','Requirements'), $('#enquiry').value.trim()].join('\n');
   }
   $('#discover-jump').addEventListener('click', event => {
     event.preventDefault();
@@ -1109,12 +1203,12 @@
   });
   function refreshLinks() {
     document.querySelectorAll('[data-static-page]').forEach(link => link.href=pageUrl(link.dataset.staticPage));
-    $('#discover-jump').textContent = label('결과물로 찾기 ↓','Explore projects ↓');
-    $('#discover').setAttribute('aria-label',label('결과물로 찾기','Explore projects'));
+    $('#discover-jump').textContent = label('서비스 살펴보기 ↓','Explore services ↓');
+    $('#discover').setAttribute('aria-label',label('서비스 탐색','Explore services'));
     renderCourses();
     renderPeople();
   }
-  function setLanguage(next, save = true) {
+  function setLanguage(next, save = true, redraw = true) {
     pauseVideos();
     lang = next;
     if (save) {
@@ -1137,7 +1231,8 @@
     $('.languages').setAttribute('aria-label', t('language'));
     menuButton.querySelector('[data-i18n]').textContent = t(menuOpen ? 'menuClose' : 'menu');
 
-    refreshLinks(); renderSequences(); renderActivePage();
+    refreshLinks(); renderSequences();
+    if (redraw) renderActivePage();
     const selected = $('#topic').value;
     $('#topic').replaceChildren();
     const first = el('option', '', t('topicAny')); first.value = ''; $('#topic').append(first);
@@ -1146,7 +1241,7 @@
     if (!$('#enquiry-result').hidden) $('#enquiry-draft').value = buildDraft();
     $('#form-status').textContent = '';
     $('#enquiry').setCustomValidity('');
-    if (save && activePage === 'contact') {
+    if (redraw && activePage === 'contact') {
       const selectedTopic = $('#topic').value;
       showPage('contact',false,false);
       $('#topic').value = selectedTopic;
@@ -1179,6 +1274,15 @@
       history.replaceState(history.state,'',browserHref(url));
     }
     if (!$('#enquiry-result').hidden) $('#enquiry-draft').value = buildDraft(); });
+  $('#download-enquiry').addEventListener('click',()=>{
+    const file=new Blob(['\ufeff',buildDraft()],{type:'text/plain;charset=utf-8'});
+    const url=URL.createObjectURL(file);
+    const download=el('a');
+    download.download='Acumelo-'+enquiryKind()+'.txt';
+    download.href=url;
+    download.click();
+    setTimeout(()=>URL.revokeObjectURL(url),10000);
+  });
   $('#copy-enquiry').addEventListener('click', async () => {
     try {
       if (!navigator.clipboard || !window.isSecureContext) throw new Error('Clipboard unavailable');
@@ -1224,6 +1328,6 @@
   });
   const languageParam = routeUrl().searchParams.get('lang');
   if (['en','ko'].includes(languageParam)) lang = languageParam;
-  setLanguage(lang, false);
+  setLanguage(lang, false, false);
   showPage(pageFromLocation());
 })();

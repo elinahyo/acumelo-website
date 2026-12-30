@@ -11,7 +11,7 @@ COMMIT='83c62e30d87daa70216dab6b984d00d20d96d585'
 UA='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
 def get(url):
  with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':UA}),timeout=60) as r:return r.read()
-text=''.join((ROOT/p).read_text(encoding='utf-8') for p in ['content.js','source.html','site.js'])
+text=''.join((ROOT/p).read_text(encoding='utf-8') for p in ['content.js','source.html','site.js','studio.js','studio-data.js'])
 ko=sorted(set(c for c in text if 0xAC00<=ord(c)<=0xD7AF or 0x1100<=ord(c)<=0x11FF or 0x3130<=ord(c)<=0x318F))
 manifest={'sourceCommit':COMMIT,'license':'SIL Open Font License 1.1','files':[],'koreanCharacters':len(ko)};faces=[]
 for folder,family,weight in [('nunito','Nunito','400 900'),('jua','Jua','400'),('notosanskr','Noto Sans KR','400 800')]:
