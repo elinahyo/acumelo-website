@@ -80,9 +80,9 @@
   }
   function caseDetail(card, item) {
     const back = pageLink(activePage, '← ' + t('learning').cases, 'line-link');
-    const url = new URL(location.href);
+    const url = routeUrl();
     url.searchParams.delete('case');
-    back.href = url.href;
+    back.href = browserHref(url);
     card.prepend(back);
     facts(card,item,[
       ['industry','산업군','Industry'],['client','고객사·기관','Client'],
@@ -106,7 +106,7 @@
     const cases = tab === 'cases';
     const records = curriculum ? content.curricula : cases ? content.cases : content.videos;
     const cards = [];
-    const requested = cases && new URL(location.href).searchParams.get('case');
+    const requested = cases && routeUrl().searchParams.get('case');
     for (const item of records) {
       if (item.status !== 'approved' || (requested && item.id !== requested)) continue;
       const ids = cases ? item.courseIds : [item.courseId];
@@ -131,9 +131,9 @@
         if (requested) caseDetail(card,item);
         else {
           const link = pageLink(activePage,label('사례 자세히 보기','View case study') + ' →','line-link');
-          const url = new URL(location.href);
+          const url = routeUrl();
           url.searchParams.set('case',item.id);
-          link.href = url.href;
+          link.href = browserHref(url);
           card.append(link);
         }
       } else {
@@ -177,17 +177,29 @@
     $('#lectures').after(section);
   });
   let activePage = 'home';
-  function pageFromLocation() {
-    const requested = resolvePage(new URL(location.href).searchParams.get('page'));
-    const legacyHash = resolvePage(location.hash.slice(1));
-    return pages.includes(requested) ? requested : pages.includes(legacyHash) ? legacyHash : 'home';
+  // HTML Preview reserves the query string for the source file and sets an external base.
+  const embedded = location.hostname === 'htmlpreview.github.io';
+  function routeUrl() {
+    const url = new URL(location.href);
+    if (embedded) {
+      url.search = url.hash.startsWith('#page=') ? url.hash.slice(1) : '';
+      url.hash = '';
+    }
+    return url;
+  }
+  function browserHref(url) {
+    if (!embedded) return url.href;
+    const outer = new URL(location.href);
+    outer.hash = url.search.slice(1);
+    return outer.href;
   }
   function pageUrl(page) {
-    const url = new URL(location.href);
-    url.hash = '';
-    url.searchParams.set('page', page);
-    url.searchParams.delete('field'); url.searchParams.delete('tab');
-    return url.pathname + url.search;
+    return browserHref(new URL('?page=' + page,location.href));
+  }
+  function pageFromLocation() {
+    const requested = resolvePage(routeUrl().searchParams.get('page'));
+    const legacyHash = resolvePage(location.hash.slice(1));
+    return pages.includes(requested) ? requested : pages.includes(legacyHash) ? legacyHash : 'home';
   }
   function updatePageTitle() {
     const keys = { lectures: 'navLectures', people: 'navPeople', about: 'navAbout', contact: 'navContact' };
@@ -210,7 +222,7 @@
     toggleMenu(false);
     renderActivePage();
     if (activePage === 'contact') {
-      const requested = new URL(location.href).searchParams;
+      const requested = routeUrl().searchParams;
       const field = fieldAlias(requested.get('field'));
       const member = content.members.find(m => m.id === requested.get('instructor'));
       if (fieldIds.includes(field) && (!member || member.teachingFieldIds.includes(field))) $('#topic').value = field;
@@ -238,11 +250,11 @@
       heading.focus({ preventScroll: true });
     }
   }
-  document.querySelectorAll('a[href^="#"]').forEach(link => {
+  document.querySelectorAll('a[href*="#"]').forEach(link => {
     const page = link.hash.slice(1);
     if (!pages.includes(page)) return;
     link.dataset.pageLink = page;
-    link.href = '?page=' + page;
+    link.href = pageUrl(page);
   });
   document.addEventListener('click', event => {
       const link = event.target.closest('a[data-page-link]');
@@ -258,7 +270,7 @@
       const samePage = activePage === page && !link.closest('.learning-panel,.profile-assignments');
       const target = new URL(link.href, location.href);
       if (target.href !== location.href) {
-        try { history.pushState({ page }, '', target.pathname + target.search); }
+        try { history.pushState({ page }, '', target.href); }
         catch { location.href = link.href; return; }
       }
       showPage(page, true, !samePage);
@@ -269,7 +281,7 @@
   });
   function pageLink(page, text, className = '') {
     const link = el('a', className, text);
-    link.href = '?page=' + page;
+    link.href = pageUrl(page);
     link.dataset.pageLink = page;
     return link;
   }
@@ -343,7 +355,7 @@
   function learningWorkspace(member, defaultField) {
     const copy = content.copy[lang].learning;
     const courses = member ? teachingCourses(member) : t('fields');
-    const requested = new URL(location.href).searchParams;
+    const requested = routeUrl().searchParams;
 
     const initialField = member ? courses.find(c => c.id === fieldAlias(requested.get('field')))?.id || courses[0]?.id : defaultField;
     const tabs = ['curriculum', 'lecture', 'cases'];
@@ -385,11 +397,11 @@
     const notice = el('p', 'sr-only'); notice.setAttribute('role', 'status'); notice.setAttribute('aria-live', 'polite');
     workspace.append(heading, help, fieldLabel, select, fieldButtons, tablist, notice, panel);
     function writeRoute(replace = false) {
-      const url = new URL(location.href);
+      const url = routeUrl();
       if (!replace || state.tab !== 'cases') url.searchParams.delete('case');
       url.hash = ''; url.searchParams.set('page', member?.id || state.field);
       url.searchParams.set('field', state.field); url.searchParams.set('tab', state.tab);
-      if (url.href !== location.href) history[replace ? 'replaceState' : 'pushState']({page:member?.id || state.field, ...state}, '', url.pathname + url.search);
+      if (browserHref(url) !== location.href) history[replace ? 'replaceState' : 'pushState']({page:member?.id || state.field, ...state}, '', browserHref(url));
     }
     function changeField(field) {
       if (!courses.some(c => c.id === field) || state.field === field) return;
@@ -541,7 +553,7 @@
     const org = $('#organization').value.trim() || t('notProvided');
     const selected = t('fields').find(c => c.id === $('#topic').value);
     const topic = selected ? selected.title + ' / ' + selected.subtitle : t('topicAny');
-    const member = content.members.find(m => m.id === new URL(location.href).searchParams.get('instructor') && m.teachingFieldIds.includes(selected?.id));
+    const member = content.members.find(m => m.id === routeUrl().searchParams.get('instructor') && m.teachingFieldIds.includes(selected?.id));
     return [t('subject'), '', t('formOrganization') + ': ' + org, t('formTopic') + ': ' + topic,
       ...(member ? [t('profileLabel') + ': ' + member.name[lang]] : []), '', t('draftBodyLabel'), $('#enquiry').value.trim()].join('\n');
   }
@@ -591,12 +603,12 @@
     $('#form-status').textContent = '';
   });
   $('#topic').addEventListener('change', () => {
-    const url = new URL(location.href);
+    const url = routeUrl();
     if (url.searchParams.get('field') !== $('#topic').value) {
       document.getElementById('enquiry-context')?.remove();
       url.searchParams.delete('instructor');
       url.searchParams.set('field',$('#topic').value);
-      history.replaceState(history.state,'',url);
+      history.replaceState(history.state,'',browserHref(url));
     }
     if (!$('#enquiry-result').hidden) $('#enquiry-draft').value = buildDraft(); });
   $('#copy-enquiry').addEventListener('click', async () => {
