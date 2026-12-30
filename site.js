@@ -187,7 +187,7 @@
     top.append(index,el('p','small-caps','INDUSTRY TRAINING'));
     const intro = el('div','section-intro');
     intro.append(el('h1','page-title',label('우리 산업에 맞는 AI,\n우리 업무에 필요한 교육.','AI for your industry.\nBuilt around your work.')),
-      el('p','',label('업종을 선택해 업무에 필요한 교육을 문의하세요. 부동산에서는 다섯 가지 교육 패키지와 차시별 실습 예시를 살펴볼 수 있습니다.','Choose an industry to discuss training for your team. Explore five sample programmes and their practical sessions in Real Estate.')));
+      el('p','',label('업종을 선택하면 다섯 가지 교육 패키지를 비교할 수 있습니다. 팀이 해결할 과제와 실습을 통해 만들 결과물을 살펴보세요.','Choose an industry to compare five sample programmes. Explore the tasks your team can practise and what you can build together.')));
     const grid = el('div','course-list');
     industries.forEach((industry,i) => {
       const ready = industryPages.includes(industry.id);

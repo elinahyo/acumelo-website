@@ -1207,6 +1207,14 @@ window.ACUMELO = {
       "summary": {
         "ko": "공간 시각화 · 인테리어 제안서",
         "en": "Spatial visualisation and design proposals"
+      },
+      "audience": {
+        "ko": "건축사무소, 인테리어 설계팀, 시공사, 공간 디자이너",
+        "en": "Architects, interior designers and fit-out contractors"
+      },
+      "intro": {
+        "ko": "공간 콘셉트를 의뢰인과 공유하고 자재비와 설계 변경 이력을 함께 관리하는 과정을 실습합니다.",
+        "en": "Explore how to present a space, compare material costs and track client revisions."
       }
     },
     {
@@ -1218,6 +1226,14 @@ window.ACUMELO = {
       "summary": {
         "ko": "환자 안내 콘텐츠 · 행정 업무",
         "en": "Patient guides and administration"
+      },
+      "audience": {
+        "ko": "병·의원 원무팀, 고객지원팀, 의료기관 행정·IT 담당자",
+        "en": "Clinic reception, patient services, administration and IT teams"
+      },
+      "intro": {
+        "ko": "가상 예약 자료와 승인된 안내문으로 접수부터 방문 안내까지 실습합니다. 실제 환자 정보나 진단 판단은 다루지 않습니다.",
+        "en": "Use fictional bookings and approved guidance for front-desk projects. No patient records or clinical decisions are involved."
       }
     },
     {
@@ -1229,6 +1245,14 @@ window.ACUMELO = {
       "summary": {
         "ko": "생산 데이터 분석 · 품질 보고서",
         "en": "Production analysis and quality reports"
+      },
+      "audience": {
+        "ko": "제조기업 생산관리·품질·보전 담당자와 사내 개발팀",
+        "en": "Production planners, quality engineers, maintenance staff and developers"
+      },
+      "intro": {
+        "ko": "샘플 생산 기록과 승인된 작업표준서를 활용해 작업 인계, 품질 분석, 현장 문서 검색을 실습합니다.",
+        "en": "Use sample production logs and approved procedures to practise shift handovers, quality analysis and document search."
       }
     },
     {
@@ -1240,6 +1264,14 @@ window.ACUMELO = {
       "summary": {
         "ko": "상품 상세페이지 · 수요 예측",
         "en": "Product pages and demand forecasting"
+      },
+      "audience": {
+        "ko": "온라인 판매자, 상품기획자, 물류·고객지원팀",
+        "en": "Online sellers, merchandisers, fulfilment and service teams"
+      },
+      "intro": {
+        "ko": "상품 등록에서 재고 보충과 반품까지, 판매 흐름을 따라 콘텐츠와 운영 도구를 만듭니다.",
+        "en": "Follow products from catalogue entry to replenishment and returns, building storefront content and operational tools."
       }
     },
     {
@@ -1251,6 +1283,14 @@ window.ACUMELO = {
       "summary": {
         "ko": "문서 검토 · 고객 상담 정리",
         "en": "Document review and client notes"
+      },
+      "audience": {
+        "ko": "법률·세무·회계·노무 사무소의 실무자와 사내 IT팀",
+        "en": "Legal, tax, accounting and labour advisory staff and IT teams"
+      },
+      "intro": {
+        "ko": "가상 의뢰 기록으로 자료 수집과 문서 비교, 검토 이관을 실습합니다. 최종 판단은 담당 전문가가 맡습니다.",
+        "en": "Use fictional files for intake, document comparison and review workflows. Qualified professionals retain final judgement."
       }
     },
     {
@@ -1262,6 +1302,14 @@ window.ACUMELO = {
       "summary": {
         "ko": "광고 기획 · 영상 제작 · 성과 분석",
         "en": "Campaign planning, video and analytics"
+      },
+      "audience": {
+        "ko": "광고대행사, 브랜드 마케팅팀, 영상 제작사와 콘텐츠 스튜디오",
+        "en": "Agencies, brand teams, production companies and content studios"
+      },
+      "intro": {
+        "ko": "광고 브리프부터 소재 제작과 승인, 성과 해석까지 한 캠페인의 작업 과정을 실습합니다.",
+        "en": "Follow a campaign from the creative brief through production, approval and performance review."
       }
     },
     {
@@ -1273,6 +1321,14 @@ window.ACUMELO = {
       "summary": {
         "ko": "임직원 교육 자료 · 행정 자동화",
         "en": "Staff training materials and administration"
+      },
+      "audience": {
+        "ko": "대학·교육기관의 교직원, 공공기관 행정·교육·정보화 담당자",
+        "en": "University staff, training administrators and public sector IT teams"
+      },
+      "intro": {
+        "ko": "기관의 공개 자료와 가상 행정 기록을 활용해 직원 교육, 민원 안내, 사업 결과 보고를 실습합니다.",
+        "en": "Use public documents and fictional records to design staff training, service guidance and programme reports."
       }
     }
   ],
@@ -1702,6 +1758,2995 @@ window.ACUMELO = {
       "goal": {
         "ko": "샘플 매물 한 건으로 홍보 콘텐츠를 만들고, 문의 접수와 후속 연락을 자동화한 뒤 실거래 자료로 가격을 검토합니다.",
         "en": "Use one sample property to create a campaign, automate enquiry follow-up and check pricing against recorded sales."
+      }
+    },
+    {
+      "id": "architecture-design",
+      "industryId": "architecture",
+      "fieldIds": [
+        "design"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "공간 콘셉트와 AI 시각화",
+        "en": "AI Interior Visualisation"
+      },
+      "audience": {
+        "ko": "공간 디자이너",
+        "en": "Interior designers"
+      },
+      "output": {
+        "ko": "공간별 무드보드와 시안 비교판",
+        "en": "Mood boards and a concept comparison board"
+      },
+      "tools": "SketchUp · Firefly · Canva",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "설계 조건",
+            "en": "Design constraints"
+          },
+          "task": {
+            "ko": "평면에서 고정 벽체와 창 위치를 표기합니다.",
+            "en": "Mark fixed walls and windows on a plan."
+          }
+        },
+        {
+          "title": {
+            "ko": "재료 조합",
+            "en": "Material palette"
+          },
+          "task": {
+            "ko": "목재와 금속 마감의 색상표를 만듭니다.",
+            "en": "Build a palette of wood and metal finishes."
+          }
+        },
+        {
+          "title": {
+            "ko": "시점 고정",
+            "en": "Camera matching"
+          },
+          "task": {
+            "ko": "같은 시점에서 조명 두 가지를 시각화합니다.",
+            "en": "Render two lighting options from one viewpoint."
+          }
+        },
+        {
+          "title": {
+            "ko": "시안 검수",
+            "en": "Concept review"
+          },
+          "task": {
+            "ko": "도면과 다른 부분을 찾아 가상 시안임을 표시합니다.",
+            "en": "Flag discrepancies with the plan and label concept images."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "같은 평면에 다른 분위기를 입히려면?",
+        "en": "How would two styles look in the same room?"
+      },
+      "goal": {
+        "ko": "평면의 제약을 유지하며 마감재와 조명에 따른 차이를 설명합니다.",
+        "en": "Show how finishes and lighting change a room while respecting its layout."
+      }
+    },
+    {
+      "id": "architecture-automation",
+      "industryId": "architecture",
+      "fieldIds": [
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "설계 변경 요청 자동화",
+        "en": "Design Revision Tracking"
+      },
+      "audience": {
+        "ko": "설계 PM·현장 관리자",
+        "en": "Design and site managers"
+      },
+      "output": {
+        "ko": "변경 요청 대장과 승인 알림",
+        "en": "Revision register and approval alerts"
+      },
+      "tools": "ChatGPT · Google Sheets · Make",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "변경 추출",
+            "en": "Extract changes"
+          },
+          "task": {
+            "ko": "회의록에서 공간별 수정 요청을 분리합니다.",
+            "en": "Extract requests by room from meeting notes."
+          }
+        },
+        {
+          "title": {
+            "ko": "버전 규칙",
+            "en": "Version rules"
+          },
+          "task": {
+            "ko": "도면 번호와 개정일을 묶어 중복을 찾습니다.",
+            "en": "Detect duplicate drawing and revision pairs."
+          }
+        },
+        {
+          "title": {
+            "ko": "담당자 배정",
+            "en": "Routing"
+          },
+          "task": {
+            "ko": "공종별 승인 요청을 임시 메일로 생성합니다.",
+            "en": "Draft approval emails by trade."
+          }
+        },
+        {
+          "title": {
+            "ko": "반려 처리",
+            "en": "Revisions"
+          },
+          "task": {
+            "ko": "반려된 도면이 배포 목록에서 빠지는지 시험합니다.",
+            "en": "Check rejected plans stay off distribution lists."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "최신 도면과 승인 기록이 엇갈리나요?",
+        "en": "Do approvals refer to the wrong drawing version?"
+      },
+      "goal": {
+        "ko": "회의에서 나온 수정 사항을 도면 번호와 연결해 승인 과정을 추적합니다.",
+        "en": "Link meeting notes to drawing versions and track sign-off."
+      }
+    },
+    {
+      "id": "architecture-analytics",
+      "industryId": "architecture",
+      "fieldIds": [
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "자재 견적과 예산 분석",
+        "en": "Materials and Budget Analysis"
+      },
+      "audience": {
+        "ko": "견적·구매 담당자",
+        "en": "Estimators and buyers"
+      },
+      "output": {
+        "ko": "자재 대안별 비용 비교표",
+        "en": "Material cost comparison"
+      },
+      "tools": "Excel · Copilot · Power BI",
+      "level": {
+        "ko": "중급",
+        "en": "Intermediate"
+      },
+      "hours": 16,
+      "sessions": [
+        {
+          "title": {
+            "ko": "단위 정리",
+            "en": "Units"
+          },
+          "task": {
+            "ko": "견적서의 면적과 포장 단위를 통일합니다.",
+            "en": "Standardise area and pack units."
+          }
+        },
+        {
+          "title": {
+            "ko": "산출 근거",
+            "en": "Quantities"
+          },
+          "task": {
+            "ko": "여유분을 포함한 주문량을 계산합니다.",
+            "en": "Calculate orders with a waste allowance."
+          }
+        },
+        {
+          "title": {
+            "ko": "차이 분석",
+            "en": "Variance"
+          },
+          "task": {
+            "ko": "단가 인상과 수량 증가의 영향을 분리합니다.",
+            "en": "Isolate price increases from volume changes."
+          }
+        },
+        {
+          "title": {
+            "ko": "대안 비교",
+            "en": "Options"
+          },
+          "task": {
+            "ko": "마감재 교체 전후 총액을 차트로 만듭니다.",
+            "en": "Chart totals before and after a material change."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "견적이 예산을 넘은 이유는 무엇일까요?",
+        "en": "Which changes drove the overrun?"
+      },
+      "goal": {
+        "ko": "수량과 단가의 영향을 분리해 대체 자재의 비용 차이를 계산합니다.",
+        "en": "Separate price and quantity effects when comparing alternatives."
+      }
+    },
+    {
+      "id": "architecture-development",
+      "industryId": "architecture",
+      "fieldIds": [
+        "development"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "마감재 선택 웹 도구 개발",
+        "en": "Finish Selector Development"
+      },
+      "audience": {
+        "ko": "설계 기술팀·웹 개발자",
+        "en": "Design technologists and developers"
+      },
+      "output": {
+        "ko": "공간별 마감재 선택 웹앱",
+        "en": "Room finish selector prototype"
+      },
+      "tools": "JavaScript · SQL · GitHub Copilot",
+      "level": {
+        "ko": "중급~고급",
+        "en": "Intermediate to advanced"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "자재 모델",
+            "en": "Material model"
+          },
+          "task": {
+            "ko": "공간과 적용 가능한 자재를 관계형 표로 설계합니다.",
+            "en": "Model valid room and finish combinations."
+          }
+        },
+        {
+          "title": {
+            "ko": "선택 화면",
+            "en": "Selector"
+          },
+          "task": {
+            "ko": "색상 견본과 제품 코드를 나란히 표시합니다.",
+            "en": "Display swatches beside product codes."
+          }
+        },
+        {
+          "title": {
+            "ko": "조합 검증",
+            "en": "Validation"
+          },
+          "task": {
+            "ko": "단종 제품은 선택할 수 없도록 처리합니다.",
+            "en": "Prevent selection of discontinued products."
+          }
+        },
+        {
+          "title": {
+            "ko": "결과 저장",
+            "en": "Export"
+          },
+          "task": {
+            "ko": "방별 선택표를 내보내고 누락을 시험합니다.",
+            "en": "Export a room schedule and test missing choices."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "선택한 자재 조합을 어떻게 공유할까요?",
+        "en": "How can clients share finish selections?"
+      },
+      "goal": {
+        "ko": "공간별로 허용된 자재를 선택하고 요약표를 내보내는 웹앱을 만듭니다.",
+        "en": "Build a room selector that exports a schedule of compatible finishes."
+      }
+    },
+    {
+      "id": "architecture-integrated",
+      "industryId": "architecture",
+      "fieldIds": [
+        "design",
+        "automation",
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "인테리어 제안·견적 통합 실무",
+        "en": "Interior Proposal Studio"
+      },
+      "audience": {
+        "ko": "설계·견적·시공 협업팀",
+        "en": "Design, estimating and site teams"
+      },
+      "output": {
+        "ko": "공간 제안서, 견적 비교표, 변경 대장",
+        "en": "Design proposal, cost comparison and revision log"
+      },
+      "tools": "SketchUp · Firefly · Excel · Make",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "설계 조건",
+            "en": "Design constraints"
+          },
+          "task": {
+            "ko": "평면에서 고정 벽체와 창 위치를 표기합니다.",
+            "en": "Mark fixed walls and windows on a plan."
+          }
+        },
+        {
+          "title": {
+            "ko": "재료 조합",
+            "en": "Material palette"
+          },
+          "task": {
+            "ko": "목재와 금속 마감의 색상표를 만듭니다.",
+            "en": "Build a palette of wood and metal finishes."
+          }
+        },
+        {
+          "title": {
+            "ko": "시점 고정",
+            "en": "Camera matching"
+          },
+          "task": {
+            "ko": "같은 시점에서 조명 두 가지를 시각화합니다.",
+            "en": "Render two lighting options from one viewpoint."
+          }
+        },
+        {
+          "title": {
+            "ko": "시안 검수",
+            "en": "Concept review"
+          },
+          "task": {
+            "ko": "도면과 다른 부분을 찾아 가상 시안임을 표시합니다.",
+            "en": "Flag discrepancies with the plan and label concept images."
+          }
+        },
+        {
+          "title": {
+            "ko": "단위 정리",
+            "en": "Units"
+          },
+          "task": {
+            "ko": "견적서의 면적과 포장 단위를 통일합니다.",
+            "en": "Standardise area and pack units."
+          }
+        },
+        {
+          "title": {
+            "ko": "대안 비교",
+            "en": "Options"
+          },
+          "task": {
+            "ko": "마감재 교체 전후 총액을 차트로 만듭니다.",
+            "en": "Chart totals before and after a material change."
+          }
+        },
+        {
+          "title": {
+            "ko": "변경 추출",
+            "en": "Extract changes"
+          },
+          "task": {
+            "ko": "회의록에서 공간별 수정 요청을 분리합니다.",
+            "en": "Extract requests by room from meeting notes."
+          }
+        },
+        {
+          "title": {
+            "ko": "담당자 배정",
+            "en": "Routing"
+          },
+          "task": {
+            "ko": "공종별 승인 요청을 임시 메일로 생성합니다.",
+            "en": "Draft approval emails by trade."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "의뢰인의 수정 요청을 예산에 반영하려면?",
+        "en": "How does a client revision affect the budget?"
+      },
+      "goal": {
+        "ko": "소형 매장 리모델링을 가정해 두 설계안의 이미지와 비용을 제시하고 변경 승인을 기록합니다.",
+        "en": "Present visual and cost options for a shop renovation and record the client’s decision."
+      }
+    },
+    {
+      "id": "health-design",
+      "industryId": "health",
+      "fieldIds": [
+        "design"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "쉬운 병원 이용 안내 디자인",
+        "en": "Accessible Clinic Guides"
+      },
+      "audience": {
+        "ko": "원무·홍보 담당자",
+        "en": "Reception and communications teams"
+      },
+      "output": {
+        "ko": "초진 안내 카드와 모바일 동선 지도",
+        "en": "First-visit cards and a mobile wayfinding map"
+      },
+      "tools": "ChatGPT · Canva · Figma",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "정보 선별",
+            "en": "Source review"
+          },
+          "task": {
+            "ko": "승인된 안내문에서 운영시간과 접수 위치를 뽑습니다.",
+            "en": "Extract opening hours and desk locations."
+          }
+        },
+        {
+          "title": {
+            "ko": "쉬운 표현",
+            "en": "Plain language"
+          },
+          "task": {
+            "ko": "행정 용어를 짧은 행동 문장으로 바꿉니다.",
+            "en": "Rewrite administrative jargon as short steps."
+          }
+        },
+        {
+          "title": {
+            "ko": "동선 표시",
+            "en": "Wayfinding"
+          },
+          "task": {
+            "ko": "출입구부터 접수대까지 무단차 경로를 그립니다.",
+            "en": "Map a step-free route from entrance to desk."
+          }
+        },
+        {
+          "title": {
+            "ko": "접근성 검수",
+            "en": "Accessibility"
+          },
+          "task": {
+            "ko": "작은 화면에서 글자 크기와 대비를 확인합니다.",
+            "en": "Check text size and contrast on a phone."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "처음 온 방문자가 접수처를 찾기 어렵나요?",
+        "en": "Can new visitors find reception?"
+      },
+      "goal": {
+        "ko": "방문자가 접수 순서와 이동 경로를 한눈에 확인할 수 있게 안내문을 재구성합니다.",
+        "en": "Turn approved arrival instructions into an accessible visual guide."
+      }
+    },
+    {
+      "id": "health-automation",
+      "industryId": "health",
+      "fieldIds": [
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "예약 변경 안내 자동화",
+        "en": "Appointment Change Workflows"
+      },
+      "audience": {
+        "ko": "예약·원무 담당자",
+        "en": "Booking coordinators"
+      },
+      "output": {
+        "ko": "예약 변경 확인 및 안내 초안 흐름",
+        "en": "Rescheduling checks and message drafts"
+      },
+      "tools": "Power Automate · Excel · Copilot",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "가상 예약표",
+            "en": "Mock schedule"
+          },
+          "task": {
+            "ko": "실명 없이 예약 번호와 시간을 구성합니다.",
+            "en": "Create fictional booking IDs and times."
+          }
+        },
+        {
+          "title": {
+            "ko": "변경 감지",
+            "en": "Change detection"
+          },
+          "task": {
+            "ko": "변경 전후 시간과 취소 상태를 비교합니다.",
+            "en": "Compare old and new times and cancellation status."
+          }
+        },
+        {
+          "title": {
+            "ko": "문안 작성",
+            "en": "Message drafting"
+          },
+          "task": {
+            "ko": "진료 내용 없이 변경 시각만 담은 안내를 작성합니다.",
+            "en": "Draft a time change notice without clinical details."
+          }
+        },
+        {
+          "title": {
+            "ko": "발송 전 검토",
+            "en": "Review queue"
+          },
+          "task": {
+            "ko": "중복 건을 막고 직원 승인 대기열을 시험합니다.",
+            "en": "Block duplicates and test the review queue."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "예약 변경 안내가 중복되나요?",
+        "en": "Do patients receive duplicate updates?"
+      },
+      "goal": {
+        "ko": "가상의 예약 변경을 감지하고 직원 확인 후 발송할 안내 초안을 만듭니다.",
+        "en": "Detect changes in fictional bookings and prepare staff-reviewed notices."
+      }
+    },
+    {
+      "id": "health-analytics",
+      "industryId": "health",
+      "fieldIds": [
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "접수 대기시간 분석",
+        "en": "Front Desk Wait Analysis"
+      },
+      "audience": {
+        "ko": "병원 운영·행정팀",
+        "en": "Clinic operations teams"
+      },
+      "output": {
+        "ko": "시간대별 혼잡도 대시보드",
+        "en": "Hourly waiting-time dashboard"
+      },
+      "tools": "Excel · Power BI · Copilot",
+      "level": {
+        "ko": "중급",
+        "en": "Intermediate"
+      },
+      "hours": 16,
+      "sessions": [
+        {
+          "title": {
+            "ko": "시간 정제",
+            "en": "Time checks"
+          },
+          "task": {
+            "ko": "접수보다 먼저 호출된 오류 기록을 분리합니다.",
+            "en": "Flag calls timestamped before arrival."
+          }
+        },
+        {
+          "title": {
+            "ko": "대기 분포",
+            "en": "Wait distribution"
+          },
+          "task": {
+            "ko": "중앙값과 상위 10% 경계값을 계산합니다.",
+            "en": "Calculate median and 90th percentile waits."
+          }
+        },
+        {
+          "title": {
+            "ko": "혼잡 구간",
+            "en": "Peak periods"
+          },
+          "task": {
+            "ko": "요일과 시간대별 대기 지도를 만듭니다.",
+            "en": "Map waits by weekday and hour."
+          }
+        },
+        {
+          "title": {
+            "ko": "운영 비교",
+            "en": "Coverage"
+          },
+          "task": {
+            "ko": "창구 수에 따른 대기 차이와 해석 한계를 기록합니다.",
+            "en": "Compare desk coverage and document limitations."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "접수 창구가 언제 가장 붐빌까요?",
+        "en": "When is the front desk busiest?"
+      },
+      "goal": {
+        "ko": "가상 접수 기록으로 시간대별 대기 분포와 창구 운영 대안을 비교합니다.",
+        "en": "Compare queue patterns and desk coverage using fictional arrival logs."
+      }
+    },
+    {
+      "id": "health-development",
+      "industryId": "health",
+      "fieldIds": [
+        "development"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "병원 이용 안내 챗봇 개발",
+        "en": "Clinic Information Assistant"
+      },
+      "audience": {
+        "ko": "의료기관 IT 담당자",
+        "en": "Healthcare IT developers"
+      },
+      "output": {
+        "ko": "출처를 표시하는 행정 안내 챗봇",
+        "en": "Source-linked administrative chatbot"
+      },
+      "tools": "Python · RAG · LLM API",
+      "level": {
+        "ko": "중급~고급",
+        "en": "Intermediate to advanced"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "안내 범위",
+            "en": "Scope"
+          },
+          "task": {
+            "ko": "주차와 운영시간 등 허용 주제를 정의합니다.",
+            "en": "Define allowed topics including parking and hours."
+          }
+        },
+        {
+          "title": {
+            "ko": "문서 색인",
+            "en": "Indexing"
+          },
+          "task": {
+            "ko": "공개 안내에 개정일과 원문 링크를 붙입니다.",
+            "en": "Index public pages by revision date and URL."
+          }
+        },
+        {
+          "title": {
+            "ko": "근거 제시",
+            "en": "Citations"
+          },
+          "task": {
+            "ko": "답변과 해당 안내문을 함께 표시합니다.",
+            "en": "Display the relevant notice alongside each answer."
+          }
+        },
+        {
+          "title": {
+            "ko": "이관 시험",
+            "en": "Handoff"
+          },
+          "task": {
+            "ko": "의학적 판단 요청은 답변하지 않고 이관하도록 시험합니다.",
+            "en": "Test referral of clinical requests without giving advice."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "반복되는 주차·위치 문의를 줄이려면?",
+        "en": "How can routine visitor questions be handled?"
+      },
+      "goal": {
+        "ko": "승인된 시설 안내만 검색하고 의료 질문은 직원에게 연결하는 시제품을 만듭니다.",
+        "en": "Build a facility guide that refers medical questions to staff."
+      }
+    },
+    {
+      "id": "health-integrated",
+      "industryId": "health",
+      "fieldIds": [
+        "design",
+        "automation",
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "병원 방문 안내·원무 통합 실무",
+        "en": "Clinic Visitor Services Studio"
+      },
+      "audience": {
+        "ko": "원무·운영·홍보팀",
+        "en": "Front desk and communications staff"
+      },
+      "output": {
+        "ko": "방문 안내 카드, 예약 변경 흐름, 혼잡도 지도",
+        "en": "Visitor guide, booking workflow and queue map"
+      },
+      "tools": "Canva · Excel · Power Automate · Power BI",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "가상 예약표",
+            "en": "Mock schedule"
+          },
+          "task": {
+            "ko": "실명 없이 예약 번호와 시간을 구성합니다.",
+            "en": "Create fictional booking IDs and times."
+          }
+        },
+        {
+          "title": {
+            "ko": "변경 감지",
+            "en": "Change detection"
+          },
+          "task": {
+            "ko": "변경 전후 시간과 취소 상태를 비교합니다.",
+            "en": "Compare old and new times and cancellation status."
+          }
+        },
+        {
+          "title": {
+            "ko": "문안 작성",
+            "en": "Message drafting"
+          },
+          "task": {
+            "ko": "진료 내용 없이 변경 시각만 담은 안내를 작성합니다.",
+            "en": "Draft a time change notice without clinical details."
+          }
+        },
+        {
+          "title": {
+            "ko": "발송 전 검토",
+            "en": "Review queue"
+          },
+          "task": {
+            "ko": "중복 건을 막고 직원 승인 대기열을 시험합니다.",
+            "en": "Block duplicates and test the review queue."
+          }
+        },
+        {
+          "title": {
+            "ko": "대기 분포",
+            "en": "Wait distribution"
+          },
+          "task": {
+            "ko": "중앙값과 상위 10% 경계값을 계산합니다.",
+            "en": "Calculate median and 90th percentile waits."
+          }
+        },
+        {
+          "title": {
+            "ko": "혼잡 구간",
+            "en": "Peak periods"
+          },
+          "task": {
+            "ko": "요일과 시간대별 대기 지도를 만듭니다.",
+            "en": "Map waits by weekday and hour."
+          }
+        },
+        {
+          "title": {
+            "ko": "동선 표시",
+            "en": "Wayfinding"
+          },
+          "task": {
+            "ko": "출입구부터 접수대까지 무단차 경로를 그립니다.",
+            "en": "Map a step-free route from entrance to desk."
+          }
+        },
+        {
+          "title": {
+            "ko": "접근성 검수",
+            "en": "Accessibility"
+          },
+          "task": {
+            "ko": "작은 화면에서 글자 크기와 대비를 확인합니다.",
+            "en": "Check text size and contrast on a phone."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "예약부터 접수까지 방문자의 불편을 찾으려면?",
+        "en": "Where do visitors lose time before check-in?"
+      },
+      "goal": {
+        "ko": "가상 외래 방문을 따라 예약 안내를 검토하고 혼잡 시간대에 맞는 접수 안내를 설계합니다.",
+        "en": "Trace a fictional visit and design arrival guidance around peak reception times."
+      }
+    },
+    {
+      "id": "manufacturing-design",
+      "industryId": "manufacturing",
+      "fieldIds": [
+        "design"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "현장 작업표준서 시각화",
+        "en": "Visual Work Instructions"
+      },
+      "audience": {
+        "ko": "생산기술·교육 담당자",
+        "en": "Process and training engineers"
+      },
+      "output": {
+        "ko": "공정별 작업 안내판과 점검 카드",
+        "en": "Illustrated station guides and check cards"
+      },
+      "tools": "Illustrator · Canva · Copilot",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "단계 분해",
+            "en": "Step mapping"
+          },
+          "task": {
+            "ko": "기존 표준서의 작업 단계를 번호로 연결합니다.",
+            "en": "Number steps against the source procedure."
+          }
+        },
+        {
+          "title": {
+            "ko": "사진 주석",
+            "en": "Annotations"
+          },
+          "task": {
+            "ko": "샘플 부품 사진에 확인 지점을 표시합니다.",
+            "en": "Annotate inspection points on sample photos."
+          }
+        },
+        {
+          "title": {
+            "ko": "경고 표시",
+            "en": "Warnings"
+          },
+          "task": {
+            "ko": "주의 항목을 색과 기호로 구분합니다.",
+            "en": "Distinguish warnings with colour and symbols."
+          }
+        },
+        {
+          "title": {
+            "ko": "원본 대조",
+            "en": "Verification"
+          },
+          "task": {
+            "ko": "누락된 경고와 개정 번호를 담당자와 대조합니다.",
+            "en": "Review warnings and revisions with a supervisor."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "복잡한 작업표준서를 현장에서 읽기 어렵나요?",
+        "en": "Are procedures hard to follow on the floor?"
+      },
+      "goal": {
+        "ko": "승인된 순서와 주의 문구를 보존해 한 장짜리 작업 안내를 제작합니다.",
+        "en": "Create a one-page job aid preserving approved sequences and warnings."
+      }
+    },
+    {
+      "id": "manufacturing-automation",
+      "industryId": "manufacturing",
+      "fieldIds": [
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "교대 인수인계 자동화",
+        "en": "Shift Handover Automation"
+      },
+      "audience": {
+        "ko": "현장 반장·생산관리자",
+        "en": "Shift leads and planners"
+      },
+      "output": {
+        "ko": "교대 일지와 미결 작업 알림",
+        "en": "Shift log and open-task alerts"
+      },
+      "tools": "Microsoft Forms · Power Automate · Copilot",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "일지 양식",
+            "en": "Shift form"
+          },
+          "task": {
+            "ko": "설비 번호와 정지 사유 입력란을 설계합니다.",
+            "en": "Capture machine IDs and downtime reasons."
+          }
+        },
+        {
+          "title": {
+            "ko": "메모 분류",
+            "en": "Note classification"
+          },
+          "task": {
+            "ko": "자유 서술 메모를 조치 상태별로 분류합니다.",
+            "en": "Classify notes by action status."
+          }
+        },
+        {
+          "title": {
+            "ko": "미결 알림",
+            "en": "Alerts"
+          },
+          "task": {
+            "ko": "담당자가 없는 미결 건을 별도로 표시합니다.",
+            "en": "Flag unassigned open tasks."
+          }
+        },
+        {
+          "title": {
+            "ko": "인계 확인",
+            "en": "Acknowledgement"
+          },
+          "task": {
+            "ko": "다음 근무조의 확인 시각을 기록합니다.",
+            "en": "Record acknowledgement by the incoming shift."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "야간조의 미결 사항이 전달되지 않나요?",
+        "en": "Are open issues lost between shifts?"
+      },
+      "goal": {
+        "ko": "교대 기록에서 미완료 작업을 정리해 다음 근무조의 확인 목록을 만듭니다.",
+        "en": "Turn shift notes into a verified queue for the incoming team."
+      }
+    },
+    {
+      "id": "manufacturing-analytics",
+      "industryId": "manufacturing",
+      "fieldIds": [
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "불량 유형과 공정 품질 분석",
+        "en": "Defect and Process Analysis"
+      },
+      "audience": {
+        "ko": "품질관리·생산기술팀",
+        "en": "Quality and process engineers"
+      },
+      "output": {
+        "ko": "불량 파레토 차트와 공정별 품질 보고서",
+        "en": "Defect Pareto chart and process report"
+      },
+      "tools": "Python · pandas · Power BI · Copilot",
+      "level": {
+        "ko": "중급",
+        "en": "Intermediate"
+      },
+      "hours": 16,
+      "sessions": [
+        {
+          "title": {
+            "ko": "검사 정리",
+            "en": "Inspection data"
+          },
+          "task": {
+            "ko": "로트별 재검사 중복을 식별합니다.",
+            "en": "Identify duplicate inspections by lot."
+          }
+        },
+        {
+          "title": {
+            "ko": "비율 계산",
+            "en": "Rate calculation"
+          },
+          "task": {
+            "ko": "공정별 검사 수와 불량 수를 집계합니다.",
+            "en": "Aggregate inspected and rejected units by process."
+          }
+        },
+        {
+          "title": {
+            "ko": "우선순위",
+            "en": "Pareto analysis"
+          },
+          "task": {
+            "ko": "유형별 누적 불량 비중을 그립니다.",
+            "en": "Plot cumulative defect share by type."
+          }
+        },
+        {
+          "title": {
+            "ko": "추가 조사",
+            "en": "Investigation"
+          },
+          "task": {
+            "ko": "표본이 작은 구간을 표시하고 검증 질문을 작성합니다.",
+            "en": "Mark small samples and draft follow-up questions."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "어떤 불량부터 조사해야 할까요?",
+        "en": "Which defects warrant investigation first?"
+      },
+      "goal": {
+        "ko": "검사 수량을 반영해 불량률을 비교하고 원인 조사 후보를 정합니다.",
+        "en": "Compare rates by inspection volume and shortlist issues for investigation."
+      }
+    },
+    {
+      "id": "manufacturing-development",
+      "industryId": "manufacturing",
+      "fieldIds": [
+        "development"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "설비 매뉴얼 검색 도구 개발",
+        "en": "Equipment Manual Search"
+      },
+      "audience": {
+        "ko": "보전 엔지니어·사내 개발자",
+        "en": "Maintenance engineers and developers"
+      },
+      "output": {
+        "ko": "개정판과 페이지를 찾는 검색 도구",
+        "en": "Version-aware manual finder"
+      },
+      "tools": "Python · SQLite · RAG",
+      "level": {
+        "ko": "중급~고급",
+        "en": "Intermediate to advanced"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "문서 등록",
+            "en": "Registration"
+          },
+          "task": {
+            "ko": "설비 모델과 문서 효력일을 등록합니다.",
+            "en": "Register model identifiers and effective dates."
+          }
+        },
+        {
+          "title": {
+            "ko": "페이지 색인",
+            "en": "Page index"
+          },
+          "task": {
+            "ko": "표와 본문을 페이지 번호로 묶습니다.",
+            "en": "Index tables and text by page."
+          }
+        },
+        {
+          "title": {
+            "ko": "검색 조건",
+            "en": "Filters"
+          },
+          "task": {
+            "ko": "동일 명칭의 다른 모델을 결과에서 제외합니다.",
+            "en": "Filter out similarly named models."
+          }
+        },
+        {
+          "title": {
+            "ko": "구판 검증",
+            "en": "Revision test"
+          },
+          "task": {
+            "ko": "폐기된 문서가 노출되지 않는지 확인합니다.",
+            "en": "Verify retired revisions stay hidden."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "설비별 최신 매뉴얼을 빨리 찾으려면?",
+        "en": "Which manual applies to this machine?"
+      },
+      "goal": {
+        "ko": "모델과 개정판을 구분해 승인 문서의 해당 페이지로 연결합니다.",
+        "en": "Match equipment models to current approved manual pages."
+      }
+    },
+    {
+      "id": "manufacturing-integrated",
+      "industryId": "manufacturing",
+      "fieldIds": [
+        "design",
+        "automation",
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "생산 품질·교대 보고 통합 실무",
+        "en": "Production Quality and Handover Studio"
+      },
+      "audience": {
+        "ko": "생산·품질 합동팀",
+        "en": "Production and quality teams"
+      },
+      "output": {
+        "ko": "품질 현황판, 교대 일지, 현장 점검 카드",
+        "en": "Quality board, handover log and inspection cards"
+      },
+      "tools": "Power BI · Copilot · Canva · Power Automate",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "검사 정리",
+            "en": "Inspection data"
+          },
+          "task": {
+            "ko": "로트별 재검사 중복을 식별합니다.",
+            "en": "Identify duplicate inspections by lot."
+          }
+        },
+        {
+          "title": {
+            "ko": "비율 계산",
+            "en": "Rate calculation"
+          },
+          "task": {
+            "ko": "공정별 검사 수와 불량 수를 집계합니다.",
+            "en": "Aggregate inspected and rejected units by process."
+          }
+        },
+        {
+          "title": {
+            "ko": "우선순위",
+            "en": "Pareto analysis"
+          },
+          "task": {
+            "ko": "유형별 누적 불량 비중을 그립니다.",
+            "en": "Plot cumulative defect share by type."
+          }
+        },
+        {
+          "title": {
+            "ko": "사진 주석",
+            "en": "Annotations"
+          },
+          "task": {
+            "ko": "샘플 부품 사진에 확인 지점을 표시합니다.",
+            "en": "Annotate inspection points on sample photos."
+          }
+        },
+        {
+          "title": {
+            "ko": "원본 대조",
+            "en": "Verification"
+          },
+          "task": {
+            "ko": "누락된 경고와 개정 번호를 담당자와 대조합니다.",
+            "en": "Review warnings and revisions with a supervisor."
+          }
+        },
+        {
+          "title": {
+            "ko": "메모 분류",
+            "en": "Note classification"
+          },
+          "task": {
+            "ko": "자유 서술 메모를 조치 상태별로 분류합니다.",
+            "en": "Classify notes by action status."
+          }
+        },
+        {
+          "title": {
+            "ko": "미결 알림",
+            "en": "Alerts"
+          },
+          "task": {
+            "ko": "담당자가 없는 미결 건을 별도로 표시합니다.",
+            "en": "Flag unassigned open tasks."
+          }
+        },
+        {
+          "title": {
+            "ko": "인계 확인",
+            "en": "Acknowledgement"
+          },
+          "task": {
+            "ko": "다음 근무조의 확인 시각을 기록합니다.",
+            "en": "Record acknowledgement by the incoming shift."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "반복 불량을 다음 교대조에 어떻게 알릴까요?",
+        "en": "How can shifts share recurring quality issues?"
+      },
+      "goal": {
+        "ko": "샘플 로트의 주요 불량을 선별해 점검 카드와 다음 교대조 인수 목록에 반영합니다.",
+        "en": "Translate recurring lot defects into inspection cards and shift handovers."
+      }
+    },
+    {
+      "id": "retail-design",
+      "industryId": "retail",
+      "fieldIds": [
+        "design"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "AI 상품 상세페이지 제작",
+        "en": "AI Product Page Design"
+      },
+      "audience": {
+        "ko": "상품기획·디자인팀",
+        "en": "Merchandisers and designers"
+      },
+      "output": {
+        "ko": "모바일 상세페이지와 옵션별 이미지",
+        "en": "Mobile product page and variant images"
+      },
+      "tools": "Photoshop · Firefly · Figma",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "사양 확인",
+            "en": "Specifications"
+          },
+          "task": {
+            "ko": "제조사 자료에서 크기와 구성품을 추출합니다.",
+            "en": "Extract dimensions and included items from vendor sheets."
+          }
+        },
+        {
+          "title": {
+            "ko": "상품 연출",
+            "en": "Styling"
+          },
+          "task": {
+            "ko": "상품 형태를 유지한 채 배경만 바꿉니다.",
+            "en": "Change the background without altering the product."
+          }
+        },
+        {
+          "title": {
+            "ko": "옵션 안내",
+            "en": "Variants"
+          },
+          "task": {
+            "ko": "색상과 사이즈를 비교하는 표를 만듭니다.",
+            "en": "Build a colour and size comparison."
+          }
+        },
+        {
+          "title": {
+            "ko": "모바일 검수",
+            "en": "Mobile review"
+          },
+          "task": {
+            "ko": "실물과 다른 표현과 잘린 문구를 점검합니다.",
+            "en": "Check for misleading images and clipped text."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "사진만으로 제품 차이를 설명하기 어렵나요?",
+        "en": "Can shoppers tell variants apart?"
+      },
+      "goal": {
+        "ko": "상품 사양을 검증하고 구매자가 비교하기 쉬운 이미지와 설명을 제작합니다.",
+        "en": "Verify specifications and pair product images with clear comparison copy."
+      }
+    },
+    {
+      "id": "retail-automation",
+      "industryId": "retail",
+      "fieldIds": [
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "반품·교환 문의 자동화",
+        "en": "Returns and Exchange Workflows"
+      },
+      "audience": {
+        "ko": "쇼핑몰 운영·CS팀",
+        "en": "Store operations and support teams"
+      },
+      "output": {
+        "ko": "반품 분류표와 응대 초안 대기열",
+        "en": "Returns tracker and reply queue"
+      },
+      "tools": "Google Sheets · n8n · ChatGPT",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "주문 연결",
+            "en": "Order matching"
+          },
+          "task": {
+            "ko": "가상 문의와 주문을 주문번호로 연결합니다.",
+            "en": "Join fictional requests to order IDs."
+          }
+        },
+        {
+          "title": {
+            "ko": "유형 판단",
+            "en": "Triage"
+          },
+          "task": {
+            "ko": "파손과 단순 변심을 구분하고 모호한 건을 보류합니다.",
+            "en": "Separate damage from preference changes and flag ambiguous cases."
+          }
+        },
+        {
+          "title": {
+            "ko": "정책 대조",
+            "en": "Policy checks"
+          },
+          "task": {
+            "ko": "반품 규정에서 확인할 조건을 찾아 표시합니다.",
+            "en": "Identify relevant return policy conditions."
+          }
+        },
+        {
+          "title": {
+            "ko": "응대 검수",
+            "en": "Review"
+          },
+          "task": {
+            "ko": "환불 확정 없이 담당자 검토용 초안을 생성합니다.",
+            "en": "Draft a reply without authorising a refund."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "반품 문의가 여러 채널에 흩어져 있나요?",
+        "en": "Are return requests scattered across channels?"
+      },
+      "goal": {
+        "ko": "요청 사유와 주문 상태를 대조해 상담원이 검토할 답변을 준비합니다.",
+        "en": "Match return reasons to order status and prepare replies for staff review."
+      }
+    },
+    {
+      "id": "retail-analytics",
+      "industryId": "retail",
+      "fieldIds": [
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "수요 예측과 재고 보충",
+        "en": "Demand and Replenishment Planning"
+      },
+      "audience": {
+        "ko": "MD·재고관리자",
+        "en": "Buyers and inventory planners"
+      },
+      "output": {
+        "ko": "품목별 판매 예측표와 발주 검토 목록",
+        "en": "SKU forecast and reorder review list"
+      },
+      "tools": "Excel · Python · Copilot",
+      "level": {
+        "ko": "중급",
+        "en": "Intermediate"
+      },
+      "hours": 16,
+      "sessions": [
+        {
+          "title": {
+            "ko": "판매 이력",
+            "en": "Sales history"
+          },
+          "task": {
+            "ko": "판매량이 0인 날의 품절 여부를 확인합니다.",
+            "en": "Distinguish stockouts from zero demand."
+          }
+        },
+        {
+          "title": {
+            "ko": "행사 구분",
+            "en": "Promotions"
+          },
+          "task": {
+            "ko": "할인 기간과 일반 판매 기간을 분리합니다.",
+            "en": "Tag discounted and regular trading weeks."
+          }
+        },
+        {
+          "title": {
+            "ko": "예측 검증",
+            "en": "Backtesting"
+          },
+          "task": {
+            "ko": "과거 구간에서 이동평균 예측 오차를 계산합니다.",
+            "en": "Backtest moving averages against historical sales."
+          }
+        },
+        {
+          "title": {
+            "ko": "발주 검토",
+            "en": "Reordering"
+          },
+          "task": {
+            "ko": "배송 소요 기간과 현재고를 반영해 부족분을 표시합니다.",
+            "en": "Estimate shortages using lead time and available stock."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "행사 후에는 얼마나 발주해야 할까요?",
+        "en": "How much stock is needed after a promotion?"
+      },
+      "goal": {
+        "ko": "품절과 행사 효과를 구분해 발주 수량과 예측 오차를 함께 제시합니다.",
+        "en": "Separate stockouts from promotion effects and report forecast errors alongside reorder estimates."
+      }
+    },
+    {
+      "id": "retail-development",
+      "industryId": "retail",
+      "fieldIds": [
+        "development"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "상품 비교 검색 웹앱 개발",
+        "en": "Product Comparison App"
+      },
+      "audience": {
+        "ko": "쇼핑몰 개발·서비스팀",
+        "en": "Commerce developers and product teams"
+      },
+      "output": {
+        "ko": "조건별 상품 비교 웹앱",
+        "en": "Filterable product comparison prototype"
+      },
+      "tools": "JavaScript · SQL · LLM API",
+      "level": {
+        "ko": "중급~고급",
+        "en": "Intermediate to advanced"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "카탈로그 설계",
+            "en": "Catalogue"
+          },
+          "task": {
+            "ko": "상품과 옵션별 가격을 분리해 저장합니다.",
+            "en": "Store base products and variant prices separately."
+          }
+        },
+        {
+          "title": {
+            "ko": "조건 변환",
+            "en": "Query parsing"
+          },
+          "task": {
+            "ko": "예산과 원하는 규격을 필터로 변환합니다.",
+            "en": "Parse budget and size into filters."
+          }
+        },
+        {
+          "title": {
+            "ko": "비교 화면",
+            "en": "Comparison"
+          },
+          "task": {
+            "ko": "가격과 배송 조건을 나란히 표시합니다.",
+            "en": "Show prices and delivery terms side by side."
+          }
+        },
+        {
+          "title": {
+            "ko": "예외 처리",
+            "en": "Exceptions"
+          },
+          "task": {
+            "ko": "품절과 검색 결과 없음 화면을 시험합니다.",
+            "en": "Test out-of-stock and empty results."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "고객이 원하는 사양의 상품을 찾으려면?",
+        "en": "How can shoppers search by specification?"
+      },
+      "goal": {
+        "ko": "자연어 요청을 상품 필터로 변환하고 재고가 있는 옵션끼리 비교합니다.",
+        "en": "Convert shopper requests to filters and compare available variants."
+      }
+    },
+    {
+      "id": "retail-integrated",
+      "industryId": "retail",
+      "fieldIds": [
+        "design",
+        "automation",
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "신상품 출시·판매 운영 통합 실무",
+        "en": "Product Launch Operations Studio"
+      },
+      "audience": {
+        "ko": "브랜드 운영·상품기획·CS팀",
+        "en": "Brand, merchandising and support teams"
+      },
+      "output": {
+        "ko": "상세페이지, 발주 검토표, 반품 응대 흐름",
+        "en": "Product page, reorder sheet and returns workflow"
+      },
+      "tools": "Figma · Excel · n8n · ChatGPT",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "사양 확인",
+            "en": "Specifications"
+          },
+          "task": {
+            "ko": "제조사 자료에서 크기와 구성품을 추출합니다.",
+            "en": "Extract dimensions and included items from vendor sheets."
+          }
+        },
+        {
+          "title": {
+            "ko": "옵션 안내",
+            "en": "Variants"
+          },
+          "task": {
+            "ko": "색상과 사이즈를 비교하는 표를 만듭니다.",
+            "en": "Build a colour and size comparison."
+          }
+        },
+        {
+          "title": {
+            "ko": "모바일 검수",
+            "en": "Mobile review"
+          },
+          "task": {
+            "ko": "실물과 다른 표현과 잘린 문구를 점검합니다.",
+            "en": "Check for misleading images and clipped text."
+          }
+        },
+        {
+          "title": {
+            "ko": "판매 이력",
+            "en": "Sales history"
+          },
+          "task": {
+            "ko": "판매량이 0인 날의 품절 여부를 확인합니다.",
+            "en": "Distinguish stockouts from zero demand."
+          }
+        },
+        {
+          "title": {
+            "ko": "예측 검증",
+            "en": "Backtesting"
+          },
+          "task": {
+            "ko": "과거 구간에서 이동평균 예측 오차를 계산합니다.",
+            "en": "Backtest moving averages against historical sales."
+          }
+        },
+        {
+          "title": {
+            "ko": "발주 검토",
+            "en": "Reordering"
+          },
+          "task": {
+            "ko": "배송 소요 기간과 현재고를 반영해 부족분을 표시합니다.",
+            "en": "Estimate shortages using lead time and available stock."
+          }
+        },
+        {
+          "title": {
+            "ko": "유형 판단",
+            "en": "Triage"
+          },
+          "task": {
+            "ko": "파손과 단순 변심을 구분하고 모호한 건을 보류합니다.",
+            "en": "Separate damage from preference changes and flag ambiguous cases."
+          }
+        },
+        {
+          "title": {
+            "ko": "응대 검수",
+            "en": "Review"
+          },
+          "task": {
+            "ko": "환불 확정 없이 담당자 검토용 초안을 생성합니다.",
+            "en": "Draft a reply without authorising a refund."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "신상품 출시 후 문의와 재고를 함께 관리하려면?",
+        "en": "How can teams manage stock and returns at launch?"
+      },
+      "goal": {
+        "ko": "신상품의 옵션을 소개하고 유사 상품 판매 이력으로 재고를 검토한 뒤 반품 대응을 설계합니다.",
+        "en": "Present product variants, plan stock from comparable items and prepare for returns."
+      }
+    },
+    {
+      "id": "professional-design",
+      "industryId": "professional",
+      "fieldIds": [
+        "design"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "의뢰인용 절차 안내서 디자인",
+        "en": "Client Process Guides"
+      },
+      "audience": {
+        "ko": "상담·고객관리 담당자",
+        "en": "Client service staff"
+      },
+      "output": {
+        "ko": "절차 안내서와 제출 서류 카드",
+        "en": "Process guide and document checklist"
+      },
+      "tools": "ChatGPT · Canva · PowerPoint",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "절차 추출",
+            "en": "Process mapping"
+          },
+          "task": {
+            "ko": "샘플 업무의 접수와 검토 단계를 구분합니다.",
+            "en": "Separate intake from review steps."
+          }
+        },
+        {
+          "title": {
+            "ko": "서류 분류",
+            "en": "Document types"
+          },
+          "task": {
+            "ko": "필수 자료와 상황별 추가 자료를 구분합니다.",
+            "en": "Separate required and conditional documents."
+          }
+        },
+        {
+          "title": {
+            "ko": "안내 디자인",
+            "en": "Guide design"
+          },
+          "task": {
+            "ko": "절차도에 담당자와 제출 경로를 표시합니다.",
+            "en": "Mark responsible staff and submission channels."
+          }
+        },
+        {
+          "title": {
+            "ko": "표현 검수",
+            "en": "Editorial review"
+          },
+          "task": {
+            "ko": "결과를 보장하는 문구를 찾아 수정합니다.",
+            "en": "Remove language that promises an outcome."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "의뢰인이 준비 서류를 자주 빠뜨리나요?",
+        "en": "Do clients miss required documents?"
+      },
+      "goal": {
+        "ko": "전문가가 승인한 절차를 단계별 준비 목록과 시각 자료로 바꿉니다.",
+        "en": "Turn approved procedures into a visual checklist clients can follow."
+      }
+    },
+    {
+      "id": "professional-automation",
+      "industryId": "professional",
+      "fieldIds": [
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "의뢰 접수·기한 관리 자동화",
+        "en": "Intake and Deadline Workflows"
+      },
+      "audience": {
+        "ko": "사무장·업무지원팀",
+        "en": "Office managers and assistants"
+      },
+      "output": {
+        "ko": "의뢰별 서류 대장과 검토 알림",
+        "en": "File register and review reminders"
+      },
+      "tools": "Microsoft Forms · Power Automate · Copilot",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "가상 의뢰",
+            "en": "Mock intake"
+          },
+          "task": {
+            "ko": "식별번호만 사용해 의뢰 유형을 기록합니다.",
+            "en": "Log fictional requests under reference numbers."
+          }
+        },
+        {
+          "title": {
+            "ko": "누락 대조",
+            "en": "Gap checks"
+          },
+          "task": {
+            "ko": "접수 파일과 필수 목록을 비교합니다.",
+            "en": "Compare uploaded files with the checklist."
+          }
+        },
+        {
+          "title": {
+            "ko": "기한 알림",
+            "en": "Reminders"
+          },
+          "task": {
+            "ko": "담당자가 확정한 검토일 전에 알림을 설정합니다.",
+            "en": "Schedule reminders before confirmed review dates."
+          }
+        },
+        {
+          "title": {
+            "ko": "완료 확인",
+            "en": "Closure"
+          },
+          "task": {
+            "ko": "종결 건의 알림 중단과 변경 이력을 확인합니다.",
+            "en": "Check closed cases stop generating reminders."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "미제출 서류와 내부 기한을 놓치고 있나요?",
+        "en": "Are missing files delaying review?"
+      },
+      "goal": {
+        "ko": "직원이 확인한 내부 기한에 따라 자료 요청과 검토 알림을 연결합니다.",
+        "en": "Route document requests and reminders using staff-confirmed internal dates."
+      }
+    },
+    {
+      "id": "professional-analytics",
+      "industryId": "professional",
+      "fieldIds": [
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "수임 업무량과 투입시간 분석",
+        "en": "Engagement Workload Analysis"
+      },
+      "audience": {
+        "ko": "사무소 운영·회계 담당자",
+        "en": "Practice managers and accountants"
+      },
+      "output": {
+        "ko": "업무별 소요시간과 배정 현황판",
+        "en": "Time and allocation dashboard"
+      },
+      "tools": "Excel · Power BI · Copilot",
+      "level": {
+        "ko": "중급",
+        "en": "Intermediate"
+      },
+      "hours": 16,
+      "sessions": [
+        {
+          "title": {
+            "ko": "시간 기록",
+            "en": "Time entries"
+          },
+          "task": {
+            "ko": "업무 코드를 통일하고 중복 시간을 찾습니다.",
+            "en": "Standardise task codes and flag overlapping entries."
+          }
+        },
+        {
+          "title": {
+            "ko": "구간 분석",
+            "en": "Stage analysis"
+          },
+          "task": {
+            "ko": "접수에서 검토까지의 대기 시간을 계산합니다.",
+            "en": "Calculate time waiting for review."
+          }
+        },
+        {
+          "title": {
+            "ko": "재작업 추적",
+            "en": "Rework"
+          },
+          "task": {
+            "ko": "자료 보완으로 반복된 작업량을 집계합니다.",
+            "en": "Measure repeat work caused by missing information."
+          }
+        },
+        {
+          "title": {
+            "ko": "배정 시나리오",
+            "en": "Allocation"
+          },
+          "task": {
+            "ko": "마감 주간의 팀별 여유 시간을 비교합니다.",
+            "en": "Compare team capacity during deadline week."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "어느 검토 단계에 일이 몰릴까요?",
+        "en": "Which review stages are overloaded?"
+      },
+      "goal": {
+        "ko": "가상 작업 일지에서 재작업과 대기 시간을 분리해 배정 대안을 비교합니다.",
+        "en": "Compare staffing options by separating rework from idle time in fictional logs."
+      }
+    },
+    {
+      "id": "professional-development",
+      "industryId": "professional",
+      "fieldIds": [
+        "development"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "문서 개정 비교 도구 개발",
+        "en": "Document Revision Comparator"
+      },
+      "audience": {
+        "ko": "전문직 사무소 IT·문서관리팀",
+        "en": "Practice IT and document management teams"
+      },
+      "output": {
+        "ko": "조항별 변경 비교 시제품",
+        "en": "Clause comparison prototype"
+      },
+      "tools": "Python · Streamlit · LLM API",
+      "level": {
+        "ko": "중급~고급",
+        "en": "Intermediate to advanced"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "문서 분할",
+            "en": "Segmentation"
+          },
+          "task": {
+            "ko": "샘플 문서를 조항과 문단 번호로 나눕니다.",
+            "en": "Split sample documents by clause and paragraph."
+          }
+        },
+        {
+          "title": {
+            "ko": "조항 대응",
+            "en": "Alignment"
+          },
+          "task": {
+            "ko": "번호가 바뀐 유사 문단을 연결합니다.",
+            "en": "Match similar paragraphs after renumbering."
+          }
+        },
+        {
+          "title": {
+            "ko": "차이 표시",
+            "en": "Differences"
+          },
+          "task": {
+            "ko": "추가와 삭제를 원문 위치와 함께 표시합니다.",
+            "en": "Locate additions and deletions in the source."
+          }
+        },
+        {
+          "title": {
+            "ko": "검토 이관",
+            "en": "Review handoff"
+          },
+          "task": {
+            "ko": "대응이 불명확한 조항을 수동 검토로 넘깁니다.",
+            "en": "Route uncertain matches to manual review."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "개정 문서에서 빠진 문장을 어떻게 찾을까요?",
+        "en": "Which clauses disappeared between versions?"
+      },
+      "goal": {
+        "ko": "가상 계약서의 변경 문구와 원문 위치를 제시해 전문가 검토를 지원합니다.",
+        "en": "Show edits and source locations in fictional agreements for professional review."
+      }
+    },
+    {
+      "id": "professional-integrated",
+      "industryId": "professional",
+      "fieldIds": [
+        "design",
+        "automation",
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "전문 사무소 의뢰 관리 통합 실무",
+        "en": "Client File Operations Studio"
+      },
+      "audience": {
+        "ko": "상담·문서·운영 담당자",
+        "en": "Client intake and operations teams"
+      },
+      "output": {
+        "ko": "의뢰인 안내서, 서류 점검 흐름, 업무량 보고서",
+        "en": "Client guide, file checks and workload report"
+      },
+      "tools": "Canva · Power Automate · Excel · Copilot",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "절차 추출",
+            "en": "Process mapping"
+          },
+          "task": {
+            "ko": "샘플 업무의 접수와 검토 단계를 구분합니다.",
+            "en": "Separate intake from review steps."
+          }
+        },
+        {
+          "title": {
+            "ko": "서류 분류",
+            "en": "Document types"
+          },
+          "task": {
+            "ko": "필수 자료와 상황별 추가 자료를 구분합니다.",
+            "en": "Separate required and conditional documents."
+          }
+        },
+        {
+          "title": {
+            "ko": "안내 디자인",
+            "en": "Guide design"
+          },
+          "task": {
+            "ko": "절차도에 담당자와 제출 경로를 표시합니다.",
+            "en": "Mark responsible staff and submission channels."
+          }
+        },
+        {
+          "title": {
+            "ko": "가상 의뢰",
+            "en": "Mock intake"
+          },
+          "task": {
+            "ko": "식별번호만 사용해 의뢰 유형을 기록합니다.",
+            "en": "Log fictional requests under reference numbers."
+          }
+        },
+        {
+          "title": {
+            "ko": "누락 대조",
+            "en": "Gap checks"
+          },
+          "task": {
+            "ko": "접수 파일과 필수 목록을 비교합니다.",
+            "en": "Compare uploaded files with the checklist."
+          }
+        },
+        {
+          "title": {
+            "ko": "기한 알림",
+            "en": "Reminders"
+          },
+          "task": {
+            "ko": "담당자가 확정한 검토일 전에 알림을 설정합니다.",
+            "en": "Schedule reminders before confirmed review dates."
+          }
+        },
+        {
+          "title": {
+            "ko": "구간 분석",
+            "en": "Stage analysis"
+          },
+          "task": {
+            "ko": "접수에서 검토까지의 대기 시간을 계산합니다.",
+            "en": "Calculate time waiting for review."
+          }
+        },
+        {
+          "title": {
+            "ko": "재작업 추적",
+            "en": "Rework"
+          },
+          "task": {
+            "ko": "자료 보완으로 반복된 작업량을 집계합니다.",
+            "en": "Measure repeat work caused by missing information."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "상담부터 검토까지 지연을 줄이려면?",
+        "en": "Where do client files stall before review?"
+      },
+      "goal": {
+        "ko": "가상 의뢰를 접수하고 자료 누락을 확인한 뒤 검토가 지연된 구간을 분석합니다.",
+        "en": "Trace a mock engagement through intake, missing documents and review delays."
+      }
+    },
+    {
+      "id": "media-design",
+      "industryId": "media",
+      "fieldIds": [
+        "design"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "AI 광고 콘티와 숏폼 제작",
+        "en": "AI Storyboards and Short Ads"
+      },
+      "audience": {
+        "ko": "광고 기획자·영상 편집자",
+        "en": "Creative planners and video editors"
+      },
+      "output": {
+        "ko": "장면별 콘티와 세로형 광고 시안",
+        "en": "Storyboard and vertical ad concept"
+      },
+      "tools": "Firefly · Premiere Pro · ChatGPT",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "브리프 해석",
+            "en": "Brief review"
+          },
+          "task": {
+            "ko": "타깃과 입증 가능한 제품 특징을 한 문장으로 정리합니다.",
+            "en": "Summarise the audience and supported product claim."
+          }
+        },
+        {
+          "title": {
+            "ko": "장면 구성",
+            "en": "Shot plan"
+          },
+          "task": {
+            "ko": "세 장면의 길이와 자막 위치를 표시합니다.",
+            "en": "Plan three shots with timings and caption positions."
+          }
+        },
+        {
+          "title": {
+            "ko": "소재 제작",
+            "en": "Production"
+          },
+          "task": {
+            "ko": "사용 권한이 있는 이미지로 도입부 두 개를 만듭니다.",
+            "en": "Build two openings from rights-cleared images."
+          }
+        },
+        {
+          "title": {
+            "ko": "시안 편집",
+            "en": "Editing"
+          },
+          "task": {
+            "ko": "무음 재생에서도 메시지가 읽히는지 점검합니다.",
+            "en": "Verify the message works with sound off."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "15초 안에 핵심 메시지를 전달하려면?",
+        "en": "What fits into a 15-second spot?"
+      },
+      "goal": {
+        "ko": "가상 브랜드의 제품 특징을 세 장면으로 압축하고 두 가지 도입부를 편집합니다.",
+        "en": "Translate a fictional product brief into three scenes and edit two openings."
+      }
+    },
+    {
+      "id": "media-automation",
+      "industryId": "media",
+      "fieldIds": [
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "광고 소재 검수·승인 자동화",
+        "en": "Creative Approval Workflows"
+      },
+      "audience": {
+        "ko": "프로듀서·광고 운영팀",
+        "en": "Producers and campaign operations teams"
+      },
+      "output": {
+        "ko": "소재 승인 대장과 배포 전 확인 목록",
+        "en": "Approval log and release checklist"
+      },
+      "tools": "Airtable · Make · ChatGPT",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "파일 규칙",
+            "en": "Naming"
+          },
+          "task": {
+            "ko": "캠페인과 채널, 판본을 묶은 파일명을 만듭니다.",
+            "en": "Name files by campaign, channel and version."
+          }
+        },
+        {
+          "title": {
+            "ko": "권리 기록",
+            "en": "Rights log"
+          },
+          "task": {
+            "ko": "소재별 사용 매체와 종료일을 기록합니다.",
+            "en": "Record permitted channels and expiry dates."
+          }
+        },
+        {
+          "title": {
+            "ko": "승인 요청",
+            "en": "Approvals"
+          },
+          "task": {
+            "ko": "수정된 버전만 재검토 요청으로 보냅니다.",
+            "en": "Route revised versions for fresh review."
+          }
+        },
+        {
+          "title": {
+            "ko": "배포 점검",
+            "en": "Release check"
+          },
+          "task": {
+            "ko": "만료 또는 미승인 소재가 제외되는지 시험합니다.",
+            "en": "Verify expired or unapproved assets are excluded."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "최종 승인본과 수정본이 섞이나요?",
+        "en": "Which asset version was approved?"
+      },
+      "goal": {
+        "ko": "소재별 권리 만료일과 승인 상태를 대조해 배포 후보를 구분합니다.",
+        "en": "Check usage windows and approvals before assembling the release list."
+      }
+    },
+    {
+      "id": "media-analytics",
+      "industryId": "media",
+      "fieldIds": [
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "광고 소재별 전환 분석",
+        "en": "Creative Performance Analytics"
+      },
+      "audience": {
+        "ko": "퍼포먼스 마케터·AE",
+        "en": "Performance marketers and account teams"
+      },
+      "output": {
+        "ko": "소재별 성과표와 후속 실험안",
+        "en": "Creative scorecard and experiment plan"
+      },
+      "tools": "Excel · Looker Studio · Gemini",
+      "level": {
+        "ko": "중급",
+        "en": "Intermediate"
+      },
+      "hours": 16,
+      "sessions": [
+        {
+          "title": {
+            "ko": "지표 통일",
+            "en": "Metrics"
+          },
+          "task": {
+            "ko": "채널별 전환 집계 기간을 대조합니다.",
+            "en": "Compare attribution windows by channel."
+          }
+        },
+        {
+          "title": {
+            "ko": "소재 연결",
+            "en": "Joining data"
+          },
+          "task": {
+            "ko": "소재 ID로 비용과 전환 기록을 연결합니다.",
+            "en": "Join spend and conversions by creative ID."
+          }
+        },
+        {
+          "title": {
+            "ko": "효율 비교",
+            "en": "Efficiency"
+          },
+          "task": {
+            "ko": "클릭률과 구매당 비용을 함께 표시합니다.",
+            "en": "Plot click rate alongside cost per purchase."
+          }
+        },
+        {
+          "title": {
+            "ko": "실험 설계",
+            "en": "Experiment"
+          },
+          "task": {
+            "ko": "도입부만 변경하는 비교 실험의 기준을 정합니다.",
+            "en": "Define a test that varies only the opening."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "클릭이 많은 소재가 구매로 이어질까요?",
+        "en": "Do more clicks lead to more purchases?"
+      },
+      "goal": {
+        "ko": "노출에서 구매까지 지표를 비교해 다음 광고 실험의 가설을 세웁니다.",
+        "en": "Compare impressions through purchases and formulate the next creative test."
+      }
+    },
+    {
+      "id": "media-development",
+      "industryId": "media",
+      "fieldIds": [
+        "development"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "영상 장면 검색 서비스 개발",
+        "en": "Footage Search Development"
+      },
+      "audience": {
+        "ko": "미디어 개발자·영상 아카이브팀",
+        "en": "Media developers and archivists"
+      },
+      "output": {
+        "ko": "시간 코드 기반 영상 검색 시제품",
+        "en": "Time-coded footage search prototype"
+      },
+      "tools": "Python · FFmpeg · Embeddings · JavaScript",
+      "level": {
+        "ko": "중급~고급",
+        "en": "Intermediate to advanced"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "클립 등록",
+            "en": "Ingest"
+          },
+          "task": {
+            "ko": "사용 범위와 원본 파일 ID를 연결합니다.",
+            "en": "Associate source IDs with usage permissions."
+          }
+        },
+        {
+          "title": {
+            "ko": "구간 색인",
+            "en": "Indexing"
+          },
+          "task": {
+            "ko": "자막과 장면 설명을 시작 시각에 묶습니다.",
+            "en": "Pair captions and shot descriptions with start times."
+          }
+        },
+        {
+          "title": {
+            "ko": "의미 검색",
+            "en": "Retrieval"
+          },
+          "task": {
+            "ko": "자연어 검색으로 후보 장면을 정렬합니다.",
+            "en": "Rank shots against a natural-language query."
+          }
+        },
+        {
+          "title": {
+            "ko": "구간 재생",
+            "en": "Playback"
+          },
+          "task": {
+            "ko": "검색한 시각부터 재생하고 탐색 오차를 기록합니다.",
+            "en": "Play from each match and record timing errors."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "긴 영상에서 원하는 장면을 찾으려면?",
+        "en": "How can editors find a shot in hours of footage?"
+      },
+      "goal": {
+        "ko": "이용 허가된 영상의 자막과 장면 설명을 검색해 해당 위치에서 재생합니다.",
+        "en": "Index licensed clips by caption and description and play from matching timestamps."
+      }
+    },
+    {
+      "id": "media-integrated",
+      "industryId": "media",
+      "fieldIds": [
+        "design",
+        "automation",
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "브랜드 광고 캠페인 통합 실무",
+        "en": "Brand Campaign Studio"
+      },
+      "audience": {
+        "ko": "기획·제작·매체 운영팀",
+        "en": "Creative, production and media teams"
+      },
+      "output": {
+        "ko": "숏폼 시안, 소재 승인표, 광고 실험안",
+        "en": "Short ad, approval log and creative test plan"
+      },
+      "tools": "Firefly · Premiere Pro · Make · Excel",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "브리프 해석",
+            "en": "Brief review"
+          },
+          "task": {
+            "ko": "타깃과 입증 가능한 제품 특징을 한 문장으로 정리합니다.",
+            "en": "Summarise the audience and supported product claim."
+          }
+        },
+        {
+          "title": {
+            "ko": "장면 구성",
+            "en": "Shot plan"
+          },
+          "task": {
+            "ko": "세 장면의 길이와 자막 위치를 표시합니다.",
+            "en": "Plan three shots with timings and caption positions."
+          }
+        },
+        {
+          "title": {
+            "ko": "소재 제작",
+            "en": "Production"
+          },
+          "task": {
+            "ko": "사용 권한이 있는 이미지로 도입부 두 개를 만듭니다.",
+            "en": "Build two openings from rights-cleared images."
+          }
+        },
+        {
+          "title": {
+            "ko": "시안 편집",
+            "en": "Editing"
+          },
+          "task": {
+            "ko": "무음 재생에서도 메시지가 읽히는지 점검합니다.",
+            "en": "Verify the message works with sound off."
+          }
+        },
+        {
+          "title": {
+            "ko": "권리 기록",
+            "en": "Rights log"
+          },
+          "task": {
+            "ko": "소재별 사용 매체와 종료일을 기록합니다.",
+            "en": "Record permitted channels and expiry dates."
+          }
+        },
+        {
+          "title": {
+            "ko": "배포 점검",
+            "en": "Release check"
+          },
+          "task": {
+            "ko": "만료 또는 미승인 소재가 제외되는지 시험합니다.",
+            "en": "Verify expired or unapproved assets are excluded."
+          }
+        },
+        {
+          "title": {
+            "ko": "효율 비교",
+            "en": "Efficiency"
+          },
+          "task": {
+            "ko": "클릭률과 구매당 비용을 함께 표시합니다.",
+            "en": "Plot click rate alongside cost per purchase."
+          }
+        },
+        {
+          "title": {
+            "ko": "실험 설계",
+            "en": "Experiment"
+          },
+          "task": {
+            "ko": "도입부만 변경하는 비교 실험의 기준을 정합니다.",
+            "en": "Define a test that varies only the opening."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "제작한 광고를 어떤 기준으로 개선할까요?",
+        "en": "How should the next edit be chosen?"
+      },
+      "goal": {
+        "ko": "가상 브랜드의 영상 두 편을 검수하고 예시 성과 데이터로 후속 편집 방향을 정합니다.",
+        "en": "Review two fictional brand edits and plan a follow-up cut using sample performance data."
+      }
+    },
+    {
+      "id": "public-design",
+      "industryId": "public",
+      "fieldIds": [
+        "design"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "교직원·임직원 교육 자료 디자인",
+        "en": "Staff Learning Materials"
+      },
+      "audience": {
+        "ko": "사내 강사·연수 담당자",
+        "en": "Staff trainers and learning teams"
+      },
+      "output": {
+        "ko": "직무 연수 슬라이드와 실습 활동지",
+        "en": "Staff workshop slides and exercise sheet"
+      },
+      "tools": "PowerPoint · Copilot · Canva",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "기준 정리",
+            "en": "Policy review"
+          },
+          "task": {
+            "ko": "공개 지침의 조항과 시행일을 대조합니다.",
+            "en": "Match policy clauses to effective dates."
+          }
+        },
+        {
+          "title": {
+            "ko": "사례 작성",
+            "en": "Scenario"
+          },
+          "task": {
+            "ko": "가상 행정 요청에서 판단할 지점을 정합니다.",
+            "en": "Define decision points in a mock request."
+          }
+        },
+        {
+          "title": {
+            "ko": "활동지 편집",
+            "en": "Exercise sheet"
+          },
+          "task": {
+            "ko": "처리 절차를 작성할 수 있는 활동지를 만듭니다.",
+            "en": "Build a worksheet for recording decisions."
+          }
+        },
+        {
+          "title": {
+            "ko": "접근성 확인",
+            "en": "Accessibility"
+          },
+          "task": {
+            "ko": "대체 텍스트와 슬라이드 읽기 순서를 확인합니다.",
+            "en": "Check alternative text and slide reading order."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "긴 업무 지침을 연수 자료로 바꾸려면?",
+        "en": "How can a policy become a staff workshop?"
+      },
+      "goal": {
+        "ko": "기관 지침에서 업무 판단 기준을 뽑아 직원이 직접 연습할 활동을 설계합니다.",
+        "en": "Turn policy criteria into a scenario-based activity for staff."
+      }
+    },
+    {
+      "id": "public-automation",
+      "industryId": "public",
+      "fieldIds": [
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "행정 접수·보고 자동화",
+        "en": "Administrative Intake Automation"
+      },
+      "audience": {
+        "ko": "대학 행정실·공공기관 운영팀",
+        "en": "University and agency administrators"
+      },
+      "output": {
+        "ko": "접수 대장과 주간 처리 현황 보고서",
+        "en": "Request register and weekly status report"
+      },
+      "tools": "Microsoft Forms · Power Automate · Copilot",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 12,
+      "sessions": [
+        {
+          "title": {
+            "ko": "접수 항목",
+            "en": "Intake fields"
+          },
+          "task": {
+            "ko": "불필요한 개인정보 항목을 입력 양식에서 뺍니다.",
+            "en": "Remove unnecessary personal fields from the form."
+          }
+        },
+        {
+          "title": {
+            "ko": "부서 분류",
+            "en": "Routing"
+          },
+          "task": {
+            "ko": "복합 요청은 담당자 확인 대상으로 남깁니다.",
+            "en": "Flag cross-department requests for staff review."
+          }
+        },
+        {
+          "title": {
+            "ko": "처리 추적",
+            "en": "Progress"
+          },
+          "task": {
+            "ko": "접수일과 처리 상태로 미완료 목록을 만듭니다.",
+            "en": "List open items by date and status."
+          }
+        },
+        {
+          "title": {
+            "ko": "보고 초안",
+            "en": "Reporting"
+          },
+          "task": {
+            "ko": "부서별 건수를 합산해 검토용 문안을 만듭니다.",
+            "en": "Aggregate department counts into a draft report."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "여러 부서의 처리 현황을 어떻게 모을까요?",
+        "en": "How can departments consolidate request status?"
+      },
+      "goal": {
+        "ko": "가상 요청을 담당 부서로 나누고 개인 식별 정보 없는 보고 초안을 작성합니다.",
+        "en": "Route fictional requests and draft a status report without identifying information."
+      }
+    },
+    {
+      "id": "public-analytics",
+      "industryId": "public",
+      "fieldIds": [
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "연수 사업 성과와 설문 분석",
+        "en": "Training Programme Evaluation"
+      },
+      "audience": {
+        "ko": "교육기획·사업평가 담당자",
+        "en": "Training planners and programme evaluators"
+      },
+      "output": {
+        "ko": "참여 현황판과 개선 과제 보고서",
+        "en": "Participation dashboard and improvement brief"
+      },
+      "tools": "Excel · Power BI · Copilot",
+      "level": {
+        "ko": "중급",
+        "en": "Intermediate"
+      },
+      "hours": 16,
+      "sessions": [
+        {
+          "title": {
+            "ko": "기준 정의",
+            "en": "Definitions"
+          },
+          "task": {
+            "ko": "등록과 참석, 이수의 집계 기준을 구분합니다.",
+            "en": "Define registration, attendance and completion."
+          }
+        },
+        {
+          "title": {
+            "ko": "응답 점검",
+            "en": "Response checks"
+          },
+          "task": {
+            "ko": "회차별 응답률과 결측치를 표시합니다.",
+            "en": "Show response and missing-data rates by session."
+          }
+        },
+        {
+          "title": {
+            "ko": "의견 분류",
+            "en": "Feedback"
+          },
+          "task": {
+            "ko": "가상 서술 의견을 주제별로 나누어 원문과 대조합니다.",
+            "en": "Group fictional comments and check against the source."
+          }
+        },
+        {
+          "title": {
+            "ko": "결과 공개",
+            "en": "Disclosure"
+          },
+          "task": {
+            "ko": "소규모 집단을 합산하고 해석 범위를 명시합니다.",
+            "en": "Combine small groups and explain reporting limits."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "만족도 점수만으로 무엇을 놓치고 있을까요?",
+        "en": "What do satisfaction scores miss?"
+      },
+      "goal": {
+        "ko": "참여율과 설문 응답 편향을 함께 살피고 다음 연수의 개선 과제를 정합니다.",
+        "en": "Examine participation and survey bias to inform the next staff workshop."
+      }
+    },
+    {
+      "id": "public-development",
+      "industryId": "public",
+      "fieldIds": [
+        "development"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "기관 규정 검색 서비스 개발",
+        "en": "Institutional Policy Search"
+      },
+      "audience": {
+        "ko": "기관 정보화팀·사내 개발자",
+        "en": "Public sector IT and development teams"
+      },
+      "output": {
+        "ko": "근거 조항을 표시하는 규정 검색 웹앱",
+        "en": "Policy search app with clause references"
+      },
+      "tools": "Python · RAG · Streamlit",
+      "level": {
+        "ko": "중급~고급",
+        "en": "Intermediate to advanced"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "문서 선별",
+            "en": "Selection"
+          },
+          "task": {
+            "ko": "공개 승인된 문서만 목록에 등록합니다.",
+            "en": "Register only approved public documents."
+          }
+        },
+        {
+          "title": {
+            "ko": "조항 색인",
+            "en": "Clause index"
+          },
+          "task": {
+            "ko": "시행일과 조문 번호를 검색 조건으로 저장합니다.",
+            "en": "Index effective dates and clause numbers."
+          }
+        },
+        {
+          "title": {
+            "ko": "근거 연결",
+            "en": "Sources"
+          },
+          "task": {
+            "ko": "답변 옆에 원문 링크와 조항을 표시합니다.",
+            "en": "Display the source link and clause with each answer."
+          }
+        },
+        {
+          "title": {
+            "ko": "공백 처리",
+            "en": "Gaps"
+          },
+          "task": {
+            "ko": "근거가 없는 질문에 담당 부서 안내를 표시합니다.",
+            "en": "Show a referral for unsupported questions."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "현재 적용되는 규정을 어떻게 찾을까요?",
+        "en": "Which policy is currently in effect?"
+      },
+      "goal": {
+        "ko": "공개 규정의 시행 시점과 조항을 검색하고 근거가 부족하면 담당 부서를 안내합니다.",
+        "en": "Find applicable public clauses by date and refer uncertain requests to the responsible office."
+      }
+    },
+    {
+      "id": "public-integrated",
+      "industryId": "public",
+      "fieldIds": [
+        "design",
+        "automation",
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "기관 직무연수 운영 통합 실무",
+        "en": "Staff Workshop Operations Studio"
+      },
+      "audience": {
+        "ko": "기관 연수·행정·평가팀",
+        "en": "Institutional training and evaluation teams"
+      },
+      "output": {
+        "ko": "연수 활동지, 운영 보고서, 설문 분석표",
+        "en": "Workshop materials, operations report and survey analysis"
+      },
+      "tools": "PowerPoint · Forms · Power Automate · Power BI",
+      "level": {
+        "ko": "입문~중급",
+        "en": "Beginner to intermediate"
+      },
+      "hours": 24,
+      "sessions": [
+        {
+          "title": {
+            "ko": "기준 정리",
+            "en": "Policy review"
+          },
+          "task": {
+            "ko": "공개 지침의 조항과 시행일을 대조합니다.",
+            "en": "Match policy clauses to effective dates."
+          }
+        },
+        {
+          "title": {
+            "ko": "사례 작성",
+            "en": "Scenario"
+          },
+          "task": {
+            "ko": "가상 행정 요청에서 판단할 지점을 정합니다.",
+            "en": "Define decision points in a mock request."
+          }
+        },
+        {
+          "title": {
+            "ko": "활동지 편집",
+            "en": "Exercise sheet"
+          },
+          "task": {
+            "ko": "처리 절차를 작성할 수 있는 활동지를 만듭니다.",
+            "en": "Build a worksheet for recording decisions."
+          }
+        },
+        {
+          "title": {
+            "ko": "접수 항목",
+            "en": "Intake fields"
+          },
+          "task": {
+            "ko": "불필요한 개인정보 항목을 입력 양식에서 뺍니다.",
+            "en": "Remove unnecessary personal fields from the form."
+          }
+        },
+        {
+          "title": {
+            "ko": "처리 추적",
+            "en": "Progress"
+          },
+          "task": {
+            "ko": "접수일과 처리 상태로 미완료 목록을 만듭니다.",
+            "en": "List open items by date and status."
+          }
+        },
+        {
+          "title": {
+            "ko": "보고 초안",
+            "en": "Reporting"
+          },
+          "task": {
+            "ko": "부서별 건수를 합산해 검토용 문안을 만듭니다.",
+            "en": "Aggregate department counts into a draft report."
+          }
+        },
+        {
+          "title": {
+            "ko": "응답 점검",
+            "en": "Response checks"
+          },
+          "task": {
+            "ko": "회차별 응답률과 결측치를 표시합니다.",
+            "en": "Show response and missing-data rates by session."
+          }
+        },
+        {
+          "title": {
+            "ko": "결과 공개",
+            "en": "Disclosure"
+          },
+          "task": {
+            "ko": "소규모 집단을 합산하고 해석 범위를 명시합니다.",
+            "en": "Combine small groups and explain reporting limits."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "직무연수 준비부터 평가까지 어떻게 연결할까요?",
+        "en": "How can staff training connect to evaluation?"
+      },
+      "goal": {
+        "ko": "한 회차의 직원 연수를 가정해 교안과 접수 흐름을 만들고 설문 결과를 검토합니다.",
+        "en": "Plan a staff workshop, prepare materials and registration, then evaluate sample feedback."
       }
     }
   ]
