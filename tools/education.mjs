@@ -1,0 +1,38 @@
+import assert from 'node:assert/strict';
+
+export function checkEducation(data) {
+  const fields = ['design','development','analytics','automation'];
+  for (const lang of ['en','ko']) {
+    const copy = data.copy[lang];
+    assert.deepEqual(Array.from(copy.fields, f => f.id),fields);
+    assert.deepEqual(Array.from(copy.fields, f => f.title), lang === 'en'
+      ? ['AI Design','AI Development','AI Data Analytics','AI Automation']
+      : ['AI 디자인','AI 개발','AI 데이터 분석','AI 자동화']);
+    assert.deepEqual(['curriculum','lecture','cases'].map(k => copy.learning[k]),lang === 'en'
+      ? ['Curriculum','Lecture Video','Case Studies'] : ['커리큘럼','강의영상','실제사례']);
+  }
+  for (const list of [data.members,data.courses,data.curricula,data.videos,data.cases]) {
+    assert.equal(new Set(list.map(i => i.id)).size,list.length);
+    for (const item of list) assert(item.id);
+  }
+  for (const m of data.members) {
+    assert(m.teachingFieldIds.every(id => fields.includes(id)));
+    assert.equal(new Set(m.teachingFieldIds).size,m.teachingFieldIds.length);
+  }
+  for (const c of data.courses) {
+    assert(fields.includes(c.fieldId) && c.instructorIds.length);
+    for (const id of c.instructorIds) assert(data.members.some(m => m.id === id && m.teachingFieldIds.includes(c.fieldId)),c.id);
+  }
+  for (const item of [...data.curricula,...data.videos,...data.cases]) {
+    if (item.status !== 'approved') continue;
+    const ids = data.cases.includes(item) ? item.courseIds : [item.courseId];
+    const teachers = data.cases.includes(item) ? item.instructorIds : [item.instructorId];
+    const courses = ids.map(id => data.courses.find(c => c.id === id));
+    assert(ids.length && teachers.length);
+    assert(courses.every(c => c && teachers.some(id => c.instructorIds.includes(id))),item.id);
+    assert(teachers.every(id => courses.some(c => c.instructorIds.includes(id))),item.id);
+    if (data.cases.includes(item)) assert(item.cover?.src && item.results && item.application);
+    if (data.videos.includes(item)) assert(item.src && item.poster && item.duration);
+    if (data.curricula.includes(item)) assert(item.modules?.ko.length && item.modules.en.length);
+  }
+}

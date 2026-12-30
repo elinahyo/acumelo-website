@@ -1,3 +1,4 @@
+import {checkEducation} from './education.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -6,7 +7,7 @@ const root=path.resolve(import.meta.dirname,'..');
 // Optional Git tree evidence supports code-only checkouts with media kept in Git/cloud.
 const remoteTree=process.env.QA_ASSET_TREE ? JSON.parse(await fs.readFile(process.env.QA_ASSET_TREE,'utf8')).tree : null;
 const context={window:{}};
-vm.runInNewContext(await fs.readFile(path.join(root,'content.js'),'utf8'),context,{timeout:1000});
+vm.runInNewContext(await fs.readFile(path.join(root,'media/studio-archive.js'),'utf8'),context,{timeout:1000});
 const data=JSON.parse(JSON.stringify(context.window.ACUMELO));
 const fields=['workflow','strategy','design','analytics','marketing','development'];
 const expected=[['Chris',fields],['Sage',['strategy','design','development']],['Pillow',['design','development']],['John',['workflow','development']],['Sarah',['strategy','design']],['Joseph',['analytics','development']],['Rachel',['marketing','development']],['Joshua',['analytics','development']],['Elizabeth',['workflow','strategy']],['Michael',['analytics']],['Rebecca',['workflow','development']]];
@@ -33,6 +34,16 @@ function walk(value){
   else if(value&&typeof value==='object')Object.values(value).forEach(walk);
 }
 walk(data);
+const current = {window:{}};
+vm.runInNewContext(await fs.readFile(path.join(root,'content.js'),'utf8'),current);
+const live = current.window.ACUMELO;
+checkEducation(live);
+walk(live);
+for (const member of live.members) {
+  const original = data.members.find(m => m.id === member.id);
+  if (original) assert.equal(member.image,original.image);
+}
+console.log('Education checks passed:', live.members.length, 'instructors,',live.members.reduce((n,m)=>n+m.teachingFieldIds.length,0),'field links');
 for(const relative of paths){
   assert(!relative.split('/').includes('..'),'Asset paths must stay inside the repository');
   const local=await fs.stat(path.join(root,relative)).catch(()=>null);
@@ -66,4 +77,4 @@ for(const a of data.mediaAssignments||[]){
 const script=await fs.readFile(path.join(root,'site.js'),'utf8');new vm.Script(script);
 assert(!script.includes('className = "media-transcript"'));
 assert(!script.includes('className = "media-transcript-link"'));
-console.log(`Site check passed: 11 instructors, 26 assignments of teaching fields, ${paths.size} existing asset paths; media registry valid.`);
+console.log(`Archived studio check passed: 11 instructors, 26 assignments of teaching fields, ${paths.size} existing asset paths; media registry valid.`);

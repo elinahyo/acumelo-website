@@ -1,3 +1,4 @@
+import {checkEducation} from './education.mjs';
 // Rebuild the published repository from its editable sources; no dependencies.
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -5,6 +6,10 @@ import vm from 'node:vm';
 const root = path.resolve(import.meta.dirname, '..');
 const [html, css, data, script] = await Promise.all(['source.html','styles.css','content.js','site.js'].map(p=>fs.readFile(p==='content.js'&&process.env.BUILD_CONTENT_PATH?path.resolve(process.env.BUILD_CONTENT_PATH):path.join(root,p),'utf8')));
 const ctx = {window:{}}; vm.runInNewContext(data,ctx,{timeout:1000});
+checkEducation(ctx.window.ACUMELO);
+for (const key of ['curricula','videos','cases']) {
+  ctx.window.ACUMELO[key] = ctx.window.ACUMELO[key].filter(item => item.status === 'approved');
+}
 const inlineData = 'window.ACUMELO = ' + JSON.stringify(ctx.window.ACUMELO).replace(/</g,'\\u003c') + ';';
 const preparedHtml = html.replace(/((?:src|href)="assets\/brand\/[^"?]+)\?[^\"]*(")/g,'$1$2');
 const output = preparedHtml.replace('<link rel="stylesheet" href="styles.css">','<style>\n'+css+'\n</style>')

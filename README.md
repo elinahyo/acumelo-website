@@ -1,5 +1,8 @@
 # Acumelo website
 
+**Education review branch** — [Current editing and approval guide](docs/education.md). The publication and media notes below describe the earlier site.
+
+
 Canonical remote: [elinahyo/acumelo-website](https://github.com/elinahyo/acumelo-website).
 Published preview: [GitHub Pages](https://elinahyo.github.io/acumelo-website/).
 

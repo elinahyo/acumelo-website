@@ -38,27 +38,132 @@
       if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
     }
   });
-  const courseIds = content.copy.ko.courses.map(course => course.id);
+  const fieldIds = content.copy.ko.fields.map(course => course.id);
   const instructorIds = content.members.map(member => member.id);
   const instructorAliases = Object.fromEntries(content.members.flatMap(member => (member.legacyIds || []).map(id => [id, member.id])));
-  const resolvePage = page => instructorAliases[page] || page;
-  const teachingCourses = member => t('courses').filter(course => member.teachingFieldIds.includes(course.id));
-  function assignedInstructorDemos(member) {
-    const history = (content.mediaAssignments || []).filter(a => a.assignedInstructorId === member.id && a.placement === 'profile-demo');
-    // Ownership does not identify the presenter. Missing/invalid assignments stay empty.
-    return history.filter(a => a.status === 'active').map(assignment => {
-      const asset = content.mediaCatalog?.[assignment.mediaId];
-      if (!asset || asset.scope !== 'instructor' || asset.kind !== 'demo' || asset.assignedInstructorId !== member.id ||
-          asset.fieldId !== assignment.fieldId || !member.teachingFieldIds.includes(assignment.fieldId) ||
-          !member.media?.voiceId || asset.voiceId !== member.media.voiceId) return null;
-      return {...asset, id:asset.mediaId, fieldIds:[assignment.fieldId]};
-    }).filter(Boolean);
+  const fieldAlias = id => id === 'workflow' ? 'automation' : id;
+  const resolvePage = page => ['marketing','strategy','library'].includes(page) ? 'lectures' : instructorAliases[page] || fieldAlias(page);
+  const teachingCourses = member => t('fields').filter(course => member.teachingFieldIds.includes(course.id));
+  const local = value => value?.[lang] ?? value;
+  const label = (ko,en) => lang === 'ko' ? ko : en;
+  const coursesFor = (field, member) => content.courses.filter(c =>
+    c.fieldId === field && (!member || c.instructorIds.includes(member.id)));
+
+  function player(asset) {
+    const video = el('video');
+    video.controls = true;
+    video.preload = 'none';
+    video.playsInline = true;
+    video.src = asset.src;
+    if (asset.poster) video.poster = asset.poster;
+    video.setAttribute('aria-label', local(asset.title));
+    for (const [language, src] of Object.entries(asset.captions || {})) {
+      const track = el('track');
+      Object.assign(track, {kind:'captions', srclang:language, label:language.toUpperCase(), src, default:language === lang});
+      video.append(track);
+    }
+    return video;
+  }
+  function illustration(asset) {
+    if (asset.type === 'video') return player(asset);
+    const image = el('img');
+    image.src = asset.src;
+    image.alt = local(asset.title);
+    image.loading = 'lazy';
+    return image;
+  }
+  function facts(container, item, labels) {
+    for (const [key, ko, en] of labels) {
+      if (!item[key]) continue;
+      container.append(el('h4','',label(ko,en)), el('p','',local(item[key])));
+    }
+  }
+  function caseDetail(card, item) {
+    const back = pageLink(activePage, '← ' + t('learning').cases, 'line-link');
+    const url = new URL(location.href);
+    url.searchParams.delete('case');
+    back.href = url.href;
+    card.prepend(back);
+    facts(card,item,[
+      ['industry','산업군','Industry'],['client','고객사·기관','Client'],
+      ['problem','교육 전 과제','Challenge'],['process','교육 및 프로젝트','Training and project'],
+      ['tools','활용 기술과 도구','Technology and tools'],['deliverables','제작·납품 결과물','Deliverables'],
+      ['application','현장 적용','Implementation'],['comparison','도입 전후','Before and after'],
+      ['results','적용 성과','Results']
+    ]);
+    for (const asset of item.gallery || []) card.append(illustration(asset));
+    for (const {title,href} of item.links || []) {
+      if (!/^https?:\/\//i.test(href)) continue;
+      const link = el('a','line-link',local(title));
+      link.href = href;
+      card.append(link);
+    }
+  }
+  function renderRecords(panel, field, member, tab) {
+    const copy = t('learning');
+    const courses = coursesFor(field.id,member);
+    const curriculum = tab === 'curriculum';
+    const cases = tab === 'cases';
+    const records = curriculum ? content.curricula : cases ? content.cases : content.videos;
+    const cards = [];
+    const requested = cases && new URL(location.href).searchParams.get('case');
+    for (const item of records) {
+      if (item.status !== 'approved' || (requested && item.id !== requested)) continue;
+      const ids = cases ? item.courseIds : [item.courseId];
+      const teachers = cases ? item.instructorIds : [item.instructorId];
+      if (member && !teachers.includes(member.id)) continue;
+      if (!courses.some(c => ids.includes(c.id) && c.instructorIds.some(id => teachers.includes(id)))) continue;
+      const related = content.courses.filter(c => ids.includes(c.id) && (!member || c.instructorIds.includes(member.id)));
+      const names = content.members.filter(m => teachers.includes(m.id) && (!member || member === m)).map(m => local(m.name));
+      const card = el('article','record');
+      card.dataset.recordId = item.id;
+      card.append(el('h3','',local(curriculum ? related[0].title : item.title)),
+        el('p','learning-note',[field.title, ...names, ...(!curriculum ? related.map(c => local(c.title)) : [])].join(' · ')));
+      if (curriculum) {
+        facts(card,item,[
+          ['intro','강의 소개','Overview'],['audience','교육 대상','Audience'],['goals','교육 목표','Objectives'],
+          ['level','난이도','Level'],['duration','교육시간','Duration'],['prerequisites','선수지식','Prerequisites'],
+          ['tools','활용 도구','Tools'],['output','결과물','Deliverables']
+        ]);
+        card.append(curriculumModules(local(item.modules)));
+      } else if (cases) {
+        card.append(illustration(item.cover));
+        if (requested) caseDetail(card,item);
+        else {
+          const link = pageLink(activePage,label('사례 자세히 보기','View case study') + ' →','line-link');
+          const url = new URL(location.href);
+          url.searchParams.set('case',item.id);
+          link.href = url.href;
+          card.append(link);
+        }
+      } else {
+        card.append(player(item),el('p','',item.duration + ' · ' + local(item.description)));
+      }
+      cards.push(card);
+    }
+    if (!cards.length) {
+      panel.append(el('p','learning-pending',copy[tab+'Pending']));
+      if (requested) panel.append(contextLink(activePage,field.id,'cases',copy.cases,'line-link'));
+      return;
+    }
+    if (!requested) {
+      const input = el('input','record-search');
+      input.type = 'search';
+      input.placeholder = copy.search;
+      input.setAttribute('aria-label',copy.search);
+      const empty = el('p','learning-note',copy.empty);
+      empty.hidden = true;
+      input.addEventListener('input', () => {
+        pauseVideos();
+        for (const card of cards) card.hidden = !card.textContent.toLowerCase().includes(input.value.trim().toLowerCase());
+        empty.hidden = cards.some(card => !card.hidden);
+      });
+      panel.append(input,empty);
+    }
+    panel.append(...cards);
   }
   let selectedTeachingField = '';
-  const pages = ['home', 'lectures', 'people', 'about', 'contact', 'library', ...courseIds, ...instructorIds];
-  const library = el('section', 'section media-library');
-  library.id = 'library'; library.hidden = true;
-  $('#lectures').after(library);
+  const pages = ['home', 'lectures', 'people', 'about', 'contact', ...fieldIds, ...instructorIds];
   function pauseVideos(except) {
     document.querySelectorAll('video').forEach(video => { if (video !== except) video.pause(); });
   }
@@ -66,7 +171,7 @@
     if (event.target instanceof HTMLVideoElement) pauseVideos(event.target);
   }, true);
   document.addEventListener('visibilitychange', () => { if (document.hidden) pauseVideos(); });
-  [...courseIds, ...instructorIds].forEach(id => {
+  [...fieldIds, ...instructorIds].forEach(id => {
     const section = el('section', 'section ' + (instructorIds.includes(id) ? 'instructor-page' : 'course-page'));
     section.id = id; section.hidden = true;
     $('#lectures').after(section);
@@ -85,8 +190,8 @@
     return url.pathname + url.search;
   }
   function updatePageTitle() {
-    const keys = { lectures: 'navLectures', people: 'navPeople', about: 'navAbout', contact: 'navContact', library: 'mediaLibraryTitle' };
-    const course = t('courses').find(c => c.id === activePage);
+    const keys = { lectures: 'navLectures', people: 'navPeople', about: 'navAbout', contact: 'navContact' };
+    const course = t('fields').find(c => c.id === activePage);
     const member = content.members.find(m => m.id === activePage);
     const memberTitle = member && (member.name[lang] || t('memberPending'));
     document.title = activePage === 'home' ? t('title') : (course ? course.title : memberTitle || t(keys[activePage])) + ' — Acumelo';
@@ -94,7 +199,7 @@
   function updatePageLinks() {
     document.querySelectorAll('[data-page-link]').forEach(link => {
       if (link.dataset.pageLink === activePage) link.setAttribute('aria-current', 'page');
-      else if (link.closest('.main-nav') && link.dataset.pageLink === 'lectures' && (courseIds.includes(activePage) || activePage === 'library')) link.setAttribute('aria-current', 'location');
+      else if (link.closest('.main-nav') && link.dataset.pageLink === 'lectures' && (fieldIds.includes(activePage))) link.setAttribute('aria-current', 'location');
       else if (link.closest('.main-nav') && link.dataset.pageLink === 'people' && instructorIds.includes(activePage)) link.setAttribute('aria-current', 'location');
       else link.removeAttribute('aria-current');
     });
@@ -106,12 +211,12 @@
     renderActivePage();
     if (activePage === 'contact') {
       const requested = new URL(location.href).searchParams;
-      const field = requested.get('field');
+      const field = fieldAlias(requested.get('field'));
       const member = content.members.find(m => m.id === requested.get('instructor'));
-      if (courseIds.includes(field) && (!member || member.teachingFieldIds.includes(field))) $('#topic').value = field;
+      if (fieldIds.includes(field) && (!member || member.teachingFieldIds.includes(field))) $('#topic').value = field;
       document.getElementById('enquiry-context')?.remove();
       if (member && member.teachingFieldIds.includes(field)) {
-        const note = el('p', 'learning-note', member.name[lang] + ' · ' + t('courses').find(c => c.id === field).title);
+        const note = el('p', 'learning-note', member.name[lang] + ' · ' + t('fields').find(c => c.id === field).title);
         note.id = 'enquiry-context'; form.prepend(note);
       }
       if (!$('#enquiry-result').hidden) $('#enquiry-draft').value = buildDraft();
@@ -150,7 +255,7 @@
         if (!$('#enquiry-result').hidden) $('#enquiry-draft').value = buildDraft();
         $('#form-status').textContent = '';
       }
-      const samePage = activePage === page;
+      const samePage = activePage === page && !link.closest('.learning-panel,.profile-assignments');
       const target = new URL(link.href, location.href);
       if (target.href !== location.href) {
         try { history.pushState({ page }, '', target.pathname + target.search); }
@@ -171,10 +276,8 @@
   function renderCourses() {
     const list = $('#course-list');
     list.replaceChildren();
-    const labels = el('div', 'course-comparison-labels'); labels.setAttribute('aria-hidden', 'true');
-    const copy = content.copy[lang].learning;
-    labels.append(el('span', '', copy.field), el('span', '', copy.audience), el('span', '', copy.outcome)); list.append(labels);
-    t('courses').forEach((c, i) => {
+    const copy = t('learning');
+    t('fields').forEach((c, i) => {
       const article = el('article', 'course');
       article.dataset.courseId = c.id;
       const link = contextLink(c.id, c.id, 'curriculum', undefined, 'course-link comparison-link');
@@ -200,19 +303,19 @@
   }
   function fieldIcon(field) {
     const icon = el('img', 'field-icon');
-    icon.src = 'assets/studio/field-' + field + '.svg'; icon.alt = '';
+    icon.src = 'assets/studio/field-' + (field === 'automation' ? 'workflow' : field) + '.svg'; icon.alt = '';
     icon.width = 48; icon.height = 48; icon.setAttribute('aria-hidden', 'true');
     return icon;
   }
   function renderActivePage() {
     // Unmounted contexts contain no hidden media, captions or stale playback.
     pauseVideos();
-    [...courseIds, ...instructorIds, 'library'].forEach(id => document.getElementById(id).replaceChildren());
+    [...fieldIds, ...instructorIds].forEach(id => document.getElementById(id).replaceChildren());
     const member = content.members.find(m => m.id === activePage);
-    const course = t('courses').find(c => c.id === activePage);
+    const course = t('fields').find(c => c.id === activePage);
     if (member) renderInstructorPage(member, content.members.indexOf(member));
     else if (course) renderCoursePage(course);
-    else if (activePage === 'library') renderMediaLibrary();
+
   }
   function renderCoursePage(course) {
     const section = document.getElementById(course.id);
@@ -239,14 +342,14 @@
   }
   function learningWorkspace(member, defaultField) {
     const copy = content.copy[lang].learning;
-    const courses = member ? teachingCourses(member) : t('courses');
+    const courses = member ? teachingCourses(member) : t('fields');
     const requested = new URL(location.href).searchParams;
-    const isLibrary = activePage === 'library';
-    const initialField = member || isLibrary ? courses.find(c => c.id === requested.get('field'))?.id || courses[0]?.id : defaultField;
-    const tabs = ['curriculum', 'lecture', 'demo', 'project'];
+
+    const initialField = member ? courses.find(c => c.id === fieldAlias(requested.get('field')))?.id || courses[0]?.id : defaultField;
+    const tabs = ['curriculum', 'lecture', 'cases'];
     const state = {field: initialField, tab: tabs.includes(requested.get('tab')) ? requested.get('tab') : 'curriculum'};
     const workspace = el('section', 'learning-workspace');
-    const prefix = member?.id || (isLibrary ? 'library' : defaultField);
+    const prefix = member?.id || defaultField;
     workspace.dataset.instructorId = member?.id || '';
     const heading = el('h2', 'learning-title', member ? copy.instructorTitle : copy.fieldTitle);
     heading.id = prefix + '-learning-title'; workspace.setAttribute('aria-labelledby', heading.id);
@@ -283,14 +386,15 @@
     workspace.append(heading, help, fieldLabel, select, fieldButtons, tablist, notice, panel);
     function writeRoute(replace = false) {
       const url = new URL(location.href);
-      url.hash = ''; url.searchParams.set('page', member?.id || (isLibrary ? 'library' : state.field));
+      if (!replace || state.tab !== 'cases') url.searchParams.delete('case');
+      url.hash = ''; url.searchParams.set('page', member?.id || state.field);
       url.searchParams.set('field', state.field); url.searchParams.set('tab', state.tab);
       if (url.href !== location.href) history[replace ? 'replaceState' : 'pushState']({page:member?.id || state.field, ...state}, '', url.pathname + url.search);
     }
     function changeField(field) {
       if (!courses.some(c => c.id === field) || state.field === field) return;
       state.field = field; writeRoute();
-      if (!member && !isLibrary) {
+      if (!member) {
         const y = window.scrollY;
         showPage(field, false, false);
         const target = media.matches ? document.querySelector('#' + field + ' .learning-field-select') : document.querySelector('#' + field + ' .learning-field-button[aria-pressed=true]');
@@ -310,15 +414,9 @@
       notice.textContent = course.title + ' · ' + copy[state.tab];
       panel.append(el('h3', 'learning-panel-title', course.title + ' · ' + copy[state.tab]));
       if (state.tab === 'curriculum') {
-        if (member) {
-          const program = content.instructorPrograms?.find(p => p.instructorId === member.id && p.fieldId === course.id);
-          panel.dataset.curriculumId = program?.curriculumId || '';
-          if (program?.status === 'published' && program.modules?.[lang]?.length) {
-            panel.append(curriculumModules(program.modules[lang]));
-          } else panel.append(el('p', 'learning-pending', copy.curriculumPending.replace('{name}', member.name[lang])));
-        } else {
-          panel.dataset.curriculumId = 'field-' + course.id;
-          panel.append(el('p', 'learning-note', t('curriculumNote')), curriculumModules(course.curriculum));
+        renderRecords(panel,course,member,state.tab);
+        if (!member) {
+          panel.append(el('h3','learning-panel-title sample-title',copy.example),el('p','learning-note',t('curriculumNote')),curriculumModules(course.curriculum));
           const details = el('details', 'learning-course-details'); details.append(el('summary', '', copy.courseDetails));
           const goals = el('ul'); course.learning.forEach(goal => goals.append(el('li', '', goal)));
           details.append(el('p', '', course.body), el('h4', '', t('courseLearning')), goals, el('h4', '', t('courseAudience')), el('p', '', course.audience), el('h4', '', t('coursePrerequisites')), el('p', '', course.prerequisites), el('h4', '', t('outputLabel')), el('p', '', course.output), el('h4', '', t('courseFormat')), el('p', '', t('courseFormatBody')));
@@ -332,47 +430,13 @@
         const enquiry = pageLink('contact', t('courseEnquiry') + ' →', 'line-link');
         enquiry.href += '&field=' + course.id + (member ? '&instructor=' + member.id : '');
         enquiry.dataset.course = course.id; panel.append(enquiry);
-      } else if (state.tab === 'lecture') {
-        // A profile-wide film is not assumed to belong to every teaching field.
-        const asset = member ? member.media?.lectures?.[course.id] : courseMediaAsset(course, 'lecture');
-        const valid = !member || (asset?.fieldId === course.id && asset?.instructorId === member.id);
-        if (valid && (asset?.src || asset?.url)) panel.append(mediaCard(asset, asset.title?.[lang] || copy.lecture));
-        else panel.append(el('p', 'learning-pending', copy.lecturePending));
-      } else {
-        const assets = state.tab === 'demo' && member ? assignedInstructorDemos(member).filter(d => d.fieldId === course.id) : [courseMediaAsset(course, state.tab)].filter(d => d.src || d.url);
-        panel.append(el('p', 'learning-note', state.tab === 'project' ? t('profileFieldProjectsNote') : member ? t('profileOwnDemoNote') : t('mediaExampleNotice')));
-        appendScopedMedia(panel, assets, state.tab === 'project', prefix + '-' + state.field + '-' + state.tab);
-      }
-      if (state.tab !== 'curriculum') delete panel.dataset.curriculumId;
+      } else renderRecords(panel,course,member,state.tab);
     }
-    writeRoute(true); update(); return workspace;
-  }
-  function appendScopedMedia(panel, assets, project, id) {
-    const copy = content.copy[lang].learning;
-    if (!assets.length) {panel.append(el('p', 'learning-pending', t('mediaPending'))); return;}
-    const search = el('details', 'learning-search'); search.append(el('summary', '', copy.search));
-    const label = el('label', 'demo-search-label', t('profileDemoSearch')); label.htmlFor = id + '-search';
-    const row = el('div', 'demo-search-row'), box = el('div', 'demo-search-box');
-    const icon = el('span', 'demo-search-icon'); icon.setAttribute('aria-hidden', 'true');
-    const input = el('input', 'demo-search'); input.type = 'search'; input.id = label.htmlFor; input.placeholder = t('profileDemoSearchPlaceholder'); input.maxLength = 160;
-    const clear = el('button', 'demo-clear', t('profileDemoClear')); clear.type = 'button';
-    const count = el('p', 'learning-result-count'); count.setAttribute('role', 'status');
-    box.append(icon, input); row.append(box, clear); search.append(label, row, count);
-    const results = el('div', 'learning-media'); results.id = id + '-results'; input.setAttribute('aria-controls', results.id);
-    const strings = v => typeof v === 'string' ? v : v && typeof v === 'object' ? Object.values(v).map(strings).join(' ') : '';
-    const normalize = v => v.normalize('NFKC').toLocaleLowerCase().trim();
-    function update() {
-      pauseVideos();
-      const terms = normalize(input.value).split(/\s+/).filter(Boolean);
-      const visible = assets.filter(a => terms.every(term => normalize(strings([a.title, a.description, a.tools, a.searchKeywords])).includes(term)));
-      clear.disabled = !input.value;
-      count.textContent = t('profileDemoCount').replace('{count}', visible.length).replace('{total}', assets.length);
-      results.replaceChildren(...visible.map(asset => mediaCard(asset, asset.title?.[lang] || t(project ? 'mediaProject' : 'mediaDemo'), project)));
-      if (!visible.length) results.append(el('p', 'learning-pending', t('profileDemoNoResults')));
+    writeRoute(true); update();
+    if (state.tab === 'cases' && requested.has('case')) {
+      requestAnimationFrame(() => panel.scrollIntoView({block:'start'}));
     }
-    input.addEventListener('input', update);
-    clear.addEventListener('click', () => {input.value = ''; update(); input.focus({preventScroll:true});});
-    panel.append(search, results); update();
+    return workspace;
   }
   function renderSequences() {
     const steps = $('#vibe-steps'), process = $('#process-list');
@@ -389,92 +453,6 @@
     });
   }
   const avatar = '<svg viewBox="0 0 240 270" fill="none" aria-hidden="true"><circle cx="120" cy="103" r="43" fill="currentColor" opacity=".36"/><path d="M36 255v-29a84 84 0 0 1 168 0v29" fill="currentColor" opacity=".36"/><circle cx="120" cy="103" r="43" stroke="currentColor" stroke-width="1"/><path d="M36 255v-29a84 84 0 0 1 168 0v29" stroke="currentColor" stroke-width="1"/><path d="M120 28v226M22 155h196" stroke="currentColor" stroke-width=".5" stroke-dasharray="3 5"/></svg>';
-  // Empty media renders a non-interactive placeholder, never a broken player.
-  // src: local file/direct video URL; url: an external watch/project page.
-  let mediaDescriptionId = 0;
-  function mediaCard(asset = {}, label, project = false, headingTag = 'h3') {
-    const card = el('article', 'media-card');
-    if (asset.id) card.dataset.mediaId = asset.id;
-    for (const key of ['scope','kind','contentOwnerId','assignedInstructorId','voiceId','voiceRole']) {
-      if (asset[key]) card.dataset[key] = asset[key];
-    }
-    const visual = el('div', 'media-visual');
-    const hasLink = /^https?:\/\//i.test(asset.url || '');
-    let player;
-    if (asset.src) {
-      const video = el('video'); video.src = asset.src;
-      video.controls = true; video.playsInline = true; video.preload = 'none';
-      video.setAttribute('aria-label', label);
-      video.tabIndex = 0;
-      if (asset.poster) video.poster = asset.poster;
-      for (const caption of asset.captions || []) {
-        const track = el('track'); track.kind = 'captions'; track.src = caption.src;
-        track.srclang = caption.srclang; track.label = caption.label;
-        track.default = caption.srclang === lang; video.append(track);
-      }
-      video.append(document.createTextNode(t('mediaVideoFallback')));
-      video.addEventListener('error', () => {
-        if (!card.querySelector('.media-error')) card.append(el('p', 'media-error', t('mediaLoadError')));
-      });
-      player = video;
-      visual.append(video);
-    } else if (asset.image || asset.poster) {
-      const image = el('img'); image.src = asset.image || asset.poster;
-      image.alt = label; image.loading = 'lazy'; visual.append(image);
-    } else {
-      visual.classList.add('media-empty');
-      visual.append(el('span', 'media-grid-mark', '↗'), el('span', '', t(hasLink ? (project ? 'projectOpen' : 'mediaOpen') : 'mediaPending')));
-      visual.firstChild.setAttribute('aria-hidden', 'true');
-    }
-    card.append(visual, el(headingTag, '', label));
-    const descriptions = [];
-    if (asset.illustrative) {
-      card.append(el('p', 'media-example-label', t(project ? 'mediaProjectExample' : 'mediaDemoExample')));
-    }
-    if (asset.narration?.temporaryVoice) {
-      const member = content.members.find(m => m.id === asset.assignedInstructorId);
-      const note = asset.scope === 'category' ? t(project ? 'mediaSharedProjectAudio' : 'mediaSharedOverviewAudio') :
-        member ? t('mediaInstructorAudio').replace('{name}', member.name[lang]) : t('mediaSyntheticAudio');
-      card.append(el('p', 'media-audio-note', note));
-    } else if (project && asset.hasBgm) {
-      card.append(el('p', 'media-audio-note', t('mediaProjectBgmOnly')));
-    }
-    if (asset.description?.[lang]) descriptions.push(asset.description[lang]);
-    if (descriptions.length) {
-      const description = el('p', 'media-description', descriptions.join(' '));
-      description.id = 'media-description-' + (++mediaDescriptionId);
-      if (player) player.setAttribute('aria-describedby', description.id);
-      card.append(description);
-    }
-    if (hasLink) {
-      const link = el('a', 'line-link', t(project ? 'projectOpen' : 'mediaOpen') + ' ↗');
-      link.href = asset.url; link.target = '_blank'; link.rel = 'noopener noreferrer'; card.append(link);
-    }
-    return card;
-  }
-  function courseMediaAsset(course, kind) {
-    const history = (content.mediaAssignments || []).filter(a => a.fieldId === course.id && a.placement === 'course-' + kind);
-    if (history.length) {
-      const active = history.find(a => a.status === 'active');
-      const asset = active && content.mediaCatalog?.[active.mediaId];
-      return asset?.fieldId === course.id && asset.scope === 'category' && asset.kind === kind && !asset.assignedInstructorId ? {...asset,id:asset.mediaId} : {};
-    }
-    const asset = content.courseMedia[course.id]?.[kind];
-    if (kind === 'lecture') return asset || {};
-    return asset?.scope === 'category' && asset.kind === kind && asset.fieldId === course.id && !asset.assignedInstructorId ? asset : {};
-  }
-  function renderMediaLibrary() {
-    library.replaceChildren();
-    const heading = el('h1', 'page-title', t('mediaLibraryTitle'));
-    heading.id = 'media-library-title'; library.setAttribute('aria-labelledby', heading.id);
-    library.append(pageLink('lectures', t('courseBack'), 'course-back'), heading, el('p', 'media-library-intro', t('mediaLibraryIntro')));
-    if (content.mediaGallery) {
-      const galleryLink = el('a', 'line-link media-library-entry', t('mediaGallery'));
-      galleryLink.href = content.mediaGallery;
-      library.append(galleryLink);
-    }
-    library.append(learningWorkspace(null, courseIds[0]));
-  }
   function memberVisual(member) {
     const visual = el('div', 'member-visual');
     if (member.visualTone) visual.dataset.tone = member.visualTone;
@@ -489,7 +467,7 @@
   }
   function fieldTags(fieldIds, linked = false) {
     const tags = el('div', 'field-tags');
-    t('courses').filter(course => fieldIds.includes(course.id)).forEach(course => {
+    t('fields').filter(course => fieldIds.includes(course.id)).forEach(course => {
       tags.append(linked ? pageLink(course.id, course.title, 'field-tag') : el('span', 'field-tag', course.title));
     });
     return tags;
@@ -513,7 +491,7 @@
       details.append(el('span', 'member-caption', t('profileView') + ' →'));
       link.append(visual, details); article.append(link); list.append(article);
     });
-    const selectedLabel = selectedTeachingField ? t('courses').find(c => c.id === selectedTeachingField).title : t('filterAll');
+    const selectedLabel = selectedTeachingField ? t('fields').find(c => c.id === selectedTeachingField).title : t('filterAll');
     $('#people-count').textContent = selectedLabel + ' · ' + t(visible.length === 1 ? 'filterCountOne' : 'filterCount').replace('{count}', visible.length);
     $('#people-empty').textContent = t('filterEmpty');
     $('#people-empty').hidden = visible.length !== 0;
@@ -523,7 +501,7 @@
   function renderPeople() {
     const filters = $('#people-filters'); filters.replaceChildren();
     filters.setAttribute('aria-label', t('filterLabel'));
-    [{ id: '', title: t('filterAll') }, ...t('courses')].forEach(course => {
+    [{ id: '', title: t('filterAll') }, ...t('fields')].forEach(course => {
       const button = el('button', 'field-filter', course.title);
       button.type = 'button'; button.dataset.fieldId = course.id;
       button.setAttribute('aria-controls', 'people-list');
@@ -531,10 +509,9 @@
       filters.append(button);
     });
     renderPeopleList();
-    $('#intro-media').replaceChildren(mediaCard(content.assets.intro, t('mediaIntro')));
   }
   function renderInstructorPage(member, i) {
-    const courses = teachingCourses(member);
+
     const section = document.getElementById(member.id); section.replaceChildren();
     const breadcrumb = el('div', 'section-heading');
     breadcrumb.append(pageLink('people', t('profileBack'), 'course-back'), el('span', 'small-caps', t('profileLabel') + ' / ' + String(i + 1).padStart(2, '0')));
@@ -544,29 +521,25 @@
     heading.id = member.id + '-title'; section.setAttribute('aria-labelledby', heading.id);
     text.append(el('p', 'small-caps', t('profileLabel')), heading);
     if (member.role[lang]) text.append(el('p', 'profile-field', member.role[lang]));
+    const copy = t('learning');
+    text.append(el('p','profile-field',copy.specialty + ' · ' + (local(member.specialty) || copy.pending)));
+    const assignments = el('div','profile-assignments');
+    assignments.append(el('h3','',copy.field),fieldTags(member.teachingFieldIds),el('h3','',copy.list));
+    const assigned = content.courses.filter(c => c.instructorIds.includes(member.id));
+    if (!assigned.length) assignments.append(el('p','',t('profileCoursesPending')));
+    for (const course of assigned) assignments.append(contextLink(member.id,course.fieldId,'curriculum',local(course.title),'line-link'));
     hero.append(memberVisual(member), text);
-    section.append(breadcrumb, hero, learningWorkspace(member));
+    section.append(breadcrumb, hero, assignments, learningWorkspace(member));
     // Preserve original profile data without two empty, full-height sections.
     const biography = el('details', 'learning-biography');
     biography.append(el('summary', '', t('profileAbout') + ' / ' + t('profileCareer')));
     biography.append(el('h3', '', t('profileAbout')), el('p', '', member.bio[lang] || t('profileAboutPending')),
       el('h3', '', t('profileCareer')), el('p', '', member.career[lang] || t('profileCareerPending')));
     section.append(biography);
-    const retained = (content.mediaAssignments || []).filter(a => a.status === 'active' && a.placement === 'owner-library' && a.assignedInstructorId === member.id)
-      .map(a => content.mediaCatalog?.[a.mediaId]).filter(a => a?.contentOwnerId === member.id);
-    if (retained.length) {
-      const archive = el('details', 'learning-biography');
-      archive.append(el('summary', '', t('profileOwnedLibrary')));
-      for (const asset of retained) {
-        const link = el('a', 'line-link', asset.title?.[lang] || t('mediaDemo'));
-        link.href = asset.src || asset.url; archive.append(link);
-      }
-      section.append(archive);
-    }
   }
   function buildDraft() {
     const org = $('#organization').value.trim() || t('notProvided');
-    const selected = t('courses').find(c => c.id === $('#topic').value);
+    const selected = t('fields').find(c => c.id === $('#topic').value);
     const topic = selected ? selected.title + ' / ' + selected.subtitle : t('topicAny');
     const member = content.members.find(m => m.id === new URL(location.href).searchParams.get('instructor') && m.teachingFieldIds.includes(selected?.id));
     return [t('subject'), '', t('formOrganization') + ': ' + org, t('formTopic') + ': ' + topic,
@@ -588,16 +561,17 @@
     $('.main-nav').setAttribute('aria-label', t('navigation'));
     $('.languages').setAttribute('aria-label', t('language'));
     menuButton.querySelector('[data-i18n]').textContent = t(menuOpen ? 'menuClose' : 'menu');
-    mediaDescriptionId = 0;
+
     renderCourses(); renderSequences(); renderPeople(); renderActivePage();
     const selected = $('#topic').value;
     $('#topic').replaceChildren();
     const first = el('option', '', t('topicAny')); first.value = ''; $('#topic').append(first);
-    t('courses').forEach(c => { const option = el('option', '', c.title); option.value = c.id; $('#topic').append(option); });
+    t('fields').forEach(c => { const option = el('option', '', c.title); option.value = c.id; $('#topic').append(option); });
     $('#topic').value = selected;
     if (!$('#enquiry-result').hidden) $('#enquiry-draft').value = buildDraft();
     $('#form-status').textContent = '';
     $('#enquiry').setCustomValidity('');
+    if (save && activePage === 'contact') showPage('contact',false,false);
     if (save) { try { localStorage.setItem('acumelo.language', lang); } catch {} }
   }
   document.querySelectorAll('[data-lang]').forEach(button => button.addEventListener('click', () => setLanguage(button.dataset.lang)));
@@ -616,7 +590,15 @@
     if (!$('#enquiry-result').hidden) $('#enquiry-draft').value = buildDraft();
     $('#form-status').textContent = '';
   });
-  $('#topic').addEventListener('change', () => { if (!$('#enquiry-result').hidden) $('#enquiry-draft').value = buildDraft(); });
+  $('#topic').addEventListener('change', () => {
+    const url = new URL(location.href);
+    if (url.searchParams.get('field') !== $('#topic').value) {
+      document.getElementById('enquiry-context')?.remove();
+      url.searchParams.delete('instructor');
+      url.searchParams.set('field',$('#topic').value);
+      history.replaceState(history.state,'',url);
+    }
+    if (!$('#enquiry-result').hidden) $('#enquiry-draft').value = buildDraft(); });
   $('#copy-enquiry').addEventListener('click', async () => {
     try {
       if (!navigator.clipboard || !window.isSecureContext) throw new Error('Clipboard unavailable');

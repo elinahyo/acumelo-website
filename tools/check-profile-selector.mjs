@@ -3,11 +3,11 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import vm from 'node:vm';
 const source=await fs.readFile(new URL('../site.js',import.meta.url),'utf8');
-const start=source.indexOf('  function assignedInstructorDemos('),end=source.indexOf('  let selectedTeachingField',start);
+const resolver=await fs.readFile(new URL('../media/demo-resolver.js',import.meta.url),'utf8');
 const member={id:'instructor-chris',teachingFieldIds:['workflow'],media:{voiceId:'am_michael',demo:{src:'legacy.mp4'},demos:{workflow:'test'}}};
 const original={mediaId:'test',scope:'instructor',kind:'demo',fieldId:'workflow',assignedInstructorId:member.id,voiceId:'am_michael',src:'test.mp4'};
 const content={mediaCatalog:{test:original},mediaAssignments:[{mediaId:'test',fieldId:'workflow',assignedInstructorId:member.id,placement:'profile-demo',status:'active'}]};
-const sandbox={content};vm.createContext(sandbox);vm.runInContext(source.slice(start,end)+';this.resolve=assignedInstructorDemos;',sandbox);
+const sandbox={content};vm.createContext(sandbox);vm.runInContext(resolver+';this.resolve=assignedInstructorDemos;',sandbox);
 assert.equal(sandbox.resolve(member).length,1);
 for(const patch of [{scope:'category'},{kind:'project'},{fieldId:'design'},{assignedInstructorId:'instructor-sage'},{voiceId:'af_heart'},{voiceId:null}]){
  content.mediaCatalog.test={...original,...patch};assert.equal(sandbox.resolve(member).length,0,'Invalid assignment must stay empty');

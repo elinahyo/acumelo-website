@@ -28,3 +28,20 @@ main{margin-left:var(--rail);min-width:0}.section{padding:50px var(--pad) 72px;m
 :is(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid #ffe3a3!important;outline-offset:3px;box-shadow:0 0 0 6px #29305f!important}
 .learning-module>summary:focus-visible,.learning-course-details>summary:focus-visible{outline:3px solid #394daf!important;outline-offset:-6px;box-shadow:none!important}
 .demo-search:focus-visible{outline:none!important;box-shadow:none!important}.demo-search-box:focus-within{outline:3px solid #394daf;outline-offset:3px;box-shadow:0 0 0 6px #ffe3a3}
+
+/* Studio education cards and verified course material */
+.course-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.comparison-link{height:100%;grid-template-columns:1fr;gap:12px;align-content:start}
+.comparison-mobile-label{display:block;font-size:14px;font-weight:900;color:var(--field-color)}
+.comparison-cell{border-top:1px solid #dcd5eb;padding-top:10px}
+.learning-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
+.profile-assignments{font-size:16px}
+.profile-assignments h3{color:#ffdc97;margin:16px 0 8px;font-size:17px}
+.profile-assignments a,.record a{margin:6px}
+.sample-title,.record h4,.record .learning-modules{margin-top:20px}
+.record{padding:20px;background:white;border:2px solid #d0c5e3;border-radius:18px;margin-top:18px;white-space:pre-line;overflow-wrap:anywhere}
+.record h3{margin:12px 0;font-size:22px}
+.record img,.record video{display:block;width:100%;max-height:75vh;object-fit:contain;border-radius:14px;margin:14px auto}
+.record-search{width:100%;padding:12px;border:2px solid #a79abc;border-radius:14px;font-size:16px;color:#30345a;background:white}
+@media(max-width:720px){.course-list{grid-template-columns:1fr}.learning-tabs{gap:5px;padding:6px}.learning-tab{font-size:14px;padding:8px 2px;overflow-wrap:anywhere}.record{padding:12px}}
+@media(max-width:410px){html[lang=en] .learning-tabs{grid-template-columns:1fr}}
