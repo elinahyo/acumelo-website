@@ -4,7 +4,7 @@ export function checkEducation(data) {
   const fields = ['design','development','analytics','automation'];
   for (const lang of ['en','ko']) {
     const copy = data.copy[lang];
-    for (const key of ['navAbout','navLectures','navStudio','navContact','navFields','navIndustries','navPeople','navVideos','navResults','navPortfolio','heroEnquiry']) {
+    for (const key of ['navAbout','navLectures','navStudio','navContact','navFields','navFinder','navIndustries','navPeople','navVideos','navResults','navPortfolio','heroEnquiry']) {
       assert(copy[key]?.trim(), 'Missing '+lang+' label for '+key);
     }
     for (const key of ['aboutTitle','aboutSecond','aboutBody','philosophyTitle','founderName','founderRole','founderTitle','founderIntro','founderExample','technologyTitle','applicationsTitle','processTitle','outputsTitle','visionTitle','visionBody']) {
@@ -38,26 +38,25 @@ export function checkEducation(data) {
     assert.deepEqual(Array.from(data.outcomeOrder[lang]).sort(),Array.from(outcomes).sort());
     assert.deepEqual(Array.from(data.industryOrder[lang]).sort(),sectors,'Each language must list every industry once');
   }
-  assert.deepEqual(Object.keys(data.customerProfiles.public),['public'],'Public sector is for government agencies only');
-  for(const type of ['public','company','small']){
-    const profiles=data.customerProfiles[type];
-    assert.deepEqual(Object.keys(profiles).sort(),Array.from(data.industries).filter(i=>i.customers.includes(type)).map(i=>i.id).sort());
-    for (const profile of Object.values(profiles)) {
-      for (const lang of ['ko','en']) assert(profile[lang]?.audience && profile[lang]?.task);
-    }
+  const tasks = new Set(data.tasks.map(task=>task.id));
+  assert.deepEqual([...tasks],['marketing','sales','automation','analytics','development','interactive']);
+  assert.equal(data.tasks.length,tasks.size);
+  for (const task of data.tasks) {
+    assert(data.programs.some(p=>p.taskIds.includes(task.id)),task.id);
+    for (const lang of ['ko','en']) assert(task.title[lang] && task.summary[lang] && task.icon);
   }
   for (const sector of data.industries) {
-    assert(sector.customers.length && sector.customers.every(type=>['small','company','public'].includes(type)));
     const courses = data.programs.filter(p => p.industryId === sector.id);
     assert(courses.length > 0);
     for (const lang of ['ko','en']) assert(sector.intro[lang] && sector.audience[lang] && sector.summary[lang]);
   }
   for (const id of outcomes) assert(data.programs.some(p => p.outcomeIds.includes(id)),id);
   for (const p of data.programs) {
+    assert(p.taskIds.length && p.taskIds.every(id=>tasks.has(id)),p.id);
+    assert(['beginner','practical','advanced'].includes(p.difficulty),p.id);
     assert(p.outcomeIds.length && p.outcomeIds.every(id => outcomes.has(id)),p.id);
     if (p.tier) {
       assert.equal(p.hours, {Starter:2,Standard:4,Premium:8}[p.tier]);
-      assert(data.industries.some(i=>i.id===p.industryId && i.customers.includes('small')));
     }
     assert(data.industries.some(i=>i.id === p.industryId));
     assert(p.fieldIds.length && p.fieldIds.every(id=>fields.includes(id)));

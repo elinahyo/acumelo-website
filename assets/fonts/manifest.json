@@ -91,7 +91,27 @@
       "licenseSource": "https://raw.githubusercontent.com/google/fonts/83c62e30d87daa70216dab6b984d00d20d96d585/ofl/notosanskr/OFL.txt",
       "sha256": "8916601879be86b6d5b0aeda3421e4acd3a9d479df79ff267751351e21270100",
       "bytes": 3936
+    },
+    {
+      "file": "jua-4.woff2",
+      "family": "Jua",
+      "weight": "400",
+      "source": "https://fonts.gstatic.com/l/font?kit=co3KmW9ljjAjdvh8ASI8MkJNIJlnYq1MILrLNs4ITPcGW9b8lJJrPBK8nBsn-116LenWpzgkXgSPAB9kGkNRrhRPhOPxrU07S4dpCrc5ih0wP1KCTqPTl6wguxQ8xRzvsYebu3M0yxam72WTFyOv7Ccgigmum-rceUplaJlPSftzhIWcDEt7lm0ss2Kic5I4hgOATTDT41PhcWSWgK4heHrsF_S6RJFboD9lLzokz5Rn_tyUrz9oAk2ckTEhRrSK_XHww1d7Er0nKARrOLIdiPbjTGXrMIC8A6uxCrZseIP1UfgvIbXqOKRZCBVXSG1nLsv2fLQ8wGC6I6ammbqJ_XeHCeyYTsDUV_afullCANyQT__U7m8FQepSsJjo5fLflsoGyDDtQ7-ru_PTv9_yUIaIpqD4dsmhdUKrvj4H2wJA9ko1srRVliuSfX0yK9KTpP2qyzP_SNYLenR_HogFWuJLbLmB0WVTx62-mi1Bx2RlBFDQ3W_A_GayCfT-rDVlL5KDUQpkNZFAf_QDRcmvPQrvaVtZHOeovn1WOvJIYwPu6lXkUWZNxYDhd3hPBQ&skey=95a5f5d34191ae20&v=v18",
+      "cssRequest": "https://fonts.googleapis.com/css2?family=Jua&display=swap&text=%EB%81%84%EB%91%A1%EC%9E%87%EC%B2%A0%EC%BA%94%EC%BA%A1",
+      "licenseSource": "https://raw.githubusercontent.com/google/fonts/83c62e30d87daa70216dab6b984d00d20d96d585/ofl/jua/OFL.txt",
+      "sha256": "0353d8fedb4fcc261754ecb8bc40332dad7255be8c5a2e979e7d49524db784ef",
+      "bytes": 28148
+    },
+    {
+      "file": "notosanskr-4.woff2",
+      "family": "Noto Sans KR",
+      "weight": "400 800",
+      "source": "https://fonts.gstatic.com/l/font?kit=PbykFmXiEBPT4ITbgNA5Cgm202xJ63OQOIa3TcP101VEepek6gF9wrXNEq8Salx5m3z-KPE-Werk759hbc7Sqc_w15qnBYlb0gBbEekrkWpmzyx1_8kk8xbwk8_GoBUI9uD4AxBzObTDjOb1zFgygsco6HWwQVutwBXcEaRoais7TNhGpw7jQgrB477ma2bjLeqbtHBBr9I5WpKQnuSYOUjUUNNIwepEQhttS5NBtLCUYWhfAgWk6FLzI_8jJ5RuoqDZhISY-i-yBauxqE_0w-rNwiv_gctyDhRFDaB4HWs6HKi_KgxGj4sC7_5IXzLizb9iCGForLIQv-avRNr1UksT0kTE80U43Gr9pR6uJrN1TgdLk0DPBqzT2u4pxmfBdh3ATG0NPNKpWc7YlGC3irNYAdA1beWAhcDpH_hpxrEELM3MczzX6a5oL49EM3H5g_IQ20RcAYAjttnvNWNrlDFiBh3u5ExWsAwySZvwymbLDxTMPVsamp33svN4OJhA_8gSOqU3awHUBx4xakBku6r8LvdodhxcVB2_j7bh4hvSmd2bsteSIgU5qPQmAlIUTa-fTKTwqA&skey=87e7ee645936e2c7&v=v40",
+      "cssRequest": "https://fonts.googleapis.com/css2?family=Noto+Sans+KR%3Awght%40400..800&display=swap&text=%EB%81%84%EB%91%A1%EC%9E%87%EC%B2%A0%EC%BA%94%EC%BA%A1",
+      "licenseSource": "https://raw.githubusercontent.com/google/fonts/83c62e30d87daa70216dab6b984d00d20d96d585/ofl/notosanskr/OFL.txt",
+      "sha256": "82e707e81c1896ec305e4b90142e4c0c556e3454b04614c229b1b41e0ff95dc1",
+      "bytes": 25220
     }
   ],
-  "koreanCharacters": 579
+  "koreanCharacters": 585
 }

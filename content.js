@@ -359,10 +359,10 @@ window.ACUMELO = {
       "heroEyebrow": "현업 개발자와 함께하는 AI 실무교육",
       "heroLineOne": "AI를 배우고,",
       "heroLineTwo": "직접 만들다.",
-      "heroSubline": "기업·공공기관·소상공인을 위한 맞춤 교육",
+      "heroSubline": "내 업무에 바로 쓰는 맞춤형 AI 실습",
       "heroDescription": "매장 홍보영상부터 보고서 자동화, 업무용 앱까지. 내 일에 필요한 결과물을 수업에서 직접 만들고 현업에 적용해 봅니다.",
       "explore": "교육과정 살펴보기",
-      "scroll": "교육분야 보기",
+      "scroll": "교육과정 찾기",
       "coursesTitle": "네 가지 AI 교육 분야",
       "coursesIntro": "해결하고 싶은 과제에서 시작하세요. 과정별 학습 내용과 만들어 볼 결과물을 확인할 수 있습니다.",
       "curriculumNote": "실습 구성 예시입니다. 단기 교육부터 팀 프로젝트까지 범위와 일정을 협의합니다.",
@@ -385,7 +385,7 @@ window.ACUMELO = {
       "expertiseBody": "설계도를 입체로 옮기면 화면 속 공간을 걸어 볼 수 있습니다. 여기에 AI를 연결하면 사용자가 가리킨 설비의 쓰임을 설명하거나, 작업 순서에 따라 다른 안내를 제공할 수 있습니다.",
       "expertiseNote": "기술 활용을 설명하기 위한 예시입니다. 실습 범위는 교육 목표와 참여자의 경험에 맞춰 협의합니다.",
       "contactTitle": "다음 배움을\n함께 설계해 볼까요?",
-      "contactBody": "누가 배우고 무엇을 만들고 싶은지 알려주세요. 소상공인 단기 실습부터 기업·기관 팀 교육까지 현장 또는 실시간 온라인으로 진행합니다.",
+      "contactBody": "배우고 싶은 업무와 참여 인원을 알려주세요. 교육 일정과 실습 내용을 함께 정합니다.",
       "contactNotice": "검토용 시안입니다. 작성한 내용은 전송·저장되지 않으며, 문의 문안을 복사하거나 파일로 내려받을 수 있습니다.",
       "formOrganization": "매장·회사·기관명",
       "orgPlaceholder": "소속 기관 또는 회사",
@@ -768,7 +768,7 @@ window.ACUMELO = {
       "industryCTA": "산업별 교육 살펴보기",
       "heroEnquiry": "교육 문의하기",
       "navVideos": "강의영상",
-      "navResults": "결과물·사례",
+      "navResults": "결과물 및 사례",
       "navFields": "교육분야",
       "aboutSecond": "스스로 만드는 힘.",
       "philosophyTitle": "배운 것을 직접 만들 때, 배움은 일하는 힘이 됩니다.",
@@ -849,7 +849,8 @@ window.ACUMELO = {
       "outputsTitle": "기업·기관 맞춤 교육에서 협의할 수 있는 결과물",
       "outputsBody": "실습 결과물과 자동화 시제품, AI 활용 가이드, 팀별 발표회, 교육 결과 보고서 중 필요한 항목을 상담 단계에서 정합니다.",
       "visionTitle": "누구나 자신의 아이디어를\n실현할 수 있는 세상.",
-      "visionBody": "어큐멜로는 더 많은 사람이 스스로 문제를 발견하고, AI로 해결책을 만들어 동료와 나눌 수 있도록 돕습니다."
+      "visionBody": "어큐멜로는 더 많은 사람이 스스로 문제를 발견하고, AI로 해결책을 만들어 동료와 나눌 수 있도록 돕습니다.",
+      "navFinder": "교육과정 찾기"
     },
     "en": {
       "title": "Acumelo | Practical AI Education",
@@ -867,10 +868,10 @@ window.ACUMELO = {
       "heroEyebrow": "HANDS-ON AI EDUCATION",
       "heroLineOne": "Learn AI.",
       "heroLineTwo": "Make it.",
-      "heroSubline": "Practical training with working developers",
+      "heroSubline": "Hands-on AI training for your day-to-day work",
       "heroDescription": "Bring a task from your workplace. Create a campaign video, automate a report or build a working app with guidance from our instructors.",
       "explore": "Explore courses",
-      "scroll": "Explore education",
+      "scroll": "Find a course",
       "coursesTitle": "Four fields of AI education",
       "coursesIntro": "Choose a challenge. Explore the programme and what you could make.",
       "curriculumNote": "Explore sample activities for short workshops and team projects. Scope and timing are flexible.",
@@ -893,7 +894,7 @@ window.ACUMELO = {
       "expertiseBody": "Turn a floor plan into a space you can walk through. Add AI to explain the equipment you point to or adapt the instructions as you complete each step.",
       "expertiseNote": "These examples illustrate potential applications. We agree on workshop scope based on your goals and participants’ experience.",
       "contactTitle": "Let’s shape\nyour next programme.",
-      "contactBody": "Tell us what you want to create. Choose a short workshop or a team programme, on site or live online.",
+      "contactBody": "Tell us what you want to practise and how many people will join. We’ll plan the sessions with you.",
       "contactNotice": "This is a design preview. Your text is neither sent nor saved. You can prepare, copy or download your enquiry.",
       "formOrganization": "Business or organisation",
       "orgPlaceholder": "Your company or institution",
@@ -1357,7 +1358,8 @@ window.ACUMELO = {
       "outputsTitle": "Options for teams and public agencies",
       "outputsBody": "During planning, we can agree on project files, an automation prototype, an AI user guide, a team showcase or a training report.",
       "visionTitle": "A world where anyone can bring an idea to life.",
-      "visionBody": "We help people identify problems, build their own solutions with AI and share what they learn with colleagues."
+      "visionBody": "We help people identify problems, build their own solutions with AI and share what they learn with colleagues.",
+      "navFinder": "Find a course"
     }
   },
   "courses": [],
@@ -1383,11 +1385,7 @@ window.ACUMELO = {
       "intro": {
         "ko": "메뉴 사진으로 숏폼을 만들고, 게시 일정을 관리하며, 주문 이력으로 다음 발주를 준비합니다.",
         "en": "Turn menu photos into clips, schedule posts and plan the next ingredient order."
-      },
-      "customers": [
-        "company",
-        "small"
-      ]
+      }
     },
     {
       "id": "beauty",
@@ -1407,11 +1405,7 @@ window.ACUMELO = {
       "intro": {
         "ko": "고객 동의를 받은 작품 사진으로 스타일을 소개하고 예약과 재방문 기록을 관리합니다.",
         "en": "Present styles using approved photos and manage bookings and repeat visits."
-      },
-      "customers": [
-        "company",
-        "small"
-      ]
+      }
     },
     {
       "id": "real-estate",
@@ -1432,10 +1426,6 @@ window.ACUMELO = {
         "en": "Follow a listing from the first advertisement to client follow-up. Explore practical projects for your team."
       },
       "keywords": "중개 분양 매물 공인중개사 developer property brokerage",
-      "customers": [
-        "company",
-        "small"
-      ],
       "teamSummary": {
         "ko": "다국어 분양 영상 · 영업 문의 관리",
         "en": "Multilingual property films and lead follow-up"
@@ -1460,10 +1450,6 @@ window.ACUMELO = {
         "en": "Use fictional bookings and approved guidance for front-desk projects. No patient records or clinical decisions are involved."
       },
       "keywords": "병원 의원 치과 한의원 동물병원 원무 피부과 clinic hospital dental veterinary",
-      "customers": [
-        "company",
-        "small"
-      ],
       "teamSummary": {
         "ko": "다국어 방문 안내 · 예약 변경",
         "en": "Multilingual visitor guides and booking changes"
@@ -1487,11 +1473,7 @@ window.ACUMELO = {
         "ko": "상품 등록에서 재고 보충과 반품까지, 판매 흐름을 따라 콘텐츠와 운영 도구를 만듭니다.",
         "en": "Follow products from catalogue entry to replenishment and returns, building storefront content and operational tools."
       },
-      "keywords": "스마트스토어 꽃집 의류 반려동물 쇼핑몰 온라인 판매 shop retail florist online store",
-      "customers": [
-        "company",
-        "small"
-      ]
+      "keywords": "스마트스토어 꽃집 의류 반려동물 쇼핑몰 온라인 판매 shop retail florist online store"
     },
     {
       "id": "education",
@@ -1511,11 +1493,7 @@ window.ACUMELO = {
       "intro": {
         "ko": "실제 수업의 특징을 소개하고 설명회 접수부터 강의실 배정까지 운영 과정을 점검합니다.",
         "en": "Highlight course activities and trace enquiries through classroom planning."
-      },
-      "customers": [
-        "company",
-        "small"
-      ]
+      }
     },
     {
       "id": "fitness",
@@ -1535,11 +1513,7 @@ window.ACUMELO = {
       "intro": {
         "ko": "첫 수업에 필요한 정보를 영상으로 전달하고 체험 예약부터 시간표 조정까지 실습합니다.",
         "en": "Show newcomers what to expect and connect trial bookings to timetable planning."
-      },
-      "customers": [
-        "company",
-        "small"
-      ]
+      }
     },
     {
       "id": "hospitality",
@@ -1560,10 +1534,6 @@ window.ACUMELO = {
         "ko": "객실과 공간을 영상으로 보여주고, 다국어 방문 안내부터 시즌별 예약 분석까지 연결합니다.",
         "en": "Connect room tours with multilingual arrival instructions and seasonal booking analysis."
       },
-      "customers": [
-        "company",
-        "small"
-      ],
       "teamSummary": {
         "ko": "시즌 캠페인 · 다국어 컨시어지 안내",
         "en": "Seasonal campaigns and multilingual guest services"
@@ -1588,10 +1558,6 @@ window.ACUMELO = {
         "en": "Explore how to present a space, compare material costs and track client revisions."
       },
       "keywords": "청소 이사 설비 건설사 인테리어 시공 renovation interior contractor",
-      "customers": [
-        "company",
-        "small"
-      ],
       "teamSummary": {
         "ko": "설계안 시각화 · 현장 변경 보고",
         "en": "Concept visuals and revision tracking"
@@ -1604,22 +1570,18 @@ window.ACUMELO = {
         "en": "Automotive & Mobility"
       },
       "summary": {
-        "ko": "차량 영상 · 정비 예약 · 옵션 시각화",
-        "en": "Vehicle films, service bookings and trim visualisation"
+        "ko": "시승 상담 · 차량 소개 영상 · 정비 예약",
+        "en": "Test drives, vehicle videos and service bookings"
       },
       "audience": {
-        "ko": "중고차 딜러, 정비소, 디테일링·세차·랩핑 매장",
-        "en": "Vehicle dealers, service centres, detailing and wrap studios"
+        "ko": "신차 영업사원, 중고차 딜러, 정비소와 차량 관리 매장 담당자",
+        "en": "Vehicle sales teams, used car dealers, service centres and detailing studios"
       },
       "keywords": "차량 매물 자동차 세차장 중고차 래핑 딜러 auto car dealer repair",
       "intro": {
-        "ko": "차량 사진과 시공 기록을 홍보영상으로 만들고 예약·입고부터 출고까지 흐름을 점검합니다.",
-        "en": "Use vehicle photos and job records to connect promotions with booking and service operations."
-      },
-      "customers": [
-        "company",
-        "small"
-      ]
+        "ko": "차량 소개 영상을 만들고 시승 후속 상담과 정비 예약을 관리합니다. 차량 옵션을 비교하는 3D 뷰어도 설계합니다.",
+        "en": "Create vehicle videos, organise test drive follow-ups and service bookings, or build a 3D trim viewer."
+      }
     },
     {
       "id": "media",
@@ -1640,10 +1602,6 @@ window.ACUMELO = {
         "en": "Follow a campaign from the creative brief through production, approval and performance review."
       },
       "keywords": "PR event conference 전시 MICE 영상 광고대행사",
-      "customers": [
-        "company",
-        "small"
-      ],
       "teamSummary": {
         "ko": "광고 콘셉트 영상 · 제작 승인",
         "en": "Campaign concepts and production approvals"
@@ -1667,11 +1625,7 @@ window.ACUMELO = {
         "ko": "가상 의뢰 기록으로 자료 수집과 문서 비교, 검토 이관을 실습합니다. 최종 판단은 담당 전문가가 맡습니다.",
         "en": "Use fictional files for intake, document comparison and review workflows. Qualified professionals retain final judgement."
       },
-      "keywords": "세무 법률 회계 노무 세무사 변호사 law tax accountant",
-      "customers": [
-        "company",
-        "small"
-      ]
+      "keywords": "세무 법률 회계 노무 세무사 변호사 law tax accountant"
     },
     {
       "id": "manufacturing",
@@ -1691,10 +1645,7 @@ window.ACUMELO = {
         "ko": "샘플 생산 기록과 승인된 작업표준서를 활용해 작업 인계, 품질 분석, 현장 문서 검색을 실습합니다.",
         "en": "Use sample production logs and approved procedures to practise shift handovers, quality analysis and document search."
       },
-      "keywords": "공장 품질 설비 생산 factory quality plant",
-      "customers": [
-        "company"
-      ]
+      "keywords": "공장 품질 설비 생산 factory quality plant"
     },
     {
       "id": "finance",
@@ -1703,24 +1654,21 @@ window.ACUMELO = {
         "en": "Finance & Insurance"
       },
       "summary": {
-        "ko": "시장 브리핑 · 문서 검토 · 리스크 지표",
-        "en": "Market briefs, document review and risk metrics"
+        "ko": "보험·카드 영업 상담 · 고객관리 · 준법 검토",
+        "en": "Insurance and card sales, client records and compliance"
       },
       "audience": {
-        "ko": "금융사, 보험사, 핀테크·자산운용사 리서치 및 준법 지원팀",
-        "en": "Banking, insurance, fintech and investment research teams"
+        "ko": "보험설계사, 카드 모집인, 금융 영업점과 리서치·준법 담당자",
+        "en": "Insurance agents, card representatives, branch staff, research and compliance teams"
       },
       "keywords": "금융 은행 증권 투자 보험 핀테크 bank fintech wealth insurance",
       "intro": {
-        "ko": "공개 자료와 가상 업무 기록으로 출처를 검증하고 문서 검토와 보고 과정을 설계합니다.",
-        "en": "Practise source verification, review and reporting on public data and fictional records."
+        "ko": "가상 상담 기록으로 고객관리표와 후속 메일을 만들고, 공개 자료로 금융 문서의 출처와 표현을 검토합니다.",
+        "en": "Use fictional client notes to draft follow-ups and build a contact tracker. Check financial documents against public sources."
       },
-      "customers": [
-        "company"
-      ],
       "teamSummary": {
-        "ko": "시장 브리핑 · 준법 검토 기록",
-        "en": "Market briefs and compliance reviews"
+        "ko": "보험·카드 영업 상담 · 고객관리 · 준법 검토",
+        "en": "Insurance and card sales, client records and compliance"
       }
     },
     {
@@ -1742,9 +1690,6 @@ window.ACUMELO = {
         "ko": "노선 소개와 바이어 안내에 필요한 콘텐츠를 만들고 선적 서류와 지연 기록을 대조합니다.",
         "en": "Explain freight routes to buyers and cross-check shipment records and delays."
       },
-      "customers": [
-        "company"
-      ],
       "teamSummary": {
         "ko": "선적 문서 대조 · 바이어 회신",
         "en": "Shipment checks and buyer communications"
@@ -1769,9 +1714,6 @@ window.ACUMELO = {
         "en": "Use public documents and fictional records to design staff training, service guidance and programme reports."
       },
       "keywords": "정부 부처 관공서 지방자치단체 지자체 행정 민원 시청 구청 공무원 공공기관 government public agency municipality civil service",
-      "customers": [
-        "public"
-      ],
       "teamSummary": {
         "ko": "민원 분류 · 기관 규정 검색",
         "en": "Public service enquiries and policy search"
@@ -1858,7 +1800,12 @@ window.ACUMELO = {
       "outcomeIds": [
         "video",
         "design"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "sales"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "property-sales",
@@ -1938,7 +1885,12 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "crm"
-      ]
+      ],
+      "taskIds": [
+        "sales",
+        "automation"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "property-analytics",
@@ -2018,7 +1970,11 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "property-app",
@@ -2099,7 +2055,11 @@ window.ACUMELO = {
       "outcomeIds": [
         "app",
         "agent"
-      ]
+      ],
+      "taskIds": [
+        "development"
+      ],
+      "difficulty": "advanced"
     },
     {
       "id": "property-integrated",
@@ -2223,7 +2183,14 @@ window.ACUMELO = {
         "video",
         "crm",
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "sales",
+        "automation",
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "architecture-design",
@@ -2304,7 +2271,11 @@ window.ACUMELO = {
       "outcomeIds": [
         "design",
         "xr"
-      ]
+      ],
+      "taskIds": [
+        "interactive"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "architecture-automation",
@@ -2384,7 +2355,11 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "docs"
-      ]
+      ],
+      "taskIds": [
+        "automation"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "architecture-analytics",
@@ -2464,7 +2439,11 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "architecture-development",
@@ -2544,7 +2523,11 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "app"
-      ]
+      ],
+      "taskIds": [
+        "development"
+      ],
+      "difficulty": "advanced"
     },
     {
       "id": "architecture-integrated",
@@ -2668,7 +2651,13 @@ window.ACUMELO = {
         "design",
         "docs",
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "sales",
+        "automation",
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "health-design",
@@ -2748,7 +2737,11 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "design"
-      ]
+      ],
+      "taskIds": [
+        "automation"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "health-automation",
@@ -2828,7 +2821,12 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "crm"
-      ]
+      ],
+      "taskIds": [
+        "sales",
+        "automation"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "health-analytics",
@@ -2908,7 +2906,11 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "health-development",
@@ -2989,7 +2991,11 @@ window.ACUMELO = {
       "outcomeIds": [
         "app",
         "agent"
-      ]
+      ],
+      "taskIds": [
+        "development"
+      ],
+      "difficulty": "advanced"
     },
     {
       "id": "health-integrated",
@@ -3113,7 +3119,13 @@ window.ACUMELO = {
         "design",
         "crm",
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "sales",
+        "automation",
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "manufacturing-design",
@@ -3193,7 +3205,11 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "design"
-      ]
+      ],
+      "taskIds": [
+        "automation"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "manufacturing-automation",
@@ -3273,7 +3289,11 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "docs"
-      ]
+      ],
+      "taskIds": [
+        "automation"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "manufacturing-analytics",
@@ -3353,7 +3373,11 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "manufacturing-development",
@@ -3434,7 +3458,11 @@ window.ACUMELO = {
       "outcomeIds": [
         "agent",
         "app"
-      ]
+      ],
+      "taskIds": [
+        "development"
+      ],
+      "difficulty": "advanced"
     },
     {
       "id": "manufacturing-integrated",
@@ -3558,7 +3586,12 @@ window.ACUMELO = {
         "docs",
         "analytics",
         "design"
-      ]
+      ],
+      "taskIds": [
+        "automation",
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "retail-design",
@@ -3638,7 +3671,11 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "design"
-      ]
+      ],
+      "taskIds": [
+        "marketing"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "retail-automation",
@@ -3718,7 +3755,12 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "crm"
-      ]
+      ],
+      "taskIds": [
+        "sales",
+        "automation"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "retail-analytics",
@@ -3798,7 +3840,11 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "retail-development",
@@ -3879,7 +3925,12 @@ window.ACUMELO = {
       "outcomeIds": [
         "app",
         "agent"
-      ]
+      ],
+      "taskIds": [
+        "sales",
+        "development"
+      ],
+      "difficulty": "advanced"
     },
     {
       "id": "retail-integrated",
@@ -4003,7 +4054,14 @@ window.ACUMELO = {
         "design",
         "crm",
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "sales",
+        "automation",
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "professional-design",
@@ -4083,7 +4141,11 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "design"
-      ]
+      ],
+      "taskIds": [
+        "automation"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "professional-automation",
@@ -4164,7 +4226,12 @@ window.ACUMELO = {
       "outcomeIds": [
         "docs",
         "crm"
-      ]
+      ],
+      "taskIds": [
+        "sales",
+        "automation"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "professional-analytics",
@@ -4244,7 +4311,11 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "professional-development",
@@ -4325,7 +4396,12 @@ window.ACUMELO = {
       "outcomeIds": [
         "agent",
         "app"
-      ]
+      ],
+      "taskIds": [
+        "automation",
+        "development"
+      ],
+      "difficulty": "advanced"
     },
     {
       "id": "professional-integrated",
@@ -4449,7 +4525,13 @@ window.ACUMELO = {
         "design",
         "docs",
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "sales",
+        "automation",
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "media-design",
@@ -4530,7 +4612,11 @@ window.ACUMELO = {
       "outcomeIds": [
         "video",
         "design"
-      ]
+      ],
+      "taskIds": [
+        "marketing"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "media-automation",
@@ -4610,7 +4696,12 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "docs"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "automation"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "media-analytics",
@@ -4690,7 +4781,12 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "media-development",
@@ -4771,7 +4867,11 @@ window.ACUMELO = {
       "outcomeIds": [
         "agent",
         "app"
-      ]
+      ],
+      "taskIds": [
+        "development"
+      ],
+      "difficulty": "advanced"
     },
     {
       "id": "media-integrated",
@@ -4895,7 +4995,13 @@ window.ACUMELO = {
         "video",
         "docs",
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "automation",
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "public-design",
@@ -4975,7 +5081,11 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "design"
-      ]
+      ],
+      "taskIds": [
+        "automation"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "public-automation",
@@ -5055,7 +5165,11 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "docs"
-      ]
+      ],
+      "taskIds": [
+        "automation"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "public-analytics",
@@ -5135,7 +5249,11 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "public-development",
@@ -5216,7 +5334,11 @@ window.ACUMELO = {
       "outcomeIds": [
         "agent",
         "app"
-      ]
+      ],
+      "taskIds": [
+        "development"
+      ],
+      "difficulty": "advanced"
     },
     {
       "id": "public-integrated",
@@ -5340,7 +5462,12 @@ window.ACUMELO = {
         "design",
         "docs",
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "automation",
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "food-design",
@@ -5421,7 +5548,11 @@ window.ACUMELO = {
       "outcomeIds": [
         "video",
         "design"
-      ]
+      ],
+      "taskIds": [
+        "marketing"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "food-automation",
@@ -5501,7 +5632,12 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "social"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "automation"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "food-analytics",
@@ -5581,7 +5717,11 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "food-development",
@@ -5661,7 +5801,11 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "app"
-      ]
+      ],
+      "taskIds": [
+        "development"
+      ],
+      "difficulty": "advanced"
     },
     {
       "id": "food-integrated",
@@ -5785,7 +5929,13 @@ window.ACUMELO = {
         "video",
         "social",
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "automation",
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "beauty-design",
@@ -5866,7 +6016,11 @@ window.ACUMELO = {
       "outcomeIds": [
         "video",
         "design"
-      ]
+      ],
+      "taskIds": [
+        "marketing"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "beauty-automation",
@@ -5946,7 +6100,12 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "crm"
-      ]
+      ],
+      "taskIds": [
+        "sales",
+        "automation"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "beauty-analytics",
@@ -6026,7 +6185,13 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "sales",
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "beauty-development",
@@ -6106,7 +6271,12 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "app"
-      ]
+      ],
+      "taskIds": [
+        "sales",
+        "development"
+      ],
+      "difficulty": "advanced"
     },
     {
       "id": "beauty-integrated",
@@ -6230,7 +6400,14 @@ window.ACUMELO = {
         "video",
         "crm",
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "sales",
+        "automation",
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "education-design",
@@ -6311,7 +6488,11 @@ window.ACUMELO = {
       "outcomeIds": [
         "video",
         "design"
-      ]
+      ],
+      "taskIds": [
+        "marketing"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "education-automation",
@@ -6391,7 +6572,12 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "crm"
-      ]
+      ],
+      "taskIds": [
+        "sales",
+        "automation"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "education-analytics",
@@ -6471,7 +6657,11 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "education-development",
@@ -6552,7 +6742,11 @@ window.ACUMELO = {
       "outcomeIds": [
         "agent",
         "app"
-      ]
+      ],
+      "taskIds": [
+        "development"
+      ],
+      "difficulty": "advanced"
     },
     {
       "id": "education-integrated",
@@ -6676,7 +6870,14 @@ window.ACUMELO = {
         "video",
         "crm",
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "sales",
+        "automation",
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "fitness-design",
@@ -6757,7 +6958,11 @@ window.ACUMELO = {
       "outcomeIds": [
         "video",
         "design"
-      ]
+      ],
+      "taskIds": [
+        "marketing"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "fitness-automation",
@@ -6837,7 +7042,12 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "crm"
-      ]
+      ],
+      "taskIds": [
+        "sales",
+        "automation"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "fitness-analytics",
@@ -6917,7 +7127,11 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "fitness-development",
@@ -6997,7 +7211,11 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "app"
-      ]
+      ],
+      "taskIds": [
+        "development"
+      ],
+      "difficulty": "advanced"
     },
     {
       "id": "fitness-integrated",
@@ -7121,7 +7339,14 @@ window.ACUMELO = {
         "video",
         "crm",
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "sales",
+        "automation",
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "hospitality-design",
@@ -7202,7 +7427,11 @@ window.ACUMELO = {
       "outcomeIds": [
         "video",
         "design"
-      ]
+      ],
+      "taskIds": [
+        "marketing"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "hospitality-automation",
@@ -7283,7 +7512,12 @@ window.ACUMELO = {
       "outcomeIds": [
         "crm",
         "docs"
-      ]
+      ],
+      "taskIds": [
+        "sales",
+        "automation"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "hospitality-analytics",
@@ -7363,7 +7597,11 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "hospitality-development",
@@ -7444,7 +7682,12 @@ window.ACUMELO = {
       "outcomeIds": [
         "xr",
         "app"
-      ]
+      ],
+      "taskIds": [
+        "development",
+        "interactive"
+      ],
+      "difficulty": "advanced"
     },
     {
       "id": "hospitality-integrated",
@@ -7568,7 +7811,14 @@ window.ACUMELO = {
         "video",
         "crm",
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "sales",
+        "automation",
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "automotive-design",
@@ -7649,7 +7899,11 @@ window.ACUMELO = {
       "outcomeIds": [
         "video",
         "design"
-      ]
+      ],
+      "taskIds": [
+        "marketing"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "automotive-automation",
@@ -7729,7 +7983,12 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "crm"
-      ]
+      ],
+      "taskIds": [
+        "sales",
+        "automation"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "automotive-analytics",
@@ -7809,7 +8068,11 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "automotive-development",
@@ -7890,7 +8153,12 @@ window.ACUMELO = {
       "outcomeIds": [
         "xr",
         "app"
-      ]
+      ],
+      "taskIds": [
+        "development",
+        "interactive"
+      ],
+      "difficulty": "advanced"
     },
     {
       "id": "automotive-integrated",
@@ -8014,7 +8282,14 @@ window.ACUMELO = {
         "video",
         "crm",
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "sales",
+        "automation",
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "finance-design",
@@ -8095,7 +8370,11 @@ window.ACUMELO = {
       "outcomeIds": [
         "design",
         "docs"
-      ]
+      ],
+      "taskIds": [
+        "automation"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "finance-automation",
@@ -8175,7 +8454,11 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "docs"
-      ]
+      ],
+      "taskIds": [
+        "automation"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "finance-analytics",
@@ -8255,7 +8538,11 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "finance-development",
@@ -8336,7 +8623,11 @@ window.ACUMELO = {
       "outcomeIds": [
         "agent",
         "app"
-      ]
+      ],
+      "taskIds": [
+        "development"
+      ],
+      "difficulty": "advanced"
     },
     {
       "id": "finance-integrated",
@@ -8460,7 +8751,12 @@ window.ACUMELO = {
         "docs",
         "analytics",
         "design"
-      ]
+      ],
+      "taskIds": [
+        "automation",
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "logistics-design",
@@ -8541,7 +8837,11 @@ window.ACUMELO = {
       "outcomeIds": [
         "video",
         "design"
-      ]
+      ],
+      "taskIds": [
+        "marketing"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "logistics-automation",
@@ -8622,7 +8922,12 @@ window.ACUMELO = {
       "outcomeIds": [
         "docs",
         "crm"
-      ]
+      ],
+      "taskIds": [
+        "sales",
+        "automation"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "logistics-analytics",
@@ -8702,7 +9007,11 @@ window.ACUMELO = {
       },
       "outcomeIds": [
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "logistics-development",
@@ -8783,7 +9092,11 @@ window.ACUMELO = {
       "outcomeIds": [
         "agent",
         "app"
-      ]
+      ],
+      "taskIds": [
+        "development"
+      ],
+      "difficulty": "advanced"
     },
     {
       "id": "logistics-integrated",
@@ -8907,7 +9220,14 @@ window.ACUMELO = {
         "video",
         "docs",
         "analytics"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "sales",
+        "automation",
+        "analytics"
+      ],
+      "difficulty": "practical"
     },
     {
       "id": "food-starter",
@@ -8923,8 +9243,8 @@ window.ACUMELO = {
         "en": "New menu shorts · Starter"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 1편 · 이미지 2장 · 게시 문구",
@@ -8969,7 +9289,11 @@ window.ACUMELO = {
       "outcomeIds": [
         "video",
         "design"
-      ]
+      ],
+      "taskIds": [
+        "marketing"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "food-standard",
@@ -8986,8 +9310,8 @@ window.ACUMELO = {
         "en": "New menu shorts · Standard"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 3편 · 이미지 5장 · 게시 문구",
@@ -9053,7 +9377,12 @@ window.ACUMELO = {
         "video",
         "design",
         "social"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "automation"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "food-premium",
@@ -9070,8 +9399,8 @@ window.ACUMELO = {
         "en": "New menu shorts · Premium"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 5편 · 이미지 10장 · 게시 문구 · 게시 일정 자동화",
@@ -9137,7 +9466,12 @@ window.ACUMELO = {
         "video",
         "design",
         "social"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "automation"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "beauty-starter",
@@ -9153,8 +9487,8 @@ window.ACUMELO = {
         "en": "Seasonal style shorts · Starter"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 1편 · 이미지 2장 · 게시 문구",
@@ -9199,7 +9533,11 @@ window.ACUMELO = {
       "outcomeIds": [
         "video",
         "design"
-      ]
+      ],
+      "taskIds": [
+        "marketing"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "beauty-standard",
@@ -9216,8 +9554,8 @@ window.ACUMELO = {
         "en": "Seasonal style shorts · Standard"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 3편 · 이미지 5장 · 게시 문구",
@@ -9283,7 +9621,12 @@ window.ACUMELO = {
         "video",
         "design",
         "social"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "automation"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "beauty-premium",
@@ -9300,8 +9643,8 @@ window.ACUMELO = {
         "en": "Seasonal style shorts · Premium"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 5편 · 이미지 10장 · 게시 문구 · 게시 일정 자동화",
@@ -9367,7 +9710,12 @@ window.ACUMELO = {
         "video",
         "design",
         "social"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "automation"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "real-estate-starter",
@@ -9383,8 +9731,8 @@ window.ACUMELO = {
         "en": "Property tour shorts · Starter"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 1편 · 이미지 2장 · 게시 문구",
@@ -9429,7 +9777,11 @@ window.ACUMELO = {
       "outcomeIds": [
         "video",
         "design"
-      ]
+      ],
+      "taskIds": [
+        "marketing"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "real-estate-standard",
@@ -9446,8 +9798,8 @@ window.ACUMELO = {
         "en": "Property tour shorts · Standard"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 3편 · 이미지 5장 · 게시 문구",
@@ -9513,7 +9865,12 @@ window.ACUMELO = {
         "video",
         "design",
         "social"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "automation"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "real-estate-premium",
@@ -9530,8 +9887,8 @@ window.ACUMELO = {
         "en": "Property tour shorts · Premium"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 5편 · 이미지 10장 · 게시 문구 · 게시 일정 자동화",
@@ -9597,7 +9954,12 @@ window.ACUMELO = {
         "video",
         "design",
         "social"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "automation"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "health-starter",
@@ -9613,8 +9975,8 @@ window.ACUMELO = {
         "en": "Clinic visit guide shorts · Starter"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 1편 · 이미지 2장 · 게시 문구",
@@ -9659,7 +10021,11 @@ window.ACUMELO = {
       "outcomeIds": [
         "video",
         "design"
-      ]
+      ],
+      "taskIds": [
+        "marketing"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "health-standard",
@@ -9676,8 +10042,8 @@ window.ACUMELO = {
         "en": "Clinic visit guide shorts · Standard"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 3편 · 이미지 5장 · 게시 문구",
@@ -9743,7 +10109,12 @@ window.ACUMELO = {
         "video",
         "design",
         "social"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "automation"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "health-premium",
@@ -9760,8 +10131,8 @@ window.ACUMELO = {
         "en": "Clinic visit guide shorts · Premium"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 5편 · 이미지 10장 · 게시 문구 · 게시 일정 자동화",
@@ -9827,7 +10198,12 @@ window.ACUMELO = {
         "video",
         "design",
         "social"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "automation"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "retail-starter",
@@ -9843,8 +10219,8 @@ window.ACUMELO = {
         "en": "Product spotlight shorts · Starter"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 1편 · 이미지 2장 · 게시 문구",
@@ -9889,7 +10265,11 @@ window.ACUMELO = {
       "outcomeIds": [
         "video",
         "design"
-      ]
+      ],
+      "taskIds": [
+        "marketing"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "retail-standard",
@@ -9906,8 +10286,8 @@ window.ACUMELO = {
         "en": "Product spotlight shorts · Standard"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 3편 · 이미지 5장 · 게시 문구",
@@ -9973,7 +10353,12 @@ window.ACUMELO = {
         "video",
         "design",
         "social"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "automation"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "retail-premium",
@@ -9990,8 +10375,8 @@ window.ACUMELO = {
         "en": "Product spotlight shorts · Premium"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 5편 · 이미지 10장 · 게시 문구 · 게시 일정 자동화",
@@ -10057,7 +10442,12 @@ window.ACUMELO = {
         "video",
         "design",
         "social"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "automation"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "education-starter",
@@ -10073,8 +10463,8 @@ window.ACUMELO = {
         "en": "Course preview shorts · Starter"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 1편 · 이미지 2장 · 게시 문구",
@@ -10119,7 +10509,11 @@ window.ACUMELO = {
       "outcomeIds": [
         "video",
         "design"
-      ]
+      ],
+      "taskIds": [
+        "marketing"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "education-standard",
@@ -10136,8 +10530,8 @@ window.ACUMELO = {
         "en": "Course preview shorts · Standard"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 3편 · 이미지 5장 · 게시 문구",
@@ -10203,7 +10597,12 @@ window.ACUMELO = {
         "video",
         "design",
         "social"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "automation"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "education-premium",
@@ -10220,8 +10619,8 @@ window.ACUMELO = {
         "en": "Course preview shorts · Premium"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 5편 · 이미지 10장 · 게시 문구 · 게시 일정 자동화",
@@ -10287,7 +10686,12 @@ window.ACUMELO = {
         "video",
         "design",
         "social"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "automation"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "fitness-starter",
@@ -10303,8 +10707,8 @@ window.ACUMELO = {
         "en": "Trial session shorts · Starter"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 1편 · 이미지 2장 · 게시 문구",
@@ -10349,7 +10753,11 @@ window.ACUMELO = {
       "outcomeIds": [
         "video",
         "design"
-      ]
+      ],
+      "taskIds": [
+        "marketing"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "fitness-standard",
@@ -10366,8 +10774,8 @@ window.ACUMELO = {
         "en": "Trial session shorts · Standard"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 3편 · 이미지 5장 · 게시 문구",
@@ -10433,7 +10841,12 @@ window.ACUMELO = {
         "video",
         "design",
         "social"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "automation"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "fitness-premium",
@@ -10450,8 +10863,8 @@ window.ACUMELO = {
         "en": "Trial session shorts · Premium"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 5편 · 이미지 10장 · 게시 문구 · 게시 일정 자동화",
@@ -10517,7 +10930,12 @@ window.ACUMELO = {
         "video",
         "design",
         "social"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "automation"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "hospitality-starter",
@@ -10533,8 +10951,8 @@ window.ACUMELO = {
         "en": "Venue tour shorts · Starter"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 1편 · 이미지 2장 · 게시 문구",
@@ -10579,7 +10997,11 @@ window.ACUMELO = {
       "outcomeIds": [
         "video",
         "design"
-      ]
+      ],
+      "taskIds": [
+        "marketing"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "hospitality-standard",
@@ -10596,8 +11018,8 @@ window.ACUMELO = {
         "en": "Venue tour shorts · Standard"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 3편 · 이미지 5장 · 게시 문구",
@@ -10663,7 +11085,12 @@ window.ACUMELO = {
         "video",
         "design",
         "social"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "automation"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "hospitality-premium",
@@ -10680,8 +11107,8 @@ window.ACUMELO = {
         "en": "Venue tour shorts · Premium"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 5편 · 이미지 10장 · 게시 문구 · 게시 일정 자동화",
@@ -10747,7 +11174,12 @@ window.ACUMELO = {
         "video",
         "design",
         "social"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "automation"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "architecture-starter",
@@ -10763,8 +11195,8 @@ window.ACUMELO = {
         "en": "Renovation reveal shorts · Starter"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 1편 · 이미지 2장 · 게시 문구",
@@ -10809,7 +11241,11 @@ window.ACUMELO = {
       "outcomeIds": [
         "video",
         "design"
-      ]
+      ],
+      "taskIds": [
+        "marketing"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "architecture-standard",
@@ -10826,8 +11262,8 @@ window.ACUMELO = {
         "en": "Renovation reveal shorts · Standard"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 3편 · 이미지 5장 · 게시 문구",
@@ -10893,7 +11329,12 @@ window.ACUMELO = {
         "video",
         "design",
         "social"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "automation"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "architecture-premium",
@@ -10910,8 +11351,8 @@ window.ACUMELO = {
         "en": "Renovation reveal shorts · Premium"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 5편 · 이미지 10장 · 게시 문구 · 게시 일정 자동화",
@@ -10977,7 +11418,12 @@ window.ACUMELO = {
         "video",
         "design",
         "social"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "automation"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "automotive-starter",
@@ -10993,8 +11439,8 @@ window.ACUMELO = {
         "en": "Vehicle showcase shorts · Starter"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 1편 · 이미지 2장 · 게시 문구",
@@ -11039,7 +11485,11 @@ window.ACUMELO = {
       "outcomeIds": [
         "video",
         "design"
-      ]
+      ],
+      "taskIds": [
+        "marketing"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "automotive-standard",
@@ -11056,8 +11506,8 @@ window.ACUMELO = {
         "en": "Vehicle showcase shorts · Standard"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 3편 · 이미지 5장 · 게시 문구",
@@ -11123,7 +11573,12 @@ window.ACUMELO = {
         "video",
         "design",
         "social"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "automation"
+      ],
+      "difficulty": "beginner"
     },
     {
       "id": "automotive-premium",
@@ -11140,8 +11595,8 @@ window.ACUMELO = {
         "en": "Vehicle showcase shorts · Premium"
       },
       "audience": {
-        "ko": "소상공인 대표·매장 홍보 담당자",
-        "en": "Small business owners and local marketing staff"
+        "ko": "홍보 콘텐츠를 직접 만들고 싶은 운영자와 실무자",
+        "en": "Owners and teams creating their own promotional content"
       },
       "output": {
         "ko": "숏폼 시안 5편 · 이미지 10장 · 게시 문구 · 게시 일정 자동화",
@@ -11207,7 +11662,443 @@ window.ACUMELO = {
         "video",
         "design",
         "social"
-      ]
+      ],
+      "taskIds": [
+        "marketing",
+        "automation"
+      ],
+      "difficulty": "beginner"
+    },
+    {
+      "id": "insurance-assistant",
+      "industryId": "finance",
+      "tier": "Starter",
+      "fieldIds": [
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "AI로 만드는 나만의 영업비서",
+        "en": "Build your own AI sales assistant"
+      },
+      "audience": {
+        "ko": "보험설계사, GA 지점장, 프리랜서 영업사원",
+        "en": "Insurance agents, agency managers and independent sales professionals"
+      },
+      "output": {
+        "ko": "상담 요약표 · 다음 연락 일정 · 후속 메일 초안",
+        "en": "A client log, next-contact calendar and draft follow-up email"
+      },
+      "tools": "ChatGPT · Google Sheets · Gmail",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 2,
+      "sessions": [
+        {
+          "title": {
+            "ko": "상담 기록 정리",
+            "en": "Structure a conversation"
+          },
+          "task": {
+            "ko": "가상 메모에서 요청 사항과 확인할 질문을 추출합니다. 실제 고객 정보나 건강 정보는 입력하지 않습니다.",
+            "en": "Extract requests and open questions from mock notes. Exclude real personal and health data."
+          }
+        },
+        {
+          "title": {
+            "ko": "다음 연락 준비",
+            "en": "Plan the follow-up"
+          },
+          "task": {
+            "ko": "다음 연락일을 표에 넣고 안내 메일을 임시 저장합니다. 수신 동의와 내부 검토 절차를 확인하고 발송은 하지 않습니다.",
+            "en": "Record the next date and save an email draft. Check consent and internal review requirements without sending."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "상담 후 연락을 놓치지 않으려면?",
+        "en": "How can I keep track of follow-ups?"
+      },
+      "goal": {
+        "ko": "가상 보험 상담 메모에서 요청 사항과 약속한 날짜를 찾아 나만의 고객관리표를 만듭니다.",
+        "en": "Turn fictional insurance appointment notes into a personal CRM tracker with requests and agreed dates."
+      },
+      "outcomeIds": [
+        "crm",
+        "docs"
+      ],
+      "taskIds": [
+        "sales",
+        "automation"
+      ],
+      "difficulty": "beginner",
+      "keywords": "보험사 설계사 보험대리점 GA 영업조직 지점장 고객관리 CRM 리마인더 메일링 이메일 자동화 insurance agent sales team"
+    },
+    {
+      "id": "card-sales",
+      "industryId": "finance",
+      "tier": "Standard",
+      "fieldIds": [
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "카드 상담 후속 메일 자동화",
+        "en": "Draft card enquiry emails automatically"
+      },
+      "audience": {
+        "ko": "카드사 영업팀, 카드 모집인과 상담 담당자",
+        "en": "Card sales representatives and branch advisers"
+      },
+      "output": {
+        "ko": "상담 분류표 · 승인 대기 메일함 · 검토 체크리스트",
+        "en": "An enquiry tracker, draft queue and review checklist"
+      },
+      "tools": "Google Sheets · Make · Gmail · ChatGPT",
+      "level": {
+        "ko": "실무",
+        "en": "Practical"
+      },
+      "hours": 4,
+      "sessions": [
+        {
+          "title": {
+            "ko": "문의 유형과 동의 기록",
+            "en": "Check consent"
+          },
+          "task": {
+            "ko": "가상 고객의 요청과 광고성 연락 동의 여부를 구분하고 미확인 건을 보류합니다.",
+            "en": "Separate requests from promotional consent and hold unclear records."
+          }
+        },
+        {
+          "title": {
+            "ko": "초안 생성과 승인",
+            "en": "Prepare drafts for review"
+          },
+          "task": {
+            "ko": "예시 약관과 대조한 초안을 임시 저장합니다. 담당자 승인 전 발송되지 않도록 테스트합니다.",
+            "en": "Check a draft against sample terms. Test that the workflow stops for review without sending."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "카드 문의별로 안내문을 준비하려면?",
+        "en": "How do I prepare replies for different card enquiries?"
+      },
+      "goal": {
+        "ko": "가상 문의를 유형별로 정리하고 확인된 안내 문구만 사용하는 메일 초안 생성 절차를 설계합니다.",
+        "en": "Classify sample enquiries and use verified wording to prepare email drafts."
+      },
+      "outcomeIds": [
+        "crm",
+        "docs"
+      ],
+      "taskIds": [
+        "sales",
+        "automation"
+      ],
+      "difficulty": "practical",
+      "keywords": "카드사 카드영업 카드판매 신용카드 모집인 영업사원 CRM 메일링 이메일 자동화 credit card sales"
+    },
+    {
+      "id": "auto-sales",
+      "industryId": "automotive",
+      "tier": "Standard",
+      "fieldIds": [
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "시승 상담부터 견적 후속 관리까지",
+        "en": "From test drives to quote follow-ups"
+      },
+      "audience": {
+        "ko": "자동차 영업사원, 신차·중고차 판매점과 딜러",
+        "en": "Car sales professionals, dealerships and used car dealers"
+      },
+      "output": {
+        "ko": "시승 고객관리표 · 견적 확인 목록 · 연락 알림",
+        "en": "A test drive tracker, quote checklist and follow-up reminders"
+      },
+      "tools": "ChatGPT · Google Sheets · Google Calendar · Make",
+      "level": {
+        "ko": "실무",
+        "en": "Practical"
+      },
+      "hours": 4,
+      "sessions": [
+        {
+          "title": {
+            "ko": "요청 사양 확인",
+            "en": "Check specifications"
+          },
+          "task": {
+            "ko": "예시 차량의 모델과 선택 옵션을 표에 옮기고 확인되지 않은 가격은 비워 둡니다.",
+            "en": "Record the model and trim options. Leave unverified prices blank."
+          }
+        },
+        {
+          "title": {
+            "ko": "견적 확인 알림",
+            "en": "Set quote reminders"
+          },
+          "task": {
+            "ko": "약속한 견적일에 내부 알림을 설정하고 취소·변경 시 중복 알림이 없는지 확인합니다.",
+            "en": "Create an internal reminder and test rescheduling and cancellations for duplicates."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "시승 후 요청한 옵션과 연락일을 관리하려면?",
+        "en": "How do I track requested options after a test drive?"
+      },
+      "goal": {
+        "ko": "가상 시승 기록과 옵션표를 대조하고 고객과 약속한 일정에 맞춰 영업 담당자에게 알림을 만듭니다.",
+        "en": "Match fictional test drive notes to a trim list and schedule reminders for sales staff."
+      },
+      "outcomeIds": [
+        "crm",
+        "docs"
+      ],
+      "taskIds": [
+        "sales",
+        "automation"
+      ],
+      "difficulty": "practical",
+      "keywords": "자동차영업사원 카마스터 시승 딜러 영업조직 신차 CRM car salesperson auto dealer"
+    },
+    {
+      "id": "property-followup",
+      "industryId": "real-estate",
+      "tier": "Starter",
+      "fieldIds": [
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "매물 상담과 방문 일정 정리",
+        "en": "Organise property enquiries and viewings"
+      },
+      "audience": {
+        "ko": "공인중개사, 분양 상담사와 중개 영업팀",
+        "en": "Estate agents, property advisers and brokerage teams"
+      },
+      "output": {
+        "ko": "매물별 상담표 · 방문 확인 메시지 초안",
+        "en": "A listing enquiry log and a viewing confirmation draft"
+      },
+      "tools": "ChatGPT · Excel · Outlook",
+      "level": {
+        "ko": "입문",
+        "en": "Beginner"
+      },
+      "hours": 2,
+      "sessions": [
+        {
+          "title": {
+            "ko": "매물 조건 확인",
+            "en": "Match requirements"
+          },
+          "task": {
+            "ko": "가상의 희망 지역·예산을 예시 목록과 비교하고 확인할 질문을 남깁니다.",
+            "en": "Compare a fictional location and budget with sample listings. Flag unanswered questions."
+          }
+        },
+        {
+          "title": {
+            "ko": "방문 전 확인",
+            "en": "Prepare a viewing"
+          },
+          "task": {
+            "ko": "방문 시간과 준비물을 초안으로 만들고 매물 공개 범위와 약속 내용을 대조합니다.",
+            "en": "Draft a viewing reminder and check it against the appointment and listing permissions."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "매물 문의를 방문 일정으로 연결하려면?",
+        "en": "How do I turn enquiries into viewings?"
+      },
+      "goal": {
+        "ko": "가상 문의에서 희망 조건과 방문 시간을 정리하고 매물별로 필요한 안내를 작성합니다.",
+        "en": "Turn mock enquiries into viewing plans and practical information for each property."
+      },
+      "outcomeIds": [
+        "crm",
+        "docs"
+      ],
+      "taskIds": [
+        "sales",
+        "automation"
+      ],
+      "difficulty": "beginner",
+      "keywords": "분양 대행사 부동산 영업사원 CRM 방문 broker"
+    },
+    {
+      "id": "retail-sales",
+      "industryId": "retail",
+      "tier": "Premium",
+      "fieldIds": [
+        "automation",
+        "analytics"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "재구매 상담과 고객관리 자동화",
+        "en": "Manage repeat orders and customer follow-ups"
+      },
+      "audience": {
+        "ko": "매장 판매 직원과 온라인몰 운영자",
+        "en": "Retail sales teams and online shop owners"
+      },
+      "output": {
+        "ko": "재구매 분석표 · 수신 동의 점검표 · 메일 초안",
+        "en": "A repeat-order analysis, consent checklist and draft emails"
+      },
+      "tools": "Excel · Power BI · Power Automate · Outlook · Copilot",
+      "level": {
+        "ko": "실무",
+        "en": "Practical"
+      },
+      "hours": 8,
+      "sessions": [
+        {
+          "title": {
+            "ko": "주문 데이터 준비",
+            "en": "Prepare order data"
+          },
+          "task": {
+            "ko": "가상 고객 번호로 중복 주문과 취소 건을 정리합니다.",
+            "en": "Clean duplicates and cancellations using synthetic customer IDs."
+          }
+        },
+        {
+          "title": {
+            "ko": "구매 주기 비교",
+            "en": "Compare purchase cycles"
+          },
+          "task": {
+            "ko": "품목별 구매 간격을 비교하고 표본이 적은 항목을 표시합니다.",
+            "en": "Compare time between orders and flag small samples."
+          }
+        },
+        {
+          "title": {
+            "ko": "동의 여부 확인",
+            "en": "Verify permissions"
+          },
+          "task": {
+            "ko": "수신 거부와 동의 철회 건을 제외하는 조건을 테스트합니다.",
+            "en": "Test rules that exclude opt-outs and revoked consent."
+          }
+        },
+        {
+          "title": {
+            "ko": "검토 대기함 만들기",
+            "en": "Build a review queue"
+          },
+          "task": {
+            "ko": "발송 기능을 끄고 메일 초안을 만들어 담당자가 검토합니다.",
+            "en": "Keep sending disabled and route email drafts for review."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "구매 주기와 상담 시점을 파악하려면?",
+        "en": "When is a useful time to follow up?"
+      },
+      "goal": {
+        "ko": "가상 주문 내역으로 구매 간격을 분석하고 연락을 요청한 고객의 상담 준비를 자동화합니다.",
+        "en": "Analyse intervals between mock orders and prepare follow-ups for customers who asked to be contacted."
+      },
+      "outcomeIds": [
+        "crm",
+        "docs",
+        "analytics"
+      ],
+      "taskIds": [
+        "sales",
+        "automation",
+        "analytics"
+      ],
+      "difficulty": "practical",
+      "keywords": "스마트스토어 고객관리 CRM 이메일 메일링 자동화 retail sales"
+    },
+    {
+      "id": "export-sales",
+      "industryId": "logistics",
+      "tier": "Standard",
+      "fieldIds": [
+        "automation"
+      ],
+      "courseIds": [],
+      "instructorIds": [],
+      "title": {
+        "ko": "해외 바이어 영업 메일과 회신 관리",
+        "en": "Manage international buyer correspondence"
+      },
+      "audience": {
+        "ko": "무역회사, 물류 영업팀과 해외 영업 담당자",
+        "en": "Exporters, freight forwarders and international sales teams"
+      },
+      "output": {
+        "ko": "영문 회신 초안 · 견적 요청표 · 담당자 알림",
+        "en": "An English reply draft, quote request log and team alerts"
+      },
+      "tools": "Gemini · Gmail · Google Sheets · n8n",
+      "level": {
+        "ko": "실무",
+        "en": "Practical"
+      },
+      "hours": 4,
+      "sessions": [
+        {
+          "title": {
+            "ko": "견적 요청 분류",
+            "en": "Review quote requests"
+          },
+          "task": {
+            "ko": "예시 메일을 표로 정리하고 통화·단위와 시간대를 확인합니다.",
+            "en": "Log sample requests and check currencies, units and time zones."
+          }
+        },
+        {
+          "title": {
+            "ko": "회신과 검토 요청",
+            "en": "Request review"
+          },
+          "task": {
+            "ko": "미확정 운임은 질문으로 남기고 영문 회신 초안을 저장한 뒤 담당자에게 검토 알림을 설정합니다.",
+            "en": "Flag unconfirmed rates as questions, save an English draft and set a review reminder."
+          }
+        }
+      ],
+      "challenge": {
+        "ko": "해외 견적 문의의 조건과 기한을 놓치지 않으려면?",
+        "en": "How do I track international quote deadlines?"
+      },
+      "goal": {
+        "ko": "가상 바이어의 메일에서 수량, 인도 조건과 답변 기한을 찾고 영문 회신을 준비합니다.",
+        "en": "Extract quantities, delivery terms and deadlines from fictional buyer emails and draft a response."
+      },
+      "outcomeIds": [
+        "crm",
+        "docs"
+      ],
+      "taskIds": [
+        "sales",
+        "automation"
+      ],
+      "difficulty": "practical",
+      "keywords": "해외영업 수출 CRM 무역 이메일 메일링 자동화 B2B export sales"
     }
   ],
   "industryOrder": {
@@ -11373,124 +12264,78 @@ window.ACUMELO = {
       "xr"
     ]
   },
-  "customerProfiles": {
-    "public": {
-      "public": {
-        "ko": {"audience": "정부 부처·지자체", "task": "민원 안내, 행정 보고, 직원 연수"},
-        "en": {"audience": "Government agencies", "task": "Citizen services, reporting and staff training"}
-      }
+  "tasks": [
+    {
+      "id": "marketing",
+      "title": {
+        "ko": "AI 마케팅·홍보",
+        "en": "AI Marketing & Promotion"
+      },
+      "summary": {
+        "ko": "홍보영상, SNS 게시물, 상품 상세페이지",
+        "en": "Promotional videos, social posts and product pages"
+      },
+      "icon": "assets/studio/tasks/096-megaphone.svg"
     },
-    "company": {
-      "manufacturing": {
-        "ko": {"audience": "제조사", "task": "생산 품질 분석과 교대 보고"},
-        "en": {"audience": "Manufacturers", "task": "Quality analytics and shift reporting"}
+    {
+      "id": "sales",
+      "title": {
+        "ko": "AI 영업·고객관리",
+        "en": "AI Sales & Customer Care"
       },
-      "logistics": {
-        "ko": {"audience": "물류·무역 법인", "task": "선적 서류와 운송 일정 관리"},
-        "en": {"audience": "Freight and trading teams", "task": "Shipping documents and schedules"}
+      "summary": {
+        "ko": "상담 기록, 고객관리표, 후속 메일",
+        "en": "Client notes, CRM trackers and follow-up emails"
       },
-      "finance": {
-        "ko": {"audience": "금융사", "task": "규정 검토와 리서치 자동화"},
-        "en": {"audience": "Financial institutions", "task": "Policy review and research workflows"}
-      },
-      "real-estate": {
-        "ko": {"audience": "시행사·중개 법인", "task": "분양 제안서와 영업 관리"},
-        "en": {"audience": "Developers and brokerages", "task": "Sales decks and lead management"}
-      },
-      "architecture": {
-        "ko": {"audience": "건설사·설계사무소", "task": "설계 변경과 공정 보고"},
-        "en": {"audience": "Construction firms", "task": "Change requests and progress reports"}
-      },
-      "media": {
-        "ko": {"audience": "광고 대행사", "task": "캠페인 승인과 매체별 성과 분석"},
-        "en": {"audience": "Agencies", "task": "Campaign approvals and channel analytics"}
-      },
-      "health": {
-        "ko": {"audience": "병원 그룹", "task": "원무 프로세스와 대기시간 분석"},
-        "en": {"audience": "Hospital groups", "task": "Patient intake and wait-time analysis"}
-      },
-      "professional": {
-        "ko": {"audience": "전문 서비스 법인", "task": "의뢰 배정과 문서 검토"},
-        "en": {"audience": "Professional firms", "task": "Case assignment and document review"}
-      },
-      "retail": {
-        "ko": {"audience": "유통사", "task": "채널별 수요 예측과 재고 보충"},
-        "en": {"audience": "Retailers", "task": "Demand forecasting and replenishment"}
-      },
-      "hospitality": {
-        "ko": {"audience": "호텔 그룹", "task": "다국어 고객 안내와 예약 분석"},
-        "en": {"audience": "Hotel groups", "task": "Multilingual service and booking trends"}
-      },
-      "education": {
-        "ko": {"audience": "교육 기업", "task": "과정 운영과 학습 수요 분석"},
-        "en": {"audience": "Training companies", "task": "Programme planning and demand analysis"}
-      },
-      "food": {
-        "ko": {"audience": "외식 프랜차이즈", "task": "신메뉴 캠페인과 매출 분석"},
-        "en": {"audience": "Restaurant chains", "task": "Product launches and sales reporting"}
-      },
-      "automotive": {
-        "ko": {"audience": "자동차 유통사", "task": "차량 옵션 시각화와 정비 분석"},
-        "en": {"audience": "Dealer networks", "task": "Vehicle configuration and service analytics"}
-      },
-      "beauty": {
-        "ko": {"audience": "뷰티 브랜드", "task": "시즌 캠페인과 재방문 분석"},
-        "en": {"audience": "Beauty brands", "task": "Seasonal campaigns and retention"}
-      },
-      "fitness": {
-        "ko": {"audience": "스포츠 시설 운영사", "task": "수업 가동률과 회원 분석"},
-        "en": {"audience": "Fitness operators", "task": "Class utilisation and member trends"}
-      }
+      "icon": "assets/studio/tasks/095-handshake.svg"
     },
-    "small": {
-      "food": {
-        "ko": {"audience": "카페·음식점", "task": "신메뉴 숏폼과 매장 홍보"},
-        "en": {"audience": "Cafés and restaurants", "task": "Menu reels and local promotions"}
+    {
+      "id": "automation",
+      "title": {
+        "ko": "AI 문서·업무 자동화",
+        "en": "AI Documents & Automation"
       },
-      "beauty": {
-        "ko": {"audience": "헤어·네일숍", "task": "시술 사진 홍보와 재방문 알림"},
-        "en": {"audience": "Hair and nail salons", "task": "Style portfolios and reminders"}
+      "summary": {
+        "ko": "문서 분류, 보고서 작성, 반복 업무 연결",
+        "en": "Document sorting, reports and recurring workflows"
       },
-      "retail": {
-        "ko": {"audience": "동네 매장·온라인 숍", "task": "상품 사진과 상세페이지"},
-        "en": {"audience": "Local and online shops", "task": "Product photos and listings"}
+      "icon": "assets/studio/tasks/082-gear.svg"
+    },
+    {
+      "id": "analytics",
+      "title": {
+        "ko": "AI 데이터·경영 분석",
+        "en": "AI Data & Business Analysis"
       },
-      "education": {
-        "ko": {"audience": "학원·교습소", "task": "수강생 모집과 상담 접수"},
-        "en": {"audience": "Local academies", "task": "Course promotions and enquiries"}
+      "summary": {
+        "ko": "매출 분석, 수요 예측, 경영 대시보드",
+        "en": "Sales insights, demand forecasts and dashboards"
       },
-      "fitness": {
-        "ko": {"audience": "PT·필라테스", "task": "체험권 홍보와 수업 예약"},
-        "en": {"audience": "Personal trainers and studios", "task": "Trial offers and bookings"}
+      "icon": "assets/studio/tasks/073-gauge.svg"
+    },
+    {
+      "id": "development",
+      "title": {
+        "ko": "AI 서비스·시스템 개발",
+        "en": "AI Apps & Systems"
       },
-      "real-estate": {
-        "ko": {"audience": "중개사무소", "task": "매물 숏폼과 방문 상담"},
-        "en": {"audience": "Local agents", "task": "Listing reels and viewing requests"}
+      "summary": {
+        "ko": "사내 검색 도구, 챗봇, 업무용 웹앱",
+        "en": "Internal search, chatbots and business apps"
       },
-      "health": {
-        "ko": {"audience": "동네 의원", "task": "방문 안내와 예약 변경 알림"},
-        "en": {"audience": "Local clinics", "task": "Visit guides and booking updates"}
+      "icon": "assets/studio/tasks/041-code-block.svg"
+    },
+    {
+      "id": "interactive",
+      "title": {
+        "ko": "AI 3D·인터랙티브 콘텐츠",
+        "en": "AI 3D & Interactive Media"
       },
-      "hospitality": {
-        "ko": {"audience": "펜션·대여 공간", "task": "객실 소개와 체크인 안내"},
-        "en": {"audience": "Guesthouses and venues", "task": "Room tours and check-in guides"}
+      "summary": {
+        "ko": "공간 시각화, 가상 투어, 차량 옵션 뷰어",
+        "en": "Spatial design, virtual tours and 3D configurators"
       },
-      "architecture": {
-        "ko": {"audience": "인테리어 업체", "task": "시공 전후 소개와 견적 상담"},
-        "en": {"audience": "Local contractors", "task": "Before-and-after reels and quote requests"}
-      },
-      "automotive": {
-        "ko": {"audience": "정비소·세차장", "task": "작업 사례와 입고 예약"},
-        "en": {"audience": "Local garages", "task": "Service photos and appointments"}
-      },
-      "professional": {
-        "ko": {"audience": "개인 사무소", "task": "상담 안내와 서류 접수"},
-        "en": {"audience": "Independent practices", "task": "Consultations and intake"}
-      },
-      "media": {
-        "ko": {"audience": "1인 스튜디오", "task": "광고 콘티와 숏폼 제작"},
-        "en": {"audience": "Independent studios", "task": "Storyboards and short videos"}
-      }
+      "icon": "assets/studio/tasks/045-cube.svg"
     }
-  }
+  ]
 };
