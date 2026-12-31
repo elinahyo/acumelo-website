@@ -7,8 +7,8 @@ window.createStudio = ({el, label, local, pageLink, routeUrl, isKorean, orderedI
   const workById = id => works.find(item=>item.id===id);
   const planById = id => plans.find(item=>item.id===id);
   const kinds = () => ({
-    production:label('제작 견적','Production'),
     education:label('교육 문의','Training'),
+    production:label('제작 견적','Production'),
     automation:label('업무 자동화','Automation'),
     development:label('개발 프로젝트','Development')
   });
@@ -52,68 +52,63 @@ window.createStudio = ({el, label, local, pageLink, routeUrl, isKorean, orderedI
     }
     return nav;
   }
-  function hero() {
-    const hero=document.querySelector('.hero-actions');
-    const links=isKorean() ? [
-      contact('production',label('제작 견적 받기','Request a quote')),
-      pageLink('portfolio',label('제작 사례 보기','View portfolio')+' →','line-link'),
-      link('industries',label('직접 배우기','Workshops')+' →',{view:'short'},'text-action')
-    ] : [
-      pageLink('lectures',label('교육 과정 보기','Explore training')+' →','line-link'),
-      contact('education',label('교육 제안 요청','Request a proposal')),
-      link('studio',label('자동화 상담','Automation')+' →',{service:'workflow'},'text-action')
-    ];
-    hero.replaceChildren(...links);
-  }
-  function discovery(box) {
-    const grid=el('div','outcome-grid');
-    const choices=[
-      ['studio','video',label('제작을 맡기고 싶어요','Commission creative work'),label('홍보영상 · 광고 디자인 · SNS','Videos, design and social content'),{view:'single'}],
-      ['studio','docs',label('업무를 자동화하고 싶어요','Automate a workflow'),label('문서 정리 · 보고서 · 고객 관리','Documents, reporting and enquiries'),{service:'workflow'}],
-      ['lectures','development',label('직접 배우고 싶어요','Train with Acumelo'),label('4개 교육 분야와 산업별 실습','Four fields and industry workshops'),{}]
-    ];
-    if (!isKorean()) choices.reverse();
-    for(const [page,icon,title,desc,options] of choices) {
-      const a=link(page,undefined,options,'package-card outcome-card intent');
-      const body=el('div');
-      body.append(el('h3','',title),el('p','',desc));
-      a.append(icon==='development'?fieldIcon(icon):sectorIcon(icon),body,el('span','','→'));
-      grid.append(a);
+  function studioNav(view,industry,service) {
+    const nav=el('nav','section-nav studio-nav');
+    nav.setAttribute('aria-label',t('navStudio'));
+    const links={
+      services:link('studio',label('서비스','Services'),{industry}),
+      single:link('studio',label('단건 제작','One-off'),{view:'single',industry}),
+      monthly:link('studio',label('월정액','Monthly'),{view:'monthly',industry}),
+      portfolio:link('portfolio',t('navPortfolio'),{industry:works.some(work=>work.industry===industry)?industry:null}),
+      quote:link('contact',label('견적 문의','Request a quote'),{kind:service?.kind || 'production',service:service?.id,industry})
+    };
+    for(const [key,a] of Object.entries(links)) {
+      a.className='';
+      if(key===view) a.setAttribute('aria-current','page');
+      nav.append(a);
     }
-    box.append(el('h2','page-title',label('어떤 도움이 필요하신가요?','How can we help?')),grid);
-    if (isKorean()) box.append(featured());
+    return nav;
   }
   function studioPage(section) {
     const search=params(), industry=findIndustry(search.get('industry'));
     const selected=serviceById(search.get('service'));
     const view=['monthly','single'].includes(search.get('view')) ? search.get('view') : 'services';
-    const tabs={services:label('서비스','Services'),single:label('단건 제작','One-off'),monthly:label('월정액','Monthly')};
-    section.append(heading('02',t('navStudio')));
-    if(industry) section.append(link(industry.id,'← '+local(industry.title),{mode:selected?.kind==='automation'?'automation':'production'},'course-back context-back'));
+    section.append(heading('03',t('navStudio')),studioNav(view,industry?.id,selected));
+    if(industry) section.append(link(industry.id,'← '+local(industry.title)+' · '+t('navLectures'),{mode:'education'},'course-back context-back'));
     if (selected && view==='services') {
       section.append(link('studio','← '+label('서비스 전체 보기','All services'),{industry:industry?.id},'course-back context-back'));
       renderService(section,selected,industry);
       return;
     }
-    section.append(intro(view==='services'?label('AI 제작 스튜디오','AI Studio'):view==='single'?label('단건 제작 패키지','One-off production'):label('월정액 콘텐츠 제작','Monthly content'),
-      view==='services'?label('매장 사진으로 만드는 첫 광고부터 팀의 업무 자동화와 인터랙티브 개발까지, 필요한 서비스를 선택하세요.','Choose a service, from your first product campaign to workflow automation and interactive development.'):
+    section.append(intro(view==='services'?t('navStudio'):view==='single'?label('단건 제작 패키지','One-off production'):label('월정액 콘텐츠 제작','Monthly content'),
+      view==='services'?label('콘텐츠 제작과 업무 자동화, 맞춤형 개발을 지원합니다. 필요한 서비스와 진행 과정을 살펴보고 견적을 문의하세요.','Explore content production, automation and custom development. Choose a service to see how a project works and request a quote.'):
       view==='single'?label('출시일과 광고 채널에 맞춰 영상과 이미지를 한 번에 제작합니다.','Plan one set of videos and images around a launch or event.'):
       label('매달 필요한 영상과 이미지 수량, 게시 대행 범위를 비교하세요.','Compare monthly volumes and decide who will publish your content.')));
-    section.append(navFor(tabs,view,(id,title)=>link('studio',title,{view:id,industry:industry?.id}),t('navStudio')));
     if(view!=='services'){
       renderPlans(section,view,industry);
       return;
     }
     const grid=el('div','outcome-grid');
-    const ordered=isKorean()?services:['workflow','agent','video','design','social','interactive'].map(serviceById);
-    for(const service of ordered){
-      const a=link('studio',undefined,{service:service.id,industry:industry?.id},'package-card outcome-card service-card');
-      const body=el('div');
-      body.append(el('h3','',local(service.title)),el('p','',local(service.description)));
-      a.append(service.icon==='design'?fieldIcon('design'):sectorIcon(service.icon),body,el('span','','→'));
-      grid.append(a);
+    const groups=[
+      ['production',label('콘텐츠 제작','Content production'),'video'],
+      ['automation',label('업무 자동화','Workflow automation'),'docs'],
+      ['development',label('맞춤형 개발','Custom development'),'xr']
+    ];
+    for(const [kind,title,icon] of groups) {
+      const card=el('section','package-card outcome-card studio-group');
+      card.append(sectorIcon(icon),el('h2','',title));
+      for(const service of services.filter(s=>s.kind===kind)){
+        card.append(link('studio',local(service.title)+' →',{service:service.id,industry:industry?.id},'service-entry'));
+      }
+      if(kind==='development') card.append(el('p','',local(serviceById('interactive').description)));
+      grid.append(card);
     }
-    section.append(grid,featured());
+    const process=el('section','short-feature');
+    const text=el('div');
+    text.append(el('h2','',label('프로젝트 진행 방식','How projects work')),
+      el('p','',label('목표와 자료 확인 → 범위·일정·견적 협의 → 시안 검토 → 최종 전달','Review your brief → Agree scope, timing and quote → Review a draft → Handover')));
+    process.append(text,contact('production',label('맞춤 견적 문의','Request a quote'),{industry:industry?.id}));
+    section.append(grid,process,featured());
   }
   function renderService(section,service,industry) {
     const {id,kind}=service;
@@ -144,11 +139,10 @@ window.createStudio = ({el, label, local, pageLink, routeUrl, isKorean, orderedI
     section.append(grid);
   }
   const cycleLabel=plan=>plan.cycle==='monthly'?label('월정액','Monthly'):label('단건','One-off');
-  const amount=plan=>isKorean()?(plan.cycle==='monthly'?label('월 ','Monthly '):'')+'₩'+plan.price.toLocaleString('en-US'):label('맞춤 견적','Custom quote');
   const units=plan=>label('영상 '+plan.videos+'편 · 광고 이미지 '+plan.images+'장',plan.videos+(plan.videos===1?' video':' videos')+' · '+plan.images+' images');
   function renderPlans(section,cycle,industry) {
     section.append(el('p','estimate',label(
-      '참고 견적입니다. 제작 범위와 부가세를 포함한 최종 금액은 상담 후 확정합니다.',
+      '제작 수량과 범위를 비교하고 견적을 문의하세요. 일정과 요청 사항을 확인한 뒤 개별 견적을 안내합니다.',
       'We tailor each quote to the production scope, languages, review process and distribution channels.')));
     const grid=el('div','plan-grid');
     for (const plan of plans.filter(item=>item.cycle===cycle)){
@@ -157,7 +151,7 @@ window.createStudio = ({el, label, local, pageLink, routeUrl, isKorean, orderedI
       const qty=el('div','plan-units');
       qty.append(el('strong','',units(plan)),el('p','',local(plan.scope)));
       card.append(el('span','small-caps',cycleLabel(plan)),el('h2','',plan.name),
-        el('p','',local(plan.audience)),el('strong','plan-price',amount(plan)),qty,
+        el('p','',local(plan.audience)),qty,
         contact('production',label('견적 문의','Request quote'),{industry:industry?.id,service:monthly?'social':'video',plan:plan.id}));
       grid.append(card);
     }
@@ -168,22 +162,20 @@ window.createStudio = ({el, label, local, pageLink, routeUrl, isKorean, orderedI
   function industryMode(search) {
     if (search.has('tab')) return 'education';
     if (['production','education','automation'].includes(search.get('mode'))) return search.get('mode');
-    if (search.get('customer')==='small') return 'production';
-    if (['company','public'].includes(search.get('customer'))) return 'education';
-    return isKorean()?'production':'education';
+    return 'education';
   }
   function industryView(section,industry) {
     const {id}=industry, search=params(), data=sectors[id];
-    const tabs={production:label('제작 대행','Production'),education:label('교육','Training'),automation:label('업무 자동화','Automation')};
+    const tabs={education:label('교육','Training'),production:label('제작 대행','Production'),automation:label('업무 자동화','Automation')};
     // Older bookmarks such as ?page=food&tab=programs must still open Education.
     const mode=industryMode(search);
+    if(mode==='education') return true;
     const nav=navFor(tabs,mode,(key,name)=>{
       const a=catalogLink(id,name,'',search);
       a.href+='&mode='+key;
       return a;
     },label('서비스 선택','Service type'));
     section.append(nav);
-    if(mode==='education') return true;
     const production=mode==='production';
     const rows=production?['video','design','social']:['workflow','agent'];
     const grid=el('div','sector-services');
@@ -307,12 +299,12 @@ window.createStudio = ({el, label, local, pageLink, routeUrl, isKorean, orderedI
       if(work.category==='automation')text.append(el('p','demo-hint',label('슬라이더로 조건을 바꿔 계산 결과를 확인하세요. 실제 예약이나 발송은 이루어지지 않습니다.','Move the slider to test the calculation. Nothing is booked or sent.')));
       text.append(el('p','demo-hint',notice),actions(contact(kind,label('비슷한 작업 문의','Request a similar project'),
         {service:work.service,industry:industry.id,work:work.id}),
-        link(industry.id,label('산업별 서비스','Industry services')+' →',{mode:kind==='development'?'production':kind})));
+        link(industry.id,label('관련 서비스','Related services')+' →',{mode:kind==='development'?'production':kind})));
       body.append(visual(work,true),text);
       section.append(bar,body);
       return;
     }
-    section.append(heading('04',t('navPortfolio')),intro(label('스튜디오 포트폴리오','Studio portfolio'),notice+' '+label('영상을 재생하고 자동화와 3D 모형을 직접 체험해 보세요.','Play the films, test a workflow or rotate the model.')));
+    section.append(heading('03',t('navStudio')),studioNav('portfolio'),intro(label('스튜디오 포트폴리오','Studio portfolio'),notice+' '+label('영상을 재생하고 자동화와 3D 모형을 직접 체험해 보세요.','Play the films, test a workflow or rotate the model.')));
     const tools=el('div','portfolio-tools');
     const bar=el('div','people-filters');
     for (const [key,name] of Object.entries({all:label('전체','All'),...categoriesMap})) {
@@ -339,5 +331,5 @@ window.createStudio = ({el, label, local, pageLink, routeUrl, isKorean, orderedI
     if (!grid.children.length) section.append(el('p','people-count',label('조건에 맞는 데모가 없습니다.','No demos match these filters.')),pageLink('portfolio',label('필터 초기화','Reset filters'),'line-link'));
     else section.append(grid);
   }
-  return {kinds,serviceById,planById,workById,cycleLabel,amount,units,hero,discovery,featured,studioPage,portfolio,industryView,industryMode};
+  return {kinds,serviceById,planById,workById,cycleLabel,units,studioPage,portfolio,industryView,industryMode};
 };

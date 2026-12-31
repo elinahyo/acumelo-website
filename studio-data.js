@@ -126,15 +126,15 @@
     ['agent','automation','agent',pair('AI 에이전트 구축','AI agents'),pair('사내 문서를 검색하고 답변 근거를 남기는 상담 도우미를 구축합니다.','Build a support assistant that searches approved documents and cites its sources.'),pair('자료·권한 검토 → 질의 테스트 → 답변 및 담당자 연결 규칙','Access review → question tests → response and escalation rules')],
     ['interactive','development','xr',pair('인터랙티브 개발','Interactive development'),pair('웹·앱부터 Unity와 Unreal Engine 기반 3D 공간과 XR 시뮬레이션까지 설계합니다.','Design web and mobile tools, 3D spaces and XR simulations with Unity or Unreal Engine.'),pair('플랫폼 선정 → 조작 가능한 시제품 → 기기 테스트 및 인계','Platform selection → interactive prototype → device tests and handover')]
   ].map(([id,kind,icon,title,description,steps])=>({id,kind,icon,title,description,steps}));
-  // Prices are indicative Korean production estimates in KRW, separate from tuition and custom quotes.
+  // These public plans describe scope only. Quotes are handled separately.
   const plans = [
-    ['starter','Starter','single',99000,1,2,pair('첫 홍보영상 한 편','A first promotion'),pair('기본 홍보 문구 · 내레이션 선택 · 수정 1회','Basic copy · optional narration · one revision')],
-    ['standard','Standard','single',290000,3,5,pair('신상품 출시 캠페인','Product launch'),pair('홍보 문구와 AI 내레이션 포함 · 수정 2회','Copy and AI narration · two revisions')],
-    ['premium','Premium','single',590000,5,10,pair('여러 채널에 집중 홍보','Multi-channel campaign'),pair('홍보 문구와 AI 내레이션 포함 · 수정 2회','Copy and AI narration · two revisions')],
-    ['basic','Basic','monthly',290000,4,8,pair('매주 한 편씩 꾸준히','A weekly presence'),pair('기본 기획과 게시 문구 · 게시 대행 별도','Basic planning and captions · publishing quoted separately')],
-    ['business','Business','monthly',590000,8,16,pair('매월 바뀌는 주제에 맞춰','Monthly campaigns'),pair('월간 기획과 게시 문구 · 기본 리포트 · 게시 대행 선택','Monthly plan and captions · basic report · optional publishing')],
-    ['pro','Pro','monthly',990000,12,24,pair('채널 운영까지 함께','Managed channels'),pair('맞춤 기획과 게시 문구 · 게시 대행 및 상세 리포트 포함','Custom planning and captions · publishing and detailed reporting')]
-  ].map(([id,name,cycle,price,videos,images,audience,scope])=>({id,name,cycle,price,videos,images,audience,scope}));
+    ['starter','Starter','single',1,2,pair('첫 홍보영상 한 편','A first promotion'),pair('기본 홍보 문구 · 내레이션 선택 · 수정 1회','Basic copy · optional narration · one revision')],
+    ['standard','Standard','single',3,5,pair('신상품 출시 캠페인','Product launch'),pair('홍보 문구와 AI 내레이션 포함 · 수정 2회','Copy and AI narration · two revisions')],
+    ['premium','Premium','single',5,10,pair('여러 채널에 집중 홍보','Multi-channel campaign'),pair('홍보 문구와 AI 내레이션 포함 · 수정 2회','Copy and AI narration · two revisions')],
+    ['basic','Basic','monthly',4,8,pair('매주 한 편씩 꾸준히','A weekly presence'),pair('기본 기획과 게시 문구 · 게시 대행 별도','Basic planning and captions · publishing quoted separately')],
+    ['business','Business','monthly',8,16,pair('매월 바뀌는 주제에 맞춰','Monthly campaigns'),pair('월간 기획과 게시 문구 · 기본 리포트 · 게시 대행 선택','Monthly plan and captions · basic report · optional publishing')],
+    ['pro','Pro','monthly',12,24,pair('채널 운영까지 함께','Managed channels'),pair('맞춤 기획과 게시 문구 · 게시 대행 및 상세 리포트 포함','Custom planning and captions · publishing and detailed reporting')]
+  ].map(([id,name,cycle,videos,images,audience,scope])=>({id,name,cycle,videos,images,audience,scope}));
   const works = [
     ['latte','food','video','video',pair('Slo · 아이스 라테','Slo · Iced latte'),pair('얼음과 원두가 컵 주위로 모이는 8초 모션그래픽입니다. 마지막 장면에 매장명을 넣어 메뉴와 브랜드를 함께 소개합니다.','An eight-second motion spot brings ice and beans around a glass, closing with the café name.')],
     ['bloom','beauty','design','design',pair('Bloom · 세럼 론칭','Bloom · Serum launch'),pair('꽃잎과 병에 같은 색을 써서 제품의 질감에 시선을 모은 신제품 광고입니다.','A launch poster pairing translucent petals with the serum bottle in a single warm palette.')],

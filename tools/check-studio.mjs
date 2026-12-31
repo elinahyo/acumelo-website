@@ -30,7 +30,8 @@ for(const cycle of ['single','monthly']) {
   const group=plans.filter(p=>p.cycle===cycle);
   assert.equal(group.length,3);
   for (const item of group) {
-    for (const n of [item.price,item.videos,item.images]) assert(Number.isInteger(n) && n>0);
+    assert(!Object.hasOwn(item, 'price'), 'Do not include pricing in public plans');
+    for (const n of [item.videos,item.images]) assert(Number.isInteger(n) && n>0);
     bilingual(item.scope);bilingual(item.audience);
   }
 }

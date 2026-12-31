@@ -4,6 +4,9 @@ export function checkEducation(data) {
   const fields = ['design','development','analytics','automation'];
   for (const lang of ['en','ko']) {
     const copy = data.copy[lang];
+    for (const key of ['navAbout','navLectures','navStudio','navContact','navFields','navIndustries','navPeople','navVideos','navResults','navPortfolio','heroEnquiry']) {
+      assert(copy[key]?.trim(), 'Missing '+lang+' label for '+key);
+    }
     assert.deepEqual(Array.from(copy.fields, f => f.id),fields);
     assert.deepEqual(Array.from(copy.fields, f => f.title), lang === 'en'
       ? ['AI Design','AI Development','AI Data Analytics','AI Automation']
@@ -15,7 +18,7 @@ export function checkEducation(data) {
     assert.equal(new Set(list.map(i => i.id)).size,list.length);
     for (const item of list) assert(item.id);
   }
-  const routes = new Set(['home','lectures','industries','contact','about','people',...fields,...data.members.map(m=>m.id)]);
+  const routes = new Set(['home','lectures','industries','contact','about','people','videos','results','studio','portfolio',...fields,...data.members.map(m=>m.id)]);
   for (const item of [...data.industries,...data.programs]) {
     assert(/^[a-z][a-z0-9-]*$/.test(item.id) && !routes.has(item.id),item.id);
     routes.add(item.id);

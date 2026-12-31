@@ -234,47 +234,159 @@
     link.append(sectorIcon(industry.id),body,el('span','','→'));
     return link;
   }
-  function homeDiscovery() {
-    studio.hero();
-    const box = $('#discover');
-    box.replaceChildren();
-    studio.discovery(box);
-    const heading = el('h2','discover-title',label('결과물로 교육 찾기','Find training by output'));
-    const grid = el('div','outcome-grid');
-    for (const item of orderedOutcomes()) {
-      const link = catalogLink('industries',undefined,'package-card outcome-card',new URLSearchParams({view:'results',outcome:item.id}));
-      const visual = ['design','analytics','app'].includes(item.id) ? fieldIcon(item.id==='app' ? 'development' : item.id) : sectorIcon(item.id);
-      const body = el('div');
-      body.append(el('h3','',local(item.title)),el('p','',local(item.summary)));
-      link.append(visual,body,el('span','','→'));
-      grid.append(link);
+  const educationLinks = {
+    lectures:'navFields', industries:'navIndustries', people:'navPeople', videos:'navVideos', results:'navResults'
+  };
+  function educationNav() {
+    const nav=el('nav','section-nav education-nav');
+    nav.setAttribute('aria-label',t('navLectures'));
+    for (const [page,key] of Object.entries(educationLinks)) {
+      const link=pageLink(page,t(key));
+      if(page===activePage) link.setAttribute('aria-current','page');
+      nav.append(link);
     }
-    box.append(heading,grid);
-    const feature = el('div','short-feature');
-    const text = el('div');
-    text.append(el('h3','',label('소상공인 숏폼 실습','Short video workshops for small businesses')),
-      el('p','',label('매장 사진으로 시작하는 2·4·8시간 교육 예시를 비교하세요.','Compare 2, 4 and 8-hour sample workshops using your own photos.')));
-    feature.append(text,catalogLink('industries',label('단기 과정 보기','Explore workshops')+' →','line-link',new URLSearchParams({view:'short',customer:'small'})));
-    const title = el('h2','discover-title',label('주요 산업','Featured industries'));
-    const sectors = el('div','course-list');
-    orderedIndustries().slice(0,4).forEach((s,i)=>sectors.append(sectorCard(s,i,new URLSearchParams())));
-    const more = pageLink('industries',label('산업별 서비스 보기','Explore industries')+' →','line-link other-sector');
-    if (isKorean()) box.append(feature,title,sectors,more);
-    else box.append(title,sectors,more,studio.featured(),feature);
+    return nav;
   }
+  function homeLink(page,title) {
+    return pageLink(page,title+' →','home-link');
+  }
+  function homeSection(name,tag,title,link) {
+    const block=el('section','home-block '+name);
+    const header=el('header','block-title');
+    const heading=el('h2','',title);
+    heading.id='home-'+name;
+    block.setAttribute('aria-labelledby',heading.id);
+    header.append(heading);
+    if(link) header.append(link);
+    block.append(el('p','small-caps',tag),header);
+    return block;
+  }
+  function homeDiscovery() {
+    const intro=homeSection('approach','HOW WE TEACH',
+      label('현업 개발자와 함께하는 실습','Learn with working developers'),homeLink('about',t('navAbout')));
+    const steps=el('ol','home-steps');
+    const method=[
+      [label('업무에서 과제 찾기','Choose a task'),label('반복하는 업무나 만들고 싶은 콘텐츠를 한 가지 정합니다.','Pick a recurring task or a piece of content you need.')],
+      [label('강사와 함께 만들기','Build it together'),label('강사의 시연을 따라 도구를 익히고, 내 업무에 맞게 바꿔 봅니다.','Follow the instructor’s demonstration and adapt it to your work.')],
+      [label('현장에 맞게 다듬기','Test and refine'),label('결과물을 검토하고 다음에도 활용할 방법을 정리합니다.','Review the result and document how to use it again.')]
+    ];
+    method.forEach(([title,description],i)=>{
+      const step=el('li');
+      step.append(el('span','',number(i+1)),el('h3','',title),el('p','',description));
+      steps.append(step);
+    });
+    intro.append(steps);
+
+    const fields=homeSection('fields','AI EDUCATION',t('coursesTitle'),homeLink('lectures',t('explore')));
+    const courses=el('div','field-preview');
+    for(const field of t('fields')) {
+      const a=pageLink(field.id,undefined,'field-tile');
+      a.dataset.field=field.id;
+      const text=el('div');
+      text.append(el('h3','',field.title),el('p','',field.comparison.output));
+      a.append(fieldIcon(field.id),text,el('span','','→'));
+      courses.append(a);
+    }
+    fields.append(courses);
+
+    const industry=homeSection('industries','INDUSTRY TRAINING',
+      label('산업별 맞춤 교육','Training for your industry'),
+      homeLink('industries',label(industries.length+'개 산업 전체 보기','All '+industries.length+' industries')));
+    const groups=el('div','group-list');
+    for (const [type,icon,example] of [
+      ['public','public',label('민원 안내와 행정 보고 자동화','Public service guides and administrative reporting')],
+      ['company','manufacturing',label('팀별 데이터 분석과 업무용 앱 개발','Business analytics and internal apps')],
+      ['small','food',label('매장 홍보영상과 SNS 콘텐츠 제작','Promotional videos and social posts')]
+    ]) {
+      const a=catalogLink('industries',undefined,'group-row',new URLSearchParams({customer:type}));
+      a.append(sectorIcon(icon),el('h3','',customers()[type]),el('p','',example),el('span','','→'));
+      groups.append(a);
+    }
+    industry.append(groups,catalogLink('industries',label('소상공인 2·4·8시간 단기 과정 보기','Short workshops for small businesses · 2, 4 or 8 hours')+' →','home-link',new URLSearchParams({view:'short'})));
+
+    const faculty=homeSection('faculty','INSTRUCTORS',t('peopleTitle'),homeLink('people',label('강사진 전체 보기','View all instructors')));
+    const portraits=el('div','faculty-preview');
+    for(const member of content.members.slice(0,4)) {
+      const link=pageLink(member.id,undefined,'faculty-link');
+      const portrait=memberVisual(member);
+      portrait.querySelector('img')?.setAttribute('alt','');
+      link.append(portrait,el('h3','',local(member.name)+' →'),
+        el('p','',teachingCourses(member).map(f=>f.title).join(' · ')));
+      portraits.append(link);
+    }
+    faculty.append(portraits,homeLink('videos',t('navVideos')));
+
+    const projects=homeSection('projects','LEARNING OUTCOMES',
+      label('수업에서 만드는 결과물 예시','What you can make in class'),homeLink('results',t('navResults')));
+    const examples=el('div','project-preview');
+    for (const id of ['public-automation','manufacturing-analytics','food-design']) {
+      const item=findProgram(id);
+      if(!item) continue;
+      const sector=findIndustry(item.industryId);
+      const link=pageLink(id,undefined,'example-link');
+      link.append(sectorIcon(sector.id),el('p','',local(sector.title)),el('h3','',local(item.output)),el('span','',label('실습 과정 보기','View lesson plan')+' →'));
+      examples.append(link);
+    }
+    projects.append(examples);
+    const studioBar=pageLink('studio',undefined,'studio-strip');
+    studioBar.append(el('h2','',t('navStudio')),el('p','',label('제작과 기술 지원이 필요할 때, 프로젝트를 상담하세요.','Explore production, automation and development support.')),el('span','','→'));
+    const closing=el('section','home-inquiry');
+    closing.append(el('h2','',label('어떤 교육이 필요하신가요?','What would you like to learn?')),
+      el('p','',label('교육 대상과 해결하고 싶은 업무를 알려주세요.','Tell us about your team and the task you have in mind.')),
+      pageLink('contact',t('heroEnquiry')+' →','line-link peach'));
+    $('#discover').replaceChildren(intro,fields,industry,faculty,projects,studioBar,closing);
+  }
+
+  function educationLibrary(section) {
+    const videos=activePage==='videos';
+    const top=el('div','section-heading');
+    const index=el('p','section-index');
+    index.append(el('span','','02'),el('span','',t('navLectures')));
+    top.append(index);
+    const intro=el('div','section-intro');
+    intro.append(el('h1','page-title',t(educationLinks[activePage])),el('p','',videos
+      ? label('교육 분야를 선택하면 해당 강의의 영상과 커리큘럼을 확인할 수 있습니다.','Choose a field to explore its lecture recordings and course outlines.')
+      : label('만들고 싶은 결과물을 선택해 관련 실습 과정을 살펴보세요.','Choose a project to see the workshops that teach you how to build it.')));
+    section.append(top,intro);
+    if(!videos) {
+      const grid=el('div','outcome-grid');
+      for (const item of orderedOutcomes()) {
+        const link = catalogLink('industries',undefined,'package-card outcome-card',new URLSearchParams({view:'results',outcome:item.id}));
+        const visual = ['design','analytics','app'].includes(item.id) ? fieldIcon(item.id==='app' ? 'development' : item.id) : sectorIcon(item.id);
+        const body = el('div');
+        body.append(el('h3','',local(item.title)),el('p','',local(item.summary)));
+        link.append(visual,body,el('span','','→'));
+        grid.append(link);
+      }
+      section.append(grid,el('h2','discover-title',t('learning').cases));
+    }
+    const tab=videos?'lecture':'cases';
+    const available=(videos?content.videos:content.cases).some(item=>item.status==='approved');
+    if(!available) section.append(el('p','library-status',t('learning')[tab+'Pending']));
+    const links=el('div','field-preview');
+    for(const field of t('fields')){
+      const link=contextLink(field.id,field.id,tab,undefined,'field-tile');
+      link.dataset.field=field.id;
+      link.append(fieldIcon(field.id),el('h3','',field.title),el('span','','→'));
+      links.append(link);
+    }
+    section.append(links);
+    if(videos) section.append(homeLink('people',t('navPeople')));
+  }
+
   function industryList(section) {
     const top = el('div','section-heading');
     const index = el('p','section-index');
-    index.append(el('span','','03'),el('span','',t('navIndustries')));
+    index.append(el('span','','02'),el('span','',t('navLectures')));
     top.append(index);
     const intro = el('div','section-intro');
-    const views = {sectors:label('산업별 서비스','Industries'), results:label('결과물로 찾기','By output'), short:label('소상공인 단기 과정','Short workshops')};
+    const views = {sectors:label('업종별 찾기','By industry'), results:label('결과물로 찾기','By output'), short:label('소상공인 단기 과정','Short workshops')};
     const params = routeUrl().searchParams;
     const view = Object.hasOwn(views,params.get('view')) ? params.get('view') : 'sectors';
     const short = view==='short', bySector = view==='sectors';
-    const heading = bySector ? label('산업에 맞는 AI 서비스','AI for your industry') :
+    const heading = bySector ? label('산업별 맞춤 교육','Training by industry') :
       short ? label('소상공인 숏폼 실습','Short video workshops') : label('무엇을 만들고 싶으신가요?','What do you want to create?');
-    const lead = bySector ? label('업종을 선택해 제작 대행, 직접 배우는 교육, 업무 자동화를 비교하세요.','Choose an industry to compare training, content production and workflow automation.') :
+    const lead = bySector ? label('업종이나 업무로 검색해 실습 과제와 교육과정을 확인하세요.','Find sample courses and projects by industry or task.') :
       short ? label('2시간 Starter, 4시간 Standard, 8시간 Premium 중에서 선택하세요. 직접 편집하는 교육으로, 제시된 수량은 변형 시안을 포함한 실습 목표입니다.','Choose Starter (2 h), Standard (4 h) or Premium (8 h). You edit your own content. Sample quantities include variations.') :
         label('필요한 결과물과 산업을 선택해 관련 교육 패키지 예시를 비교하세요.','Choose a deliverable and an industry to compare relevant sample programmes.');
     intro.append(el('h1','page-title',heading),el('p','',lead));
@@ -357,7 +469,7 @@
     more.type='button';
     more.onclick=()=>change('all',params.has('all')?'':'1');
     const publicCourses=el('div','public-courses');
-    const enquiry=pageLink('contact',label('서비스 문의','Contact us')+' →','line-link other-sector');
+    const enquiry=pageLink('contact',label('맞춤 교육 문의','Request training')+' →','line-link other-sector');
     section.append(top,intro,nav,controls,status,grid,publicCourses,more,enquiry);
     function change(key,value) {
       if (key!=='all') params.delete('all');
@@ -375,8 +487,8 @@
       }
       const type=typeForView();
       const sectors=orderedIndustries(type);
-      enquiry.href=pageUrl('contact')+(type==='public'?'&kind=education&industry=public':
-        short || type==='company'?'&kind=education':type==='small'?'&kind=production':'');
+      enquiry.href=pageUrl('contact')+'&kind=education'+(type==='public'?'&industry=public':'')+
+        (short || type==='small'?'&training=small':['public','company'].includes(type)?'&training=team':'');
       for (const btn of filters.children) btn.setAttribute('aria-pressed',String(btn.dataset.customer===type));
       for (const a of nav.children) {
         if (a.dataset.view==='short') continue;
@@ -467,6 +579,11 @@
     const back = source
       ? pageLink(source.id,'← '+source.title,'course-back')
       : catalogLink(program && !direct ? industry.id : 'industries','← '+(direct ? label('검색 결과','Results') : program ? local(industry.title) : t('navIndustries')),'course-back',params);
+    if (!program && studio.industryMode(params)!=='education') {
+      back.textContent='← '+t('navStudio');
+      back.dataset.pageLink='studio';
+      back.href=pageUrl('studio');
+    }
     if (source) back.href += '&packages='+filter;
     else if (program && !direct) back.href += '&tab=programs';
     const top = el('div','section-heading');
@@ -547,11 +664,14 @@
       renderRecords(panel,{id:activePage,title:sectorTitle()},null,tab,content.courses.filter(c=>courseIds.has(c.id)));
     }
     panel.append(sectorEnquiry(industry,program));
+    const support=pageLink('studio',label('제작·구축 상담은 AI Studio에서','Production and implementation with AI Studio')+' →','home-link');
+    support.href+='&industry='+industry.id;
+    section.append(support);
   }
   function enquiryKind() {
     const params=routeUrl().searchParams;
     if (Object.hasOwn(studio.kinds(),params.get('kind'))) return params.get('kind');
-    return !isKorean() || ['program','industry','field','instructor'].some(key=>params.has(key)) ? 'education':'production';
+    return 'education';
   }
   function enquiryHeader(kind,industry) {
     const titles = {
@@ -607,8 +727,9 @@
       select.value = selected?.id || '';
       select.addEventListener('change',()=>{
         const url = routeUrl();
-        if (kind==='education') for (const key of ['program','field','instructor','topics']) url.searchParams.delete(key);
+        if (kind==='education' && id!=='training') for (const key of ['program','field','instructor','topics']) url.searchParams.delete(key);
         if (id==='industry' || id==='service') url.searchParams.delete('work');
+        if (id==='training' && $('#topic').value) url.searchParams.set('field',$('#topic').value);
         url.searchParams.set('kind',kind);
         url.searchParams.set(id,select.value);
         history.replaceState({},'',browserHref(url));
@@ -618,18 +739,27 @@
       row.append(name,select);
       options.append(row);
     }
-    selectField('industry',label('산업 분야','Industry'),orderedIndustries(),industry);
     const training = kind==='education';
+    if (training) {
+      const types=[
+        {id:'team',title:label('기업·기관 출강','Corporate or public sector workshop')},
+        {id:'custom',title:label('맞춤형 교육','Custom training')},
+        {id:'small',title:label('소상공인 교육','Small business training')}
+      ];
+      const type=params.get('training') ?? (program?.tier?'small':'');
+      selectField('training',label('교육 형태','Training request'),types,types.find(item=>item.id===type));
+    }
+    selectField('industry',label('산업 분야','Industry'),orderedIndustries(),industry);
     $('#topic').parentElement.hidden = !training || Boolean(industry);
     if (!training) {
       const services = content.studio.services.filter(s=>s.kind===kind);
       const service = services.find(s=>s.id===params.get('service')) || (!params.has('service') && services.length===1?services[0]:null);
       selectField('service',label('희망 서비스','Service'),services,service);
       if (kind==='production') {
-        const plans=content.studio.plans.map(p=>({id:p.id,title:studio.cycleLabel(p)+' · '+p.name+' · '+studio.amount(p)}));
+        const plans=content.studio.plans.map(p=>({id:p.id,title:studio.cycleLabel(p)+' · '+p.name}));
         const plan=studio.planById(params.get('plan'));
         selectField('plan',label('제작 상품','Production plan'),plans,plan);
-        if (plan) details.append(el('p','quote-note',studio.units(plan)+' · '+local(plan.scope)+' · '+label('참고 견적','Estimate only')));
+        if (plan) details.append(el('p','quote-note',studio.units(plan)+' · '+local(plan.scope)+' · '+label('상담 후 견적 안내','Quoted after consultation')));
       }
       const work=studio.workById(params.get('work'));
       if (work && work.industry===industry?.id && work.service===service?.id) {
@@ -703,7 +833,7 @@
     return result;
   }
   let selectedTeachingField = '';
-  const dynamicPages = ['studio','portfolio', ...fieldIds, ...instructorIds, ...industryPages];
+  const dynamicPages = ['studio','portfolio','videos','results', ...fieldIds, ...instructorIds, ...industryPages];
   const pages = ['home','lectures','people','about','contact',...dynamicPages];
   function pauseVideos(except) {
     document.querySelectorAll('video').forEach(video => { if (video !== except) video.pause(); });
@@ -755,18 +885,19 @@
       document.title = sectorTitle() + ' — Acumelo';
       return;
     }
-    const keys = { lectures: 'navLectures', people: 'navPeople', about: 'navAbout', contact: 'navContact' };
+    const keys = {...educationLinks, lectures:'navLectures', about:'navAbout', contact:'navContact'};
     const course = t('fields').find(c => c.id === activePage);
     const member = content.members.find(m => m.id === activePage);
     const memberTitle = member && (member.name[lang] || t('memberPending'));
     document.title = activePage === 'home' ? t('title') : (course ? course.title : memberTitle || t(keys[activePage])) + ' — Acumelo';
   }
   function updatePageLinks() {
+    const education=Object.hasOwn(educationLinks,activePage) || industryPages.includes(activePage) ||
+      fieldIds.includes(activePage) || instructorIds.includes(activePage);
+    const inStudio=activePage==='portfolio' || (findIndustry(activePage) && studio.industryMode(routeUrl().searchParams)!=='education');
+    const parent=inStudio?'studio':education?'lectures':activePage;
     document.querySelectorAll('.sidebar [data-page-link]').forEach(link => {
-      if (link.dataset.pageLink === 'industries' && industryPages.includes(activePage)) link.setAttribute('aria-current','location');
-      else if (link.dataset.pageLink === activePage) link.setAttribute('aria-current', 'page');
-      else if (link.closest('.main-nav') && link.dataset.pageLink === 'lectures' && (fieldIds.includes(activePage))) link.setAttribute('aria-current', 'location');
-      else if (link.closest('.main-nav') && link.dataset.pageLink === 'people' && instructorIds.includes(activePage)) link.setAttribute('aria-current', 'location');
+      if(link.dataset.pageLink===parent) link.setAttribute('aria-current',parent===activePage?'page':'location');
       else link.removeAttribute('aria-current');
     });
   }
@@ -911,12 +1042,15 @@
     else if (activePage === 'studio') studio.studioPage($('#studio'));
     else if (activePage === 'portfolio') studio.portfolio($('#portfolio'));
     else if (activePage === 'industries') industryList($('#industries'));
+    else if (activePage === 'videos' || activePage === 'results') educationLibrary(document.getElementById(activePage));
     else if (industryPages.includes(activePage)) sectorDetail(document.getElementById(activePage));
     else if (member) renderInstructorPage(member, content.members.indexOf(member));
     else if (course) renderCoursePage(course);
     // Keep one language control and its event handlers across all page headers.
     const header=document.getElementById(activePage).querySelector(':scope > .hero-top, :scope > .section-heading');
     if (languageSwitch.parentElement!==header) header.append(languageSwitch);
+    document.querySelector('.education-nav')?.remove();
+    if (Object.hasOwn(educationLinks,activePage)) header.after(educationNav());
   }
   const relatedPrograms = fieldId => orderedIndustries().flatMap(i=>programs.filter(p=>p.industryId===i.id && p.fieldIds.includes(fieldId)));
   const packageCount = n => label('산업별 교육 패키지 '+n+'개', n+' industry programmes');
@@ -1219,8 +1353,8 @@
   });
   function refreshLinks() {
     document.querySelectorAll('[data-static-page]').forEach(link => link.href=pageUrl(link.dataset.staticPage));
-    $('#discover-jump').textContent = label('서비스 살펴보기 ↓','Explore services ↓');
-    $('#discover').setAttribute('aria-label',label('서비스 탐색','Explore services'));
+    $('#discover-jump').textContent = label('교육 방식 보기 ↓','How we teach ↓');
+    $('#discover').setAttribute('aria-label',t('navLectures'));
     renderCourses();
     renderPeople();
   }
