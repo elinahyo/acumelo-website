@@ -378,12 +378,12 @@ window.ACUMELO = {
       "memberPending": "프로필 준비 중",
       "memberAvatar": "강사 아바타가 들어갈 자리",
       "aboutEyebrow": "AI 실무교육 전문기업 어큐멜로",
-      "aboutTitle": "일하는 현장에서\n시작하는 AI 교육",
-      "aboutBody": "어큐멜로는 기업과 공공기관, 소상공인을 위한 AI 실무교육을 설계합니다. 현업 개발자와 분야별 강사가 수강생의 업무를 실습 과제로 바꾸고, 직접 만든 결과물을 현장에서 어떻게 활용할지 함께 검토합니다.",
-      "processTitle": "어큐멜로의 교육 원칙",
-      "expertiseTitle": "인터랙티브 AI,\n개발 경험으로 더 깊게.",
-      "expertiseBody": "앱·게임 개발 전문성을 심화 교육에 담습니다. Unity와 Unreal Engine을 활용해 인터랙티브 AI, 실시간 콘텐츠와 디지털 휴먼을 탐구하며 서비스 개발의 기본기를 창의적인 경험으로 확장합니다.",
-      "expertiseNote": "심화 주제는 참여자의 기술 경험과 프로젝트 목표에 맞춰 협의합니다.",
+      "aboutTitle": "AI를 배우고,",
+      "aboutBody": "어큐멜로는 기업과 공공기관, 소상공인의 업무를 수업의 출발점으로 삼습니다. 홍보영상 제작부터 데이터 분석, 업무 자동화와 앱 개발까지, 내 일에 필요한 결과물을 직접 만들어 봅니다.",
+      "processTitle": "교육 상담부터 현업 적용까지",
+      "expertiseTitle": "사용자의 선택에 반응하는 가상공간",
+      "expertiseBody": "설계도를 입체로 옮기면 화면 속 공간을 걸어 볼 수 있습니다. 여기에 AI를 연결하면 사용자가 가리킨 설비의 쓰임을 설명하거나, 작업 순서에 따라 다른 안내를 제공할 수 있습니다.",
+      "expertiseNote": "기술 활용을 설명하기 위한 예시입니다. 실습 범위는 교육 목표와 참여자의 경험에 맞춰 협의합니다.",
       "contactTitle": "다음 배움을\n함께 설계해 볼까요?",
       "contactBody": "누가 배우고 무엇을 만들고 싶은지 알려주세요. 소상공인 단기 실습부터 기업·기관 팀 교육까지 현장 또는 실시간 온라인으로 진행합니다.",
       "contactNotice": "검토용 시안입니다. 작성한 내용은 전송·저장되지 않으며, 문의 문안을 복사하거나 파일로 내려받을 수 있습니다.",
@@ -675,20 +675,28 @@ window.ACUMELO = {
       ],
       "process": [
         [
-          "학습 목표 정의",
-          "조직과 대상, 교육 언어, 경험 수준과 실무 목표를 함께 살펴봅니다."
+          "교육 요구사항 분석",
+          "교육 대상과 업무 환경을 살펴보고 해결할 과제를 정합니다."
         ],
         [
-          "회차와 프로젝트 설계",
-          "교육 회차, 프로젝트 단계, 진행 방식과 강사진 구성을 협의합니다."
+          "맞춤형 커리큘럼 설계",
+          "산업과 직무, 참여자의 경험에 맞춰 도구와 실습 순서를 정합니다."
         ],
         [
-          "함께 배우고 구현",
-          "현장 또는 실시간 원격으로 설명·실습·프로젝트를 연결합니다."
+          "이론과 시연",
+          "강사가 도구를 사용하는 과정을 보여 주며 원리와 주의점을 설명합니다."
         ],
         [
-          "검토와 업무 적용",
-          "결과물과 한계를 평가하고 배운 내용을 적용할 방향을 정리합니다."
+          "프로젝트 실습",
+          "개인 또는 팀별로 직접 결과물을 만들고 작동 여부를 확인합니다."
+        ],
+        [
+          "결과 발표와 피드백",
+          "만든 과정을 공유하고 강사와 함께 개선할 점을 찾습니다."
+        ],
+        [
+          "현업 적용 계획",
+          "실제 업무에 필요한 자료와 담당자 검토 절차를 정리합니다."
         ]
       ],
       "courseBack": "← 교육분야 전체 보기",
@@ -761,7 +769,87 @@ window.ACUMELO = {
       "heroEnquiry": "교육 문의하기",
       "navVideos": "강의영상",
       "navResults": "결과물·사례",
-      "navFields": "교육분야"
+      "navFields": "교육분야",
+      "aboutSecond": "스스로 만드는 힘.",
+      "philosophyTitle": "배운 것을 직접 만들 때, 배움은 일하는 힘이 됩니다.",
+      "principles": [
+        [
+          "이해하다",
+          "업무에 맞는 AI 도구를 고르고, 어떤 자료를 넣어야 원하는 답을 얻는지 알아봅니다."
+        ],
+        [
+          "직접 만들다",
+          "강사의 시연을 따라 하며 내 업무에 맞는 영상이나 보고서, 시제품을 만듭니다."
+        ],
+        [
+          "업무에 적용하다",
+          "결과를 검토하고, 다음에도 혼자 반복할 수 있도록 작업 순서를 정리합니다."
+        ]
+      ],
+      "founderRole": "대표 · 대표강사",
+      "founderName": "이창배",
+      "founderTitle": "직접 개발하고,\n그 경험을 가르칩니다.",
+      "founderIntro": "저는 Unity와 Unreal Engine으로 개발하는 어큐멜로의 대표강사입니다. 개발을 할 때 가장 먼저 묻는 질문은 “이걸 쓰는 사람은 어떤 일을 더 쉽게 할 수 있을까?”입니다. 수업도 그 질문에서 시작합니다.",
+      "founderExample": "예를 들어 매주 쓰는 보고서를 자동화한다면, 먼저 어떤 숫자를 확인해야 하는지 정합니다. 그다음 작은 예제로 만들어 보고, 빠진 자료나 잘못된 값이 들어왔을 때 어디를 고쳐야 할지 함께 살펴봅니다. 수업이 끝나도 스스로 개선할 수 있도록 가르칩니다.",
+      "founderLink": "분야별 강사진 보기",
+      "technologyTitle": "AI 교육을 만드는 기술력",
+      "technologies": [
+        [
+          "AI 콘텐츠 제작",
+          "이미지·영상·사운드·브랜드 디자인"
+        ],
+        [
+          "AI 소프트웨어 개발",
+          "웹·앱 개발과 AI 서비스, API 연동"
+        ],
+        [
+          "AI 데이터 분석",
+          "데이터 정리와 시각화, 의사결정 보고서"
+        ],
+        [
+          "AI 업무 자동화",
+          "문서·고객 관리와 업무용 에이전트"
+        ],
+        [
+          "실시간 3D",
+          "Unity와 Unreal Engine, 가상공간 구현"
+        ],
+        [
+          "몰입형 콘텐츠",
+          "XR 시뮬레이션과 디지털 휴먼"
+        ]
+      ],
+      "applicationsTitle": "산업별 기술 활용 예시",
+      "applications": [
+        [
+          "부동산",
+          "평면도를 따라 방을 둘러보고 마감재를 바꿔 보는 가상 모델하우스"
+        ],
+        [
+          "제조업",
+          "위험 요소를 찾아 작업 순서를 연습하는 안전교육 시뮬레이션"
+        ],
+        [
+          "공공기관",
+          "시민이 정책과 공공서비스를 체험하는 가상 전시관"
+        ],
+        [
+          "교육기관",
+          "학습자의 선택에 따라 힌트를 주는 AI 튜터와 실습 공간"
+        ],
+        [
+          "관광업",
+          "여행 전에 관광 동선과 시설을 살펴보는 가상 투어"
+        ],
+        [
+          "유통업",
+          "제품을 돌려 보고 색상과 옵션을 비교하는 3D 쇼룸"
+        ]
+      ],
+      "outputsTitle": "기업·기관 맞춤 교육에서 협의할 수 있는 결과물",
+      "outputsBody": "실습 결과물과 자동화 시제품, AI 활용 가이드, 팀별 발표회, 교육 결과 보고서 중 필요한 항목을 상담 단계에서 정합니다.",
+      "visionTitle": "누구나 자신의 아이디어를\n실현할 수 있는 세상.",
+      "visionBody": "어큐멜로는 더 많은 사람이 스스로 문제를 발견하고, AI로 해결책을 만들어 동료와 나눌 수 있도록 돕습니다."
     },
     "en": {
       "title": "Acumelo | Practical AI Education",
@@ -797,13 +885,13 @@ window.ACUMELO = {
       "peopleIntro": "Choose a field to meet the instructors and explore their courses.",
       "memberPending": "Profile pending",
       "memberAvatar": "Placeholder for an instructor avatar",
-      "aboutEyebrow": "ABOUT ACUMELO",
-      "aboutTitle": "AI education for real work.",
-      "aboutBody": "Acumelo designs hands-on AI courses for businesses, public agencies and independent professionals. Practising developers and subject specialists turn workplace challenges into projects and help participants test what they build.",
-      "processTitle": "How we teach",
-      "expertiseTitle": "Interactive AI.\nA deeper creative practice.",
-      "expertiseBody": "App and game development expertise shapes our advanced courses. With Unity and Unreal Engine, participants can explore interactive AI, real-time experiences and digital humans — building on the foundations of application development.",
-      "expertiseNote": "Advanced topics are scoped around participants’ technical experience and project goals.",
+      "aboutEyebrow": "PRACTICAL AI EDUCATION",
+      "aboutTitle": "Learn AI.",
+      "aboutBody": "Acumelo teaches practical AI skills to businesses, public agencies and independent professionals. Bring a task from your workplace and learn to produce a video, analyse data, automate a report or build an app.",
+      "processTitle": "From your first brief to everyday use",
+      "expertiseTitle": "Virtual spaces that respond to you",
+      "expertiseBody": "Turn a floor plan into a space you can walk through. Add AI to explain the equipment you point to or adapt the instructions as you complete each step.",
+      "expertiseNote": "These examples illustrate potential applications. We agree on workshop scope based on your goals and participants’ experience.",
       "contactTitle": "Let’s shape\nyour next programme.",
       "contactBody": "Tell us what you want to create. Choose a short workshop or a team programme, on site or live online.",
       "contactNotice": "This is a design preview. Your text is neither sent nor saved. You can prepare, copy or download your enquiry.",
@@ -1095,20 +1183,28 @@ window.ACUMELO = {
       ],
       "process": [
         [
-          "Define the learning goal",
-          "Discuss the organisation, participants, language, experience and practical objectives."
+          "Identify the need",
+          "Discuss the participants, their work environment and the task they want to solve."
         ],
         [
-          "Shape the programme",
-          "Agree a series of sessions, project milestones, delivery format and instructor needs."
+          "Design the course",
+          "Choose tools and exercises for the industry, roles and experience of the group."
         ],
         [
-          "Learn & build together",
-          "Connect explanation, guided practice and project work on site or live online."
+          "Explain and demonstrate",
+          "The instructor demonstrates the tools, explains the principles and points out limitations."
         ],
         [
-          "Review & apply",
-          "Evaluate the project, document limitations and plan how the learning can be applied."
+          "Build a project",
+          "Work individually or in a team to build and test a practical solution."
+        ],
+        [
+          "Present and review",
+          "Show how you approached the task and get feedback from your instructor."
+        ],
+        [
+          "Plan for use at work",
+          "Identify the data, checks and approvals you will need in your organisation."
         ]
       ],
       "courseBack": "← All education fields",
@@ -1181,7 +1277,87 @@ window.ACUMELO = {
       "heroEnquiry": "Request training",
       "navVideos": "Lecture videos",
       "navResults": "Projects & cases",
-      "navFields": "Fields"
+      "navFields": "Fields",
+      "aboutSecond": "Build it yourself.",
+      "philosophyTitle": "Learning takes shape when you build something yourself.",
+      "principles": [
+        [
+          "Understand the tools",
+          "Choose an AI tool for the task and learn what information it needs to give you a useful answer."
+        ],
+        [
+          "Create a project",
+          "Follow a demonstration, then build a video, report or prototype for your own work."
+        ],
+        [
+          "Put it to work",
+          "Check the result and document the steps so you can repeat them on your own."
+        ]
+      ],
+      "founderRole": "Founder & Lead Instructor",
+      "founderName": "Lee Chang Bae",
+      "founderTitle": "I teach from my experience as a developer.",
+      "founderIntro": "I develop with Unity and Unreal Engine and lead the teaching team at Acumelo. Every project starts with a question. What task can I make easier for the person using this? I start my classes the same way.",
+      "founderExample": "Take a weekly report. Before automating it, we decide which numbers matter. Then we build a small working example and see what happens when a value is missing or incorrect. I want you to leave the class knowing how to improve it yourself.",
+      "founderLink": "Meet our instructors",
+      "technologyTitle": "The technology behind our teaching",
+      "technologies": [
+        [
+          "Creative AI",
+          "Images, video, sound and brand design"
+        ],
+        [
+          "AI development",
+          "Web and mobile apps, AI services and APIs"
+        ],
+        [
+          "Data analytics",
+          "Data preparation, visualisation and reporting"
+        ],
+        [
+          "Workflow automation",
+          "Documents, customer records and AI agents"
+        ],
+        [
+          "Real-time 3D",
+          "Virtual environments in Unity and Unreal Engine"
+        ],
+        [
+          "Immersive technology",
+          "XR simulations and digital humans"
+        ]
+      ],
+      "applicationsTitle": "Possible uses by industry",
+      "applications": [
+        [
+          "Real estate",
+          "Walk through a virtual model home and compare finishes in each room."
+        ],
+        [
+          "Manufacturing",
+          "Spot hazards and practise a safe sequence of tasks in a simulated workplace."
+        ],
+        [
+          "Public sector",
+          "Explore public services and policies in a virtual exhibition."
+        ],
+        [
+          "Education",
+          "Practise with an AI tutor that offers hints based on your choices."
+        ],
+        [
+          "Tourism",
+          "Preview routes and facilities before visiting a destination."
+        ],
+        [
+          "Retail",
+          "Rotate a product and compare colours and options in a 3D showroom."
+        ]
+      ],
+      "outputsTitle": "Options for teams and public agencies",
+      "outputsBody": "During planning, we can agree on project files, an automation prototype, an AI user guide, a team showcase or a training report.",
+      "visionTitle": "A world where anyone can bring an idea to life.",
+      "visionBody": "We help people identify problems, build their own solutions with AI and share what they learn with colleagues."
     }
   },
   "courses": [],

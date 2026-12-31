@@ -33,7 +33,7 @@ industries의 id에 맞춰 assets/studio/industry-{id}.svg 아이콘을 추가�
 
 ## 언어와 고객 유형별 탐색
 
-- 상단 언어 선택과 lang=ko, lang=en 주소를 사용합니다. 언어 지정과 저장된 설정이 모두 없으면 영어로 시작합니다. 이전 market 주소는 언어로 변환하고 명시한 lang을 우선합니다. GitHub HTML Preview에서는 index.html 뒤에 물음표 대신 #을 씁니다.
+- PC에서는 왼쪽 메뉴 하단, 모바일에서는 펼친 메뉴의 문의하기 아래에서 KR / EN을 선택합니다. 주소로는 lang=ko 또는 lang=en을 지정합니다. 언어 지정과 저장된 설정이 모두 없으면 영어로 시작합니다. 이전 market 주소는 언어로 변환하고 명시한 lang을 우선합니다. GitHub HTML Preview에서는 index.html 뒤에 물음표 대신 #을 씁니다.
 - content.js의 industryOrder와 outcomeOrder에 ko, en별 전체 산업과 결과물 순서를 지정합니다. 산업 목록은 처음 8개를 보여 주며 검색과 필터는 전체에 적용합니다. 업종의 다른 이름은 keywords에, 영문 화면에서 강조할 업무는 teamSummary에 추가합니다.
 - customerProfiles는 public(공공기관), company(기업), small(소상공인)의 노출 순서와 업종별 대상(audience), 업무(task)를 관리합니다. 산업별 customers와 일치해야 합니다. 공공기관에는 정부 부처·지자체 등 public 항목만 연결합니다.
 - 공공기관과 기업은 각 산업의 일반 과정을, 소상공인은 단기 과정과 디자인 또는 자동화 단일 분야 과정을 표시합니다. 전체에서는 모든 과정을 볼 수 있습니다. outcomeIds는 결과물 탐색, fieldIds는 Education에 쓰입니다.
@@ -43,6 +43,7 @@ industries의 id에 맞춰 assets/studio/industry-{id}.svg 아이콘을 추가�
 ## 화면 구성과 탐색
 
 - 상위 메뉴는 회사소개(about), AI 교육(lectures), AI Studio(studio), 문의하기(contact)입니다. 로고는 홈으로 연결됩니다.
+- 회사소개는 회사 개요, 교육 철학, 대표강사, 보유 기술과 산업별 활용 예시, 교육 진행 방식, 비전 순서입니다. content.js의 copy.ko와 copy.en에서 문구를 관리합니다. 대표강사 소개는 교육 분야별 강사진 목록과 별도로 관리합니다. 산업별 활용 예시는 교육·납품 실적과 구분합니다.
 - 홈은 교육 방식, 교육 분야, 산업별 교육, 강사진, 실습 결과물 예시, AI Studio와 교육 문의 순서로 구성합니다. 실습 결과물 예시는 기존 교육 패키지의 학습 목표이며 실제 납품 사례가 아닙니다.
 - AI 교육 하위 메뉴는 교육분야(lectures), 산업별 교육(industries), 강사진(people), 강의영상(videos), 결과물·사례(results)입니다. 강의영상과 실제사례는 기존 분야별 탭에 등록된 승인 자료로 연결합니다. 스튜디오 포트폴리오는 AI Studio 안에서만 소개합니다.
 

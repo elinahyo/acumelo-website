@@ -39,6 +39,8 @@ vm.runInNewContext(await fs.readFile(path.join(root,'content.js'),'utf8'),curren
 const live = current.window.ACUMELO;
 checkEducation(live);
 walk(live);
+const template = await fs.readFile(path.join(root,'source.html'),'utf8');
+for (const [,src] of template.matchAll(/<img\b[^>]*\bsrc="(assets\/[^"]+)"/g)) walk(src);
 for (const item of [...live.industries,...live.outcomes]) {
   const field = {app:'development',design:'design',analytics:'analytics'}[item.id];
   walk('assets/studio/'+(field ? 'field-'+field : 'industry-'+item.id)+'.svg');

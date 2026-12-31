@@ -71,7 +71,27 @@
       "licenseSource": "https://raw.githubusercontent.com/google/fonts/83c62e30d87daa70216dab6b984d00d20d96d585/ofl/notosanskr/OFL.txt",
       "sha256": "2f2ece06308e00194cc2d388231b0cb614816236740fe0bec00ea3c19b1beeb3",
       "bytes": 27048
+    },
+    {
+      "file": "jua-3.woff2",
+      "family": "Jua",
+      "weight": "400",
+      "source": "https://fonts.gstatic.com/l/font?kit=co3KmW9ljjAjdvj66HIAWRFKSPl-AsRERdTDUoM2ApQ_Er_S1vpTY2WCxWM1vSJwb5bI&skey=95a5f5d34191ae20&v=v18",
+      "cssRequest": "https://fonts.googleapis.com/css2?family=Jua&display=swap&text=%EA%B1%B8%EA%B2%83%EB%81%9D%EB%88%8C%EB%8F%8C%EB%AC%BB%EC%82%BC%EC%88%AB%EC%89%BD%EC%96%BB%EC%99%94%ED%9E%8C%ED%9E%98",
+      "licenseSource": "https://raw.githubusercontent.com/google/fonts/83c62e30d87daa70216dab6b984d00d20d96d585/ofl/jua/OFL.txt",
+      "sha256": "9dd196cd9e47ebba3195eb813531308f096c2a2e436c1b6697fb4ff504cabdda",
+      "bytes": 6116
+    },
+    {
+      "file": "notosanskr-3.woff2",
+      "family": "Noto Sans KR",
+      "weight": "400 800",
+      "source": "https://fonts.gstatic.com/l/font?kit=PbykFmXiEBPT4ITbgNA5Cgm202zPAiOsU9WwJaPsszxMH_msjkxDjNb0W8Y8KDRBxAvAcYksH5XureB_&skey=87e7ee645936e2c7&v=v40",
+      "cssRequest": "https://fonts.googleapis.com/css2?family=Noto+Sans+KR%3Awght%40400..800&display=swap&text=%EA%B1%B8%EA%B2%83%EB%81%9D%EB%88%8C%EB%8F%8C%EB%AC%BB%EC%82%BC%EC%88%AB%EC%89%BD%EC%96%BB%EC%99%94%ED%9E%8C%ED%9E%98",
+      "licenseSource": "https://raw.githubusercontent.com/google/fonts/83c62e30d87daa70216dab6b984d00d20d96d585/ofl/notosanskr/OFL.txt",
+      "sha256": "8916601879be86b6d5b0aeda3421e4acd3a9d479df79ff267751351e21270100",
+      "bytes": 3936
     }
   ],
-  "koreanCharacters": 566
+  "koreanCharacters": 579
 }

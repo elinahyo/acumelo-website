@@ -27,17 +27,17 @@
 </nav>
 <a class="sidebar-contact" href="#contact"><span data-i18n="navContact">Contact Us</span><span aria-hidden="true">→</span></a>
 <div class="sidebar-bottom">
+<div class="languages" role="group" aria-label="Language">
+<button type="button" data-lang="ko" lang="ko" aria-pressed="false" aria-label="KR 한국어" title="한국어">KR</button>
+<button type="button" data-lang="en" lang="en" aria-pressed="true" aria-label="EN English" title="English">EN</button>
+</div>
 <p class="sidebar-note" data-i18n="sidebarNote">배움이 일의 변화로<br>이어지는 곳.</p><a class="sidebar-domain" href="#home">acumelo.com</a>
 <span class="draft-label"><i></i><span data-i18n="draft">Design preview</span></span>
 </div></div>
 </header>
 <main id="main" tabindex="-1">
 <section id="home" class="hero" aria-labelledby="hero-title">
-<div class="hero-top"><span class="small-caps">ACUMELO / LEARN AI. MAKE IT.</span>
-<div class="languages" role="group" aria-label="Language">
-<button type="button" data-lang="ko" lang="ko" aria-pressed="false">한국어</button>
-<button type="button" data-lang="en" lang="en" aria-pressed="true">English</button>
-</div></div>
+<div class="hero-top"><span class="small-caps">ACUMELO / LEARN AI. MAKE IT.</span></div>
 <div class="hero-art" data-image-slot="hero" aria-hidden="true">
 <img class="studio-scene" src="assets/studio/creative-stage.svg" width="800" height="900" alt="" fetchpriority="low"></div>
 <div class="hero-copy">
@@ -70,16 +70,79 @@ to a working AI application.</h3><p data-i18n="vibeBody">Go beyond a prompt. Exp
 <p id="people-empty" class="people-empty" hidden></p>
 </section>
 <section hidden id="about" class="section about" aria-labelledby="about-title">
-<div class="section-heading"><p class="section-index"><span>01</span><span data-i18n="navAbout">About Us</span></p><p class="small-caps">ABOUT ACUMELO</p></div>
-<div class="about-statement"><p class="eyebrow" data-i18n="aboutEyebrow">HANDS-ON AI EDUCATION</p><h1 class="page-title" id="about-title" data-i18n="aboutTitle">AI education for real work.</h1><p data-i18n="aboutBody">Acumelo provides practical IT training with AI for teams, independent professionals and business owners. We design workshops around a task from your workplace and help you build and test the result in context.</p></div>
-<div class="process-header"><h3 data-i18n="processTitle">From a shared goal to a practical project.</h3><span class="small-caps">OUR APPROACH</span></div><ol id="process-list" class="process-list"></ol>
-</section>
-<section hidden class="section expertise" aria-labelledby="expertise-title">
-<div class="expertise-art" data-image-slot="expertise" aria-hidden="true"><svg viewBox="0 0 480 480" fill="none"><g stroke="currentColor" stroke-width="1"><path d="M240 40 420 144v208L240 456 60 352V144zM240 40v208m0 208V248M60 144l180 104 180-104M60 352l180-104 180 104"/><path d="M240 100 368 174v148l-128 74-128-74V174zM240 160l76 44v88l-76 44-76-44v-88z"/><path d="M60 144l308 178M112 174l308 178M60 352l308-178M112 322l308-178"/></g><g fill="currentColor"><circle cx="240" cy="248" r="7"/><circle cx="60" cy="144" r="3"/><circle cx="420" cy="352" r="3"/></g></svg><span class="small-caps">THINK. BUILD. PLAY.</span></div>
-<div class="expertise-copy"><p class="small-caps">UNITY / UNREAL ENGINE</p><h2 id="expertise-title" data-i18n="expertiseTitle">Interactive AI.
-A deeper creative practice.</h2><p data-i18n="expertiseBody">App and game development expertise shapes our advanced courses. With Unity and Unreal Engine, participants can explore interactive AI, real-time experiences and digital humans — building on the foundations of application development.</p><div class="engines"><span>Unity</span><span>Unreal Engine</span></div><p class="small muted" data-i18n="expertiseNote">Advanced topics are scoped around participants’ technical experience and project goals.</p><div class="studio-actions">
-<a href="#people" class="line-link"><span data-i18n="navPeople">Instructors</span> →</a>
-<a href="#lectures" class="line-link peach"><span data-i18n="explore">Explore courses</span> →</a></div></div>
+  <div class="section-heading">
+    <p class="section-index"><span>01</span><span data-i18n="navAbout">About Us</span></p>
+    <p class="small-caps">ABOUT ACUMELO</p>
+  </div>
+
+  <header class="company-intro">
+    <div>
+      <p class="eyebrow"><span class="tiny-cross" aria-hidden="true">+</span><span data-i18n="aboutEyebrow">PRACTICAL AI EDUCATION</span></p>
+      <h1 class="page-title" id="about-title"><span data-i18n="aboutTitle">Learn AI.</span> <em data-i18n="aboutSecond">Build it yourself.</em></h1>
+      <p class="company-lead" data-i18n="aboutBody"></p>
+    </div>
+    <img class="company-art" src="assets/studio/learning-lab.svg" width="560" height="440" alt="">
+  </header>
+
+  <section class="company-part principles" aria-labelledby="philosophy-title">
+    <p class="small-caps">OUR PHILOSOPHY</p>
+    <h2 id="philosophy-title" data-i18n="philosophyTitle"></h2>
+    <ol class="principle-list" id="principle-list"></ol>
+  </section>
+
+  <section class="company-part founder" aria-labelledby="founder-title">
+    <div class="founder-badge">
+      <img src="assets/studio/field-development.svg" width="92" height="92" alt="" loading="lazy">
+      <p class="founder-name" data-i18n="founderName"></p>
+      <p class="founder-role" data-i18n="founderRole"></p>
+      <p class="founder-tools">Unity · Unreal Engine</p>
+    </div>
+    <div class="founder-letter">
+      <p class="small-caps">MEET THE FOUNDER</p>
+      <h2 id="founder-title" data-i18n="founderTitle"></h2>
+      <p data-i18n="founderIntro"></p>
+      <p data-i18n="founderExample"></p>
+      <a href="#people" class="home-link"><span data-i18n="founderLink"></span>&nbsp;→</a>
+    </div>
+  </section>
+
+  <section class="company-part technology" aria-labelledby="technology-title">
+    <p class="small-caps">OUR TECHNOLOGY</p>
+    <h2 id="technology-title" data-i18n="technologyTitle"></h2>
+    <ul id="technology-list" class="technology-list"></ul>
+    <div class="engine-focus">
+      <div class="engine-copy">
+        <p class="small-caps">REAL-TIME 3D &amp; XR</p>
+        <h3 data-i18n="expertiseTitle"></h3>
+        <p data-i18n="expertiseBody"></p>
+        <div class="engines"><span>Unity</span><span>Unreal Engine</span></div>
+      </div>
+      <div class="expertise-art" data-image-slot="expertise" aria-hidden="true"><svg viewBox="0 0 480 480" fill="none"><g stroke="currentColor" stroke-width="1"><path d="M240 40 420 144v208L240 456 60 352V144zM240 40v208m0 208V248M60 144l180 104 180-104M60 352l180-104 180 104"/><path d="M240 100 368 174v148l-128 74-128-74V174zM240 160l76 44v88l-76 44-76-44v-88z"/><path d="M60 144l308 178M112 174l308 178M60 352l308-178M112 322l308-178"/></g><g fill="currentColor"><circle cx="240" cy="248" r="7"/><circle cx="60" cy="144" r="3"/><circle cx="420" cy="352" r="3"/></g></svg></div>
+    </div>
+    <h3 class="use-title" data-i18n="applicationsTitle"></h3>
+    <ul class="use-list" id="application-list"></ul>
+    <p class="use-note" data-i18n="expertiseNote"></p>
+  </section>
+
+  <section class="company-part method" aria-labelledby="process-title">
+    <p class="small-caps">HOW WE TEACH</p>
+    <h2 id="process-title" data-i18n="processTitle"></h2>
+    <ol id="process-list" class="process-list"></ol>
+    <div class="training-outputs">
+      <h3 data-i18n="outputsTitle"></h3>
+      <p data-i18n="outputsBody"></p>
+    </div>
+  </section>
+
+  <section class="company-part company-vision" aria-labelledby="vision-title">
+    <p class="small-caps">OUR VISION</p>
+    <h2 id="vision-title" data-i18n="visionTitle"></h2>
+    <p data-i18n="visionBody"></p>
+    <div class="studio-actions">
+      <a href="#lectures" class="line-link peach"><span data-i18n="explore"></span> →</a>
+      <a href="#contact" class="line-link"><span data-i18n="heroEnquiry"></span> →</a>
+    </div>
+  </section>
 </section>
 <section hidden id="contact" class="section contact" aria-labelledby="contact-title">
 <div class="section-heading"><p class="section-index"><span>04</span><span data-i18n="navContact">Contact Us</span></p></div>

@@ -7,6 +7,13 @@ export function checkEducation(data) {
     for (const key of ['navAbout','navLectures','navStudio','navContact','navFields','navIndustries','navPeople','navVideos','navResults','navPortfolio','heroEnquiry']) {
       assert(copy[key]?.trim(), 'Missing '+lang+' label for '+key);
     }
+    for (const key of ['aboutTitle','aboutSecond','aboutBody','philosophyTitle','founderName','founderRole','founderTitle','founderIntro','founderExample','technologyTitle','applicationsTitle','processTitle','outputsTitle','visionTitle','visionBody']) {
+      assert(copy[key]?.trim(), 'Missing '+lang+' About text for '+key);
+    }
+    for (const [key,count] of Object.entries({principles:3,technologies:6,applications:6,process:6})) {
+      assert.equal(copy[key].length,count,lang+' '+key);
+      for (const [title,description] of copy[key]) assert(title?.trim() && description?.trim(),lang+' '+key);
+    }
     assert.deepEqual(Array.from(copy.fields, f => f.id),fields);
     assert.deepEqual(Array.from(copy.fields, f => f.title), lang === 'en'
       ? ['AI Design','AI Development','AI Data Analytics','AI Automation']

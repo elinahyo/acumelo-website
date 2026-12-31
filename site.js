@@ -922,7 +922,7 @@
     }
     document.body.dataset.page = activePage;
     document.querySelectorAll('main > section').forEach(section => {
-      section.hidden = section.id !== activePage && !(activePage === 'home' && section.id === 'discover') && !(activePage === 'about' && section.classList.contains('expertise'));
+      section.hidden = section.id !== activePage && !(activePage === 'home' && section.id === 'discover');
     });
     $('.footer').hidden = false;
     updatePageLinks();
@@ -1046,11 +1046,10 @@
     else if (industryPages.includes(activePage)) sectorDetail(document.getElementById(activePage));
     else if (member) renderInstructorPage(member, content.members.indexOf(member));
     else if (course) renderCoursePage(course);
-    // Keep one language control and its event handlers across all page headers.
-    const header=document.getElementById(activePage).querySelector(':scope > .hero-top, :scope > .section-heading');
-    if (languageSwitch.parentElement!==header) header.append(languageSwitch);
     document.querySelector('.education-nav')?.remove();
-    if (Object.hasOwn(educationLinks,activePage)) header.after(educationNav());
+    if (Object.hasOwn(educationLinks,activePage)) {
+      document.getElementById(activePage).querySelector('.section-heading').after(educationNav());
+    }
   }
   const relatedPrograms = fieldId => orderedIndustries().flatMap(i=>programs.filter(p=>p.industryId===i.id && p.fieldIds.includes(fieldId)));
   const packageCount = n => label('산업별 교육 패키지 '+n+'개', n+' industry programmes');
@@ -1236,18 +1235,46 @@
     return workspace;
   }
   function renderSequences() {
-    const steps = $('#vibe-steps'), process = $('#process-list');
-    steps.replaceChildren(); process.replaceChildren();
+    const steps = $('#vibe-steps');
+    steps.replaceChildren();
     t('vibeSteps').forEach((step, i) => {
       const item = el('div', 'vibe-step'), text = el('div');
       text.append(el('h4', '', step[0]), el('p', '', step[1]));
       item.append(el('span', '', String(i+1).padStart(2,'0')), text); steps.append(item);
     });
-    t('process').forEach((step, i) => {
-      const item = el('li', 'process-item');
-      const number = el('span', '', String(i+1).padStart(2,'0')); number.setAttribute('aria-hidden','true');
-      item.append(number, el('h4', '', step[0]), el('p', '', step[1])); process.append(item);
-    });
+    renderAbout();
+  }
+  function renderAbout() {
+    const principles=['LEARN','MAKE','APPLY'];
+    $('#principle-list').replaceChildren(...t('principles').map(([title,body],i)=>{
+      const item=el('li');
+      item.append(el('span','',principles[i]),el('h3','',title),el('p','',body));
+      return item;
+    }));
+
+    const icons=[...fieldIds.map(fieldIcon),sectorIcon('xr'),sectorIcon('agent')];
+    $('#technology-list').replaceChildren(...t('technologies').map(([title,body],i)=>{
+      const item=el('li');
+      const copy=el('div');
+      copy.append(el('h3','',title),el('p','',body));
+      item.append(icons[i],copy);
+      return item;
+    }));
+
+    const industryIds=['real-estate','manufacturing','public','education','hospitality','retail'];
+    $('#application-list').replaceChildren(...t('applications').map(([title,body],i)=>{
+      const item=el('li');
+      item.append(sectorIcon(industryIds[i]),el('strong','',title),el('p','',body));
+      return item;
+    }));
+
+    $('#process-list').replaceChildren(...t('process').map(([title,body],i)=>{
+      const item=el('li','process-item');
+      const n=el('span','',number(i+1));
+      n.setAttribute('aria-hidden','true');
+      item.append(n,el('h3','',title),el('p','',body));
+      return item;
+    }));
   }
   const avatar = '<svg viewBox="0 0 240 270" fill="none" aria-hidden="true"><circle cx="120" cy="103" r="43" fill="currentColor" opacity=".36"/><path d="M36 255v-29a84 84 0 0 1 168 0v29" fill="currentColor" opacity=".36"/><circle cx="120" cy="103" r="43" stroke="currentColor" stroke-width="1"/><path d="M36 255v-29a84 84 0 0 1 168 0v29" stroke="currentColor" stroke-width="1"/><path d="M120 28v226M22 155h196" stroke="currentColor" stroke-width=".5" stroke-dasharray="3 5"/></svg>';
   function memberVisual(member) {
@@ -1403,9 +1430,10 @@
     if (save) { try { localStorage.setItem('acumelo.language', lang); } catch {} }
   }
   languageSwitch.querySelectorAll('button').forEach(button=>button.addEventListener('click',()=>{
-    if (button.dataset.lang===lang) return;
-    setLanguage(button.dataset.lang);
-    button.focus({preventScroll:true});
+    const mobileMenu=menuOpen;
+    if (button.dataset.lang!==lang) setLanguage(button.dataset.lang);
+    if (mobileMenu) toggleMenu(false,true);
+    else button.focus({preventScroll:true});
   }));
   form.addEventListener('submit', e => {
     e.preventDefault();
