@@ -1,8 +1,7 @@
 'use strict';
-window.createStudio = ({el, label, local, pageLink, routeUrl, marketId, marketSwitch, marketIndustries,
+window.createStudio = ({el, label, local, pageLink, routeUrl, isKorean, orderedIndustries,
                         findIndustry, sectorIcon, fieldIcon, player, t, catalogLink, filterPortfolio}) => {
   const {services,sectors,plans,works} = window.ACUMELO.studio;
-  const kr = () => marketId()==='kr';
   const params = () => routeUrl().searchParams;
   const serviceById = id => services.find(item=>item.id===id);
   const workById = id => works.find(item=>item.id===id);
@@ -29,7 +28,7 @@ window.createStudio = ({el, label, local, pageLink, routeUrl, marketId, marketSw
     const bar=el('div','section-heading studio-heading');
     const index=el('p','section-index');
     index.append(el('span','',n),el('span','',title));
-    bar.append(index,marketSwitch());
+    bar.append(index);
     return bar;
   }
   function intro(title,desc) {
@@ -54,19 +53,8 @@ window.createStudio = ({el, label, local, pageLink, routeUrl, marketId, marketSw
     return nav;
   }
   function hero() {
-    const set=(selector,value)=>document.querySelector(selector).textContent=value;
-    document.querySelector('.hero-top').replaceChildren(el('span','small-caps','ACUMELO  /  LEARN AI. MAKE IT.'),marketSwitch());
-    set('[data-i18n=heroEyebrow]',kr()?label('한국  /  소상공인 AI 스튜디오','KOREA  /  SMALL BUSINESS STUDIO'):label('UAE  /  기업·기관 실무 교육','UAE  /  AI FOR TEAMS'));
-    set('[data-i18n=heroLineOne]',kr()?label('매장 사진을','Your photos.') : t('heroLineOne'));
-    set('[data-i18n=heroLineTwo]',kr()?label('홍보영상으로.','Our studio.') : t('heroLineTwo'));
-    set('.hero-english',kr()?label('영상·디자인 제작부터 SNS 운영까지','Short videos, design and social content'):label('팀의 업무로 시작하는 AI 워크숍','Hands-on AI training for UAE teams'));
-    const desc=kr()
-      ? label('메뉴나 제품 사진을 보내주세요. 어큐멜로가 릴스·쇼츠용 영상과 광고 이미지를 제작합니다. 직접 만들고 싶다면 단기 수업으로 시작하세요.','Send us your menu or product photos. We’ll make short videos and ad creatives for your channels. Prefer to make your own? Join a workshop.')
-      : label('팀과 함께 보고서 자동화, 영어·아랍어 안내 콘텐츠 제작을 실습하세요. 마지막 세션에서는 결과물을 시연하고 경영진용 요약 보고서를 작성합니다.','Build a reporting workflow or create English and Arabic content with your team. Present a working demo and a one-page executive brief at the end of the workshop.');
-    set('.hero-description',desc);
-    document.querySelector('meta[name=description]').content=desc;
     const hero=document.querySelector('.hero-actions');
-    const links=kr() ? [
+    const links=isKorean() ? [
       contact('production',label('제작 견적 받기','Request a quote')),
       pageLink('portfolio',label('제작 사례 보기','View portfolio')+' →','line-link'),
       link('industries',label('직접 배우기','Workshops')+' →',{view:'short'},'text-action')
@@ -76,7 +64,6 @@ window.createStudio = ({el, label, local, pageLink, routeUrl, marketId, marketSw
       link('studio',label('자동화 상담','Automation')+' →',{service:'workflow'},'text-action')
     ];
     hero.replaceChildren(...links);
-    set('[data-i18n=heroTopics]',kr()?'AI STUDIO   ·   EDUCATION   ·   AUTOMATION':'TRAINING   ·   AUTOMATION   ·   AI STUDIO');
   }
   function discovery(box) {
     const grid=el('div','outcome-grid');
@@ -85,7 +72,7 @@ window.createStudio = ({el, label, local, pageLink, routeUrl, marketId, marketSw
       ['studio','docs',label('업무를 자동화하고 싶어요','Automate a workflow'),label('문서 정리 · 보고서 · 고객 관리','Documents, reporting and enquiries'),{service:'workflow'}],
       ['lectures','development',label('직접 배우고 싶어요','Train with Acumelo'),label('4개 교육 분야와 산업별 실습','Four fields and industry workshops'),{}]
     ];
-    if (!kr()) choices.reverse();
+    if (!isKorean()) choices.reverse();
     for(const [page,icon,title,desc,options] of choices) {
       const a=link(page,undefined,options,'package-card outcome-card intent');
       const body=el('div');
@@ -94,7 +81,7 @@ window.createStudio = ({el, label, local, pageLink, routeUrl, marketId, marketSw
       grid.append(a);
     }
     box.append(el('h2','page-title',label('어떤 도움이 필요하신가요?','How can we help?')),grid);
-    if (kr()) box.append(featured());
+    if (isKorean()) box.append(featured());
   }
   function studioPage(section) {
     const search=params(), industry=findIndustry(search.get('industry'));
@@ -118,7 +105,7 @@ window.createStudio = ({el, label, local, pageLink, routeUrl, marketId, marketSw
       return;
     }
     const grid=el('div','outcome-grid');
-    const ordered=kr()?services:['workflow','agent','video','design','social','interactive'].map(serviceById);
+    const ordered=isKorean()?services:['workflow','agent','video','design','social','interactive'].map(serviceById);
     for(const service of ordered){
       const a=link('studio',undefined,{service:service.id,industry:industry?.id},'package-card outcome-card service-card');
       const body=el('div');
@@ -137,7 +124,7 @@ window.createStudio = ({el, label, local, pageLink, routeUrl, marketId, marketSw
         ?label('사용 권한이 있는 사진과 로고, 강조할 문구, 게시할 채널','Cleared images and logos, key messages and target channels')
         :kind==='automation'?label('개인정보를 제거한 예시 자료, 반복 업무 순서, 검토 담당자','Redacted samples, current steps and a reviewer')
         :label('사용 시나리오, 대상 기기, 구현할 기능과 참고 화면','Use cases, target devices, core features and reference screens')));
-    if(!kr()) info.append(el('dt','','UAE'),el('dd','',label('영어·아랍어 병기와 현지 검수, 시연 및 경영진용 요약 자료를 협의합니다.','Discuss bilingual English and Arabic delivery, local review, a demo and an executive brief.')));
+    if(!isKorean()) info.append(el('dt','','Team options'),el('dd','','Discuss multilingual delivery, local review, a demo and an executive brief.'));
     const bar=actions(contact(kind,label('이 서비스 문의','Discuss this service'),{service:id,industry:industry?.id}));
     if(kind==='production') bar.append(link('studio',label('제작 패키지 비교','Compare plans')+' →',{view:id==='social'?'monthly':'single',industry:industry?.id}));
     const category=kind==='automation'?'automation':kind==='development'?'xr':id==='video'?'video':'design';
@@ -149,7 +136,7 @@ window.createStudio = ({el, label, local, pageLink, routeUrl, marketId, marketSw
     }
     section.append(el('h2','discover-title',label('산업별 활용 예시','Industry applications')));
     const grid=el('div','package-grid');
-    for (const item of marketIndustries()) {
+    for (const item of orderedIndustries()) {
       const a=link(item.id,undefined,{mode:kind},'package-card');
       a.append(el('h3','',local(item.title)+' →'),el('p','',local(sectors[item.id][id])));
       grid.append(a);
@@ -157,12 +144,12 @@ window.createStudio = ({el, label, local, pageLink, routeUrl, marketId, marketSw
     section.append(grid);
   }
   const cycleLabel=plan=>plan.cycle==='monthly'?label('월정액','Monthly'):label('단건','One-off');
-  const amount=plan=>kr()?(plan.cycle==='monthly'?label('월 ','Monthly '):'')+'₩'+plan.price.toLocaleString('en-US'):label('맞춤 견적','Custom quote');
+  const amount=plan=>isKorean()?(plan.cycle==='monthly'?label('월 ','Monthly '):'')+'₩'+plan.price.toLocaleString('en-US'):label('맞춤 견적','Custom quote');
   const units=plan=>label('영상 '+plan.videos+'편 · 광고 이미지 '+plan.images+'장',plan.videos+(plan.videos===1?' video':' videos')+' · '+plan.images+' images');
   function renderPlans(section,cycle,industry) {
-    section.append(el('p','estimate',kr()?
-      label('한국 시장 참고 견적입니다. 제작 범위와 부가세를 포함한 최종 금액은 상담 후 확정합니다.','Illustrative Korean prices. Confirm scope and the final amount including VAT before ordering.'):
-      label('UAE는 언어, 현지 검수, 사용 매체에 맞춰 별도로 견적을 제안합니다.','UAE proposals are tailored to language, local review and distribution requirements.')));
+    section.append(el('p','estimate',label(
+      '참고 견적입니다. 제작 범위와 부가세를 포함한 최종 금액은 상담 후 확정합니다.',
+      'We tailor each quote to the production scope, languages, review process and distribution channels.')));
     const grid=el('div','plan-grid');
     for (const plan of plans.filter(item=>item.cycle===cycle)){
       const card=el('article','package-card plan');
@@ -178,11 +165,18 @@ window.createStudio = ({el, label, local, pageLink, routeUrl, marketId, marketSw
     section.append(actions(pageLink('portfolio',label('제작 사례 보기','Portfolio')+' →','line-link'),
       link('industries',label('직접 만드는 단기 교육','Hands-on workshops')+' →',{view:'short',sector:industry && window.ACUMELO.programs.some(p=>p.tier && p.industryId===industry.id)?industry.id:null})));
   }
+  function industryMode(search) {
+    if (search.has('tab')) return 'education';
+    if (['production','education','automation'].includes(search.get('mode'))) return search.get('mode');
+    if (search.get('customer')==='small') return 'production';
+    if (['company','public'].includes(search.get('customer'))) return 'education';
+    return isKorean()?'production':'education';
+  }
   function industryView(section,industry) {
     const {id}=industry, search=params(), data=sectors[id];
     const tabs={production:label('제작 대행','Production'),education:label('교육','Training'),automation:label('업무 자동화','Automation')};
     // Older bookmarks such as ?page=food&tab=programs must still open Education.
-    const mode=search.has('tab')?'education':Object.hasOwn(tabs,search.get('mode'))?search.get('mode'):kr()?'production':'education';
+    const mode=industryMode(search);
     const nav=navFor(tabs,mode,(key,name)=>{
       const a=catalogLink(id,name,'',search);
       a.href+='&mode='+key;
@@ -204,7 +198,7 @@ window.createStudio = ({el, label, local, pageLink, routeUrl, marketId, marketSw
     const text=el('div');
     text.append(el('h3','',label('시작 전 확인 사항','Before we start')),el('p','',local(data.review)));
     if (!production) text.append(el('p','',label('비식별 예시 자료로 테스트하고 실제 적용 전에 담당자 검토 절차를 정합니다.','Use redacted samples and agree a human review step before launch.')));
-    if (!kr()) text.append(el('p','',label('영어·아랍어 버전은 현지 용어와 표기 방향을 검수합니다.','For English and Arabic versions, check local terminology and text direction.')));
+    if (!isKorean()) text.append(el('p','','For multilingual versions, check local terminology and text direction.'));
     note.append(text);
     const bar=actions();
     if (production) {
@@ -290,7 +284,7 @@ window.createStudio = ({el, label, local, pageLink, routeUrl, marketId, marketSw
   function featured() {
     const section=el('div','featured');
     const grid=el('div','work-grid');
-    for(const key of kr()?['latte','bloom','trials']:['terra','route','dune'])grid.append(workCard(workById(key)));
+    for(const key of isKorean()?['latte','bloom','trials']:['terra','route','dune'])grid.append(workCard(workById(key)));
     section.append(el('h2','discover-title',label('스튜디오 데모','Studio demos')),grid,
       pageLink('portfolio',label('전체 포트폴리오','Full portfolio')+' →','line-link other-sector'));
     return section;
@@ -329,7 +323,7 @@ window.createStudio = ({el, label, local, pageLink, routeUrl, marketId, marketSw
     const select=el('select','learning-field-select');
     select.setAttribute('aria-label',label('산업별 데모','Demos by industry'));
     select.add(new Option(label('전체 산업','All industries'),''));
-    for(const s of marketIndustries().filter(s=>works.some(w=>w.industry===s.id)))select.add(new Option(local(s.title),s.id));
+    for(const s of orderedIndustries().filter(s=>works.some(w=>w.industry===s.id)))select.add(new Option(local(s.title),s.id));
     select.value=filters.industry||'';
     select.onchange=()=>{
       filterPortfolio(link('portfolio','',{...filters,industry:select.value}).href);
@@ -337,7 +331,7 @@ window.createStudio = ({el, label, local, pageLink, routeUrl, marketId, marketSw
     tools.append(bar,select);
     section.append(tools);
     const grid=el('div','work-grid');
-    const sorted=kr()?works:[...works].sort((a,b)=>window.ACUMELO.markets.uae.indexOf(a.industry)-window.ACUMELO.markets.uae.indexOf(b.industry));
+    const sorted=isKorean()?works:[...works].sort((a,b)=>window.ACUMELO.industryOrder.en.indexOf(a.industry)-window.ACUMELO.industryOrder.en.indexOf(b.industry));
     for(const item of sorted) {
       if(filters.category && item.category!==filters.category || filters.industry && item.industry!==filters.industry)continue;
       grid.append(workCard(item,filters));
@@ -345,5 +339,5 @@ window.createStudio = ({el, label, local, pageLink, routeUrl, marketId, marketSw
     if (!grid.children.length) section.append(el('p','people-count',label('조건에 맞는 데모가 없습니다.','No demos match these filters.')),pageLink('portfolio',label('필터 초기화','Reset filters'),'line-link'));
     else section.append(grid);
   }
-  return {kinds,serviceById,planById,workById,cycleLabel,amount,units,hero,discovery,featured,studioPage,portfolio,industryView};
+  return {kinds,serviceById,planById,workById,cycleLabel,amount,units,hero,discovery,featured,studioPage,portfolio,industryView,industryMode};
 };

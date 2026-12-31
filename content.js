@@ -356,12 +356,11 @@ window.ACUMELO = {
       "language": "언어 선택",
       "draft": "검토용 시안",
       "sidebarNote": "새로운 관점.\n더 넓은 가능성.",
-      "heroTop": "소상공인·기업·기관 AI 실무교육",
-      "heroEyebrow": "배움에 창의적인 에너지를 더하다",
-      "heroLineOne": "배우고,",
-      "heroLineTwo": "만들다.",
-      "heroSubline": "Human ideas. New possibilities.",
-      "heroDescription": "소상공인과 기업·기관을 위한 AI 실무교육입니다. 매장 홍보영상부터 문서 자동화, 맞춤형 앱까지 직접 만들어 업무에 활용하세요.",
+      "heroEyebrow": "소상공인 AI 스튜디오",
+      "heroLineOne": "매장 사진을",
+      "heroLineTwo": "홍보영상으로.",
+      "heroSubline": "영상·디자인 제작부터 SNS 운영까지",
+      "heroDescription": "메뉴나 제품 사진을 보내주세요. 어큐멜로가 릴스·쇼츠용 영상과 광고 이미지를 제작합니다. 직접 만들고 싶다면 단기 수업으로 시작하세요.",
       "explore": "교육 분야 살펴보기",
       "scroll": "교육분야 보기",
       "coursesTitle": "네 가지 분야,\n새로운 가능성.",
@@ -704,7 +703,7 @@ window.ACUMELO = {
       "courseOther": "다른 교육분야",
       "courseExtension": "게임 개발 경험을 인터랙티브 AI로.",
       "courseExtensionBody": "앱·게임 개발 전문성을 바탕으로 Unity와 Unreal Engine을 활용한 AI 상호작용, 실시간 캐릭터와 디지털 휴먼을 탐구합니다. 심화 과정의 엔진, 기술 범위와 사전 역량은 프로젝트 목표에 따라 별도로 협의합니다.",
-      "heroTopics": "디자인 · 개발 · 데이터 분석 · 자동화",
+      "heroTopics": "AI STUDIO   ·   EDUCATION   ·   AUTOMATION",
       "featureLabel": "집중 탐구 / RAG · 에이전트",
       "heroMediaLabel": "Acumelo 브랜드 영상",
       "expertiseMediaLabel": "Acumelo 인터랙티브 프로젝트 영상",
@@ -773,12 +772,11 @@ window.ACUMELO = {
       "language": "Language",
       "draft": "Design preview",
       "sidebarNote": "A new perspective.\nA new possibility.",
-      "heroTop": "AI TRAINING FOR BUSINESSES & TEAMS",
-      "heroEyebrow": "LEARNING WITH CREATIVE ENERGY",
+      "heroEyebrow": "AI FOR TEAMS",
       "heroLineOne": "Learn AI.",
       "heroLineTwo": "Make it.",
-      "heroSubline": "Human ideas. New possibilities.",
-      "heroDescription": "Create promotional videos, automate reports or build an app in hands-on AI workshops for small businesses, companies and public organisations.",
+      "heroSubline": "Hands-on AI training for teams",
+      "heroDescription": "Build a reporting workflow or create multilingual content with your team. Present a working demo and a one-page executive brief at the end of the workshop.",
       "explore": "Explore education",
       "scroll": "Explore education",
       "coursesTitle": "Four fields.\nNew possibilities.",
@@ -1121,7 +1119,7 @@ window.ACUMELO = {
       "courseOther": "Explore other areas",
       "courseExtension": "Interactive AI, powered by game development.",
       "courseExtensionBody": "Build on app and game development expertise with Unity and Unreal Engine. Advanced projects can explore AI-driven interactions, real-time characters and digital humans. We agree the technical scope, engine and prerequisites before shaping these modules.",
-      "heroTopics": "DESIGN · DEVELOPMENT · ANALYTICS · AUTOMATION",
+      "heroTopics": "TRAINING   ·   AUTOMATION   ·   AI STUDIO",
       "featureLabel": "IN FOCUS / RAG & AGENTS",
       "heroMediaLabel": "Acumelo showreel",
       "expertiseMediaLabel": "Acumelo interactive projects",
@@ -1203,8 +1201,8 @@ window.ACUMELO = {
         "en": "Turn menu photos into clips, schedule posts and plan the next ingredient order."
       },
       "customers": [
-        "small",
-        "company"
+        "company",
+        "small"
       ]
     },
     {
@@ -1227,8 +1225,8 @@ window.ACUMELO = {
         "en": "Present styles using approved photos and manage bookings and repeat visits."
       },
       "customers": [
-        "small",
-        "company"
+        "company",
+        "small"
       ]
     },
     {
@@ -1251,10 +1249,10 @@ window.ACUMELO = {
       },
       "keywords": "중개 분양 매물 공인중개사 developer property brokerage",
       "customers": [
-        "small",
-        "company"
+        "company",
+        "small"
       ],
-      "uaeSummary": {
+      "teamSummary": {
         "ko": "다국어 분양 영상 · 영업 문의 관리",
         "en": "Multilingual property films and lead follow-up"
       }
@@ -1279,11 +1277,10 @@ window.ACUMELO = {
       },
       "keywords": "병원 의원 치과 한의원 동물병원 원무 피부과 clinic hospital dental veterinary",
       "customers": [
-        "small",
         "company",
-        "public"
+        "small"
       ],
-      "uaeSummary": {
+      "teamSummary": {
         "ko": "다국어 방문 안내 · 예약 변경",
         "en": "Multilingual visitor guides and booking changes"
       }
@@ -1308,8 +1305,8 @@ window.ACUMELO = {
       },
       "keywords": "스마트스토어 꽃집 의류 반려동물 쇼핑몰 온라인 판매 shop retail florist online store",
       "customers": [
-        "small",
-        "company"
+        "company",
+        "small"
       ]
     },
     {
@@ -1332,9 +1329,8 @@ window.ACUMELO = {
         "en": "Highlight course activities and trace enquiries through classroom planning."
       },
       "customers": [
-        "small",
         "company",
-        "public"
+        "small"
       ]
     },
     {
@@ -1357,8 +1353,8 @@ window.ACUMELO = {
         "en": "Show newcomers what to expect and connect trial bookings to timetable planning."
       },
       "customers": [
-        "small",
-        "company"
+        "company",
+        "small"
       ]
     },
     {
@@ -1381,11 +1377,10 @@ window.ACUMELO = {
         "en": "Connect room tours with multilingual arrival instructions and seasonal booking analysis."
       },
       "customers": [
-        "small",
         "company",
-        "public"
+        "small"
       ],
-      "uaeSummary": {
+      "teamSummary": {
         "ko": "시즌 캠페인 · 다국어 컨시어지 안내",
         "en": "Seasonal campaigns and multilingual guest services"
       }
@@ -1410,11 +1405,10 @@ window.ACUMELO = {
       },
       "keywords": "청소 이사 설비 건설사 인테리어 시공 renovation interior contractor",
       "customers": [
-        "small",
         "company",
-        "public"
+        "small"
       ],
-      "uaeSummary": {
+      "teamSummary": {
         "ko": "설계안 시각화 · 현장 변경 보고",
         "en": "Concept visuals and revision tracking"
       }
@@ -1439,8 +1433,8 @@ window.ACUMELO = {
         "en": "Use vehicle photos and job records to connect promotions with booking and service operations."
       },
       "customers": [
-        "small",
-        "company"
+        "company",
+        "small"
       ]
     },
     {
@@ -1463,10 +1457,10 @@ window.ACUMELO = {
       },
       "keywords": "PR event conference 전시 MICE 영상 광고대행사",
       "customers": [
-        "small",
-        "company"
+        "company",
+        "small"
       ],
-      "uaeSummary": {
+      "teamSummary": {
         "ko": "광고 콘셉트 영상 · 제작 승인",
         "en": "Campaign concepts and production approvals"
       }
@@ -1491,8 +1485,8 @@ window.ACUMELO = {
       },
       "keywords": "세무 법률 회계 노무 세무사 변호사 law tax accountant",
       "customers": [
-        "small",
-        "company"
+        "company",
+        "small"
       ]
     },
     {
@@ -1540,7 +1534,7 @@ window.ACUMELO = {
       "customers": [
         "company"
       ],
-      "uaeSummary": {
+      "teamSummary": {
         "ko": "시장 브리핑 · 준법 검토 기록",
         "en": "Market briefs and compliance reviews"
       }
@@ -1565,10 +1559,9 @@ window.ACUMELO = {
         "en": "Explain freight routes to buyers and cross-check shipment records and delays."
       },
       "customers": [
-        "company",
-        "public"
+        "company"
       ],
-      "uaeSummary": {
+      "teamSummary": {
         "ko": "선적 문서 대조 · 바이어 회신",
         "en": "Shipment checks and buyer communications"
       }
@@ -1584,18 +1577,18 @@ window.ACUMELO = {
         "en": "Public documents, citizen services and staff training"
       },
       "audience": {
-        "ko": "정부 부처, 공공기관, 공기업의 행정·정보화·직원 연수 담당자",
-        "en": "Government, public agency and state enterprise administration, IT and staff development teams"
+        "ko": "정부 부처·지방자치단체·공공기관의 행정, 정보화, 직원 연수 담당자",
+        "en": "Administrative, IT and training teams in government departments, local authorities and public agencies"
       },
       "intro": {
         "ko": "기관의 공개 자료와 가상 행정 기록을 활용해 직원 교육, 민원 안내, 사업 결과 보고를 실습합니다.",
         "en": "Use public documents and fictional records to design staff training, service guidance and programme reports."
       },
-      "keywords": "정부 공기업 민원 국영기업 government agency GRE",
+      "keywords": "정부 부처 관공서 지방자치단체 지자체 행정 민원 시청 구청 공무원 공공기관 government public agency municipality civil service",
       "customers": [
         "public"
       ],
-      "uaeSummary": {
+      "teamSummary": {
         "ko": "민원 분류 · 기관 규정 검색",
         "en": "Public service enquiries and policy search"
       }
@@ -4729,12 +4722,12 @@ window.ACUMELO = {
       "courseIds": [],
       "instructorIds": [],
       "title": {
-        "ko": "교직원·임직원 교육 자료 디자인",
-        "en": "Staff Learning Materials"
+        "ko": "공공기관 직원 교육 자료 디자인",
+        "en": "Public Agency Staff Learning Materials"
       },
       "audience": {
-        "ko": "사내 강사·연수 담당자",
-        "en": "Staff trainers and learning teams"
+        "ko": "기관 내 강사·직원 연수 담당자",
+        "en": "Public sector instructors and staff training teams"
       },
       "output": {
         "ko": "직무 연수 슬라이드와 실습 활동지",
@@ -4813,8 +4806,8 @@ window.ACUMELO = {
         "en": "Administrative Intake Automation"
       },
       "audience": {
-        "ko": "대학 행정실·공공기관 운영팀",
-        "en": "University and agency administrators"
+        "ko": "정부 부처·지자체 행정 담당자",
+        "en": "Government and local authority administrators"
       },
       "output": {
         "ko": "접수 대장과 주간 처리 현황 보고서",
@@ -4973,7 +4966,7 @@ window.ACUMELO = {
         "en": "Institutional Policy Search"
       },
       "audience": {
-        "ko": "기관 정보화팀·사내 개발자",
+        "ko": "공공기관 정보화팀·개발 담당자",
         "en": "Public sector IT and development teams"
       },
       "output": {
@@ -11033,8 +11026,8 @@ window.ACUMELO = {
       ]
     }
   ],
-  "markets": {
-    "kr": [
+  "industryOrder": {
+    "ko": [
       "food",
       "beauty",
       "real-estate",
@@ -11052,7 +11045,7 @@ window.ACUMELO = {
       "logistics",
       "public"
     ],
-    "uae": [
+    "en": [
       "real-estate",
       "hospitality",
       "public",
@@ -11173,7 +11166,7 @@ window.ACUMELO = {
     }
   ],
   "outcomeOrder": {
-    "kr": [
+    "ko": [
       "video",
       "design",
       "social",
@@ -11184,7 +11177,7 @@ window.ACUMELO = {
       "agent",
       "xr"
     ],
-    "uae": [
+    "en": [
       "docs",
       "video",
       "crm",
@@ -11195,5 +11188,125 @@ window.ACUMELO = {
       "app",
       "xr"
     ]
+  },
+  "customerProfiles": {
+    "public": {
+      "public": {
+        "ko": {"audience": "정부 부처·지자체", "task": "민원 안내, 행정 보고, 직원 연수"},
+        "en": {"audience": "Government agencies", "task": "Citizen services, reporting and staff training"}
+      }
+    },
+    "company": {
+      "manufacturing": {
+        "ko": {"audience": "제조사", "task": "생산 품질 분석과 교대 보고"},
+        "en": {"audience": "Manufacturers", "task": "Quality analytics and shift reporting"}
+      },
+      "logistics": {
+        "ko": {"audience": "물류·무역 법인", "task": "선적 서류와 운송 일정 관리"},
+        "en": {"audience": "Freight and trading teams", "task": "Shipping documents and schedules"}
+      },
+      "finance": {
+        "ko": {"audience": "금융사", "task": "규정 검토와 리서치 자동화"},
+        "en": {"audience": "Financial institutions", "task": "Policy review and research workflows"}
+      },
+      "real-estate": {
+        "ko": {"audience": "시행사·중개 법인", "task": "분양 제안서와 영업 관리"},
+        "en": {"audience": "Developers and brokerages", "task": "Sales decks and lead management"}
+      },
+      "architecture": {
+        "ko": {"audience": "건설사·설계사무소", "task": "설계 변경과 공정 보고"},
+        "en": {"audience": "Construction firms", "task": "Change requests and progress reports"}
+      },
+      "media": {
+        "ko": {"audience": "광고 대행사", "task": "캠페인 승인과 매체별 성과 분석"},
+        "en": {"audience": "Agencies", "task": "Campaign approvals and channel analytics"}
+      },
+      "health": {
+        "ko": {"audience": "병원 그룹", "task": "원무 프로세스와 대기시간 분석"},
+        "en": {"audience": "Hospital groups", "task": "Patient intake and wait-time analysis"}
+      },
+      "professional": {
+        "ko": {"audience": "전문 서비스 법인", "task": "의뢰 배정과 문서 검토"},
+        "en": {"audience": "Professional firms", "task": "Case assignment and document review"}
+      },
+      "retail": {
+        "ko": {"audience": "유통사", "task": "채널별 수요 예측과 재고 보충"},
+        "en": {"audience": "Retailers", "task": "Demand forecasting and replenishment"}
+      },
+      "hospitality": {
+        "ko": {"audience": "호텔 그룹", "task": "다국어 고객 안내와 예약 분석"},
+        "en": {"audience": "Hotel groups", "task": "Multilingual service and booking trends"}
+      },
+      "education": {
+        "ko": {"audience": "교육 기업", "task": "과정 운영과 학습 수요 분석"},
+        "en": {"audience": "Training companies", "task": "Programme planning and demand analysis"}
+      },
+      "food": {
+        "ko": {"audience": "외식 프랜차이즈", "task": "신메뉴 캠페인과 매출 분석"},
+        "en": {"audience": "Restaurant chains", "task": "Product launches and sales reporting"}
+      },
+      "automotive": {
+        "ko": {"audience": "자동차 유통사", "task": "차량 옵션 시각화와 정비 분석"},
+        "en": {"audience": "Dealer networks", "task": "Vehicle configuration and service analytics"}
+      },
+      "beauty": {
+        "ko": {"audience": "뷰티 브랜드", "task": "시즌 캠페인과 재방문 분석"},
+        "en": {"audience": "Beauty brands", "task": "Seasonal campaigns and retention"}
+      },
+      "fitness": {
+        "ko": {"audience": "스포츠 시설 운영사", "task": "수업 가동률과 회원 분석"},
+        "en": {"audience": "Fitness operators", "task": "Class utilisation and member trends"}
+      }
+    },
+    "small": {
+      "food": {
+        "ko": {"audience": "카페·음식점", "task": "신메뉴 숏폼과 매장 홍보"},
+        "en": {"audience": "Cafés and restaurants", "task": "Menu reels and local promotions"}
+      },
+      "beauty": {
+        "ko": {"audience": "헤어·네일숍", "task": "시술 사진 홍보와 재방문 알림"},
+        "en": {"audience": "Hair and nail salons", "task": "Style portfolios and reminders"}
+      },
+      "retail": {
+        "ko": {"audience": "동네 매장·온라인 숍", "task": "상품 사진과 상세페이지"},
+        "en": {"audience": "Local and online shops", "task": "Product photos and listings"}
+      },
+      "education": {
+        "ko": {"audience": "학원·교습소", "task": "수강생 모집과 상담 접수"},
+        "en": {"audience": "Local academies", "task": "Course promotions and enquiries"}
+      },
+      "fitness": {
+        "ko": {"audience": "PT·필라테스", "task": "체험권 홍보와 수업 예약"},
+        "en": {"audience": "Personal trainers and studios", "task": "Trial offers and bookings"}
+      },
+      "real-estate": {
+        "ko": {"audience": "중개사무소", "task": "매물 숏폼과 방문 상담"},
+        "en": {"audience": "Local agents", "task": "Listing reels and viewing requests"}
+      },
+      "health": {
+        "ko": {"audience": "동네 의원", "task": "방문 안내와 예약 변경 알림"},
+        "en": {"audience": "Local clinics", "task": "Visit guides and booking updates"}
+      },
+      "hospitality": {
+        "ko": {"audience": "펜션·대여 공간", "task": "객실 소개와 체크인 안내"},
+        "en": {"audience": "Guesthouses and venues", "task": "Room tours and check-in guides"}
+      },
+      "architecture": {
+        "ko": {"audience": "인테리어 업체", "task": "시공 전후 소개와 견적 상담"},
+        "en": {"audience": "Local contractors", "task": "Before-and-after reels and quote requests"}
+      },
+      "automotive": {
+        "ko": {"audience": "정비소·세차장", "task": "작업 사례와 입고 예약"},
+        "en": {"audience": "Local garages", "task": "Service photos and appointments"}
+      },
+      "professional": {
+        "ko": {"audience": "개인 사무소", "task": "상담 안내와 서류 접수"},
+        "en": {"audience": "Independent practices", "task": "Consultations and intake"}
+      },
+      "media": {
+        "ko": {"audience": "1인 스튜디오", "task": "광고 콘티와 숏폼 제작"},
+        "en": {"audience": "Independent studios", "task": "Storyboards and short videos"}
+      }
+    }
   }
 };

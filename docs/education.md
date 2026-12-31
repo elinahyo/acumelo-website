@@ -31,20 +31,20 @@ industries의 id에 맞춰 assets/studio/industry-{id}.svg 아이콘을 추가�
 
 교육 카드의 패키지 수를 누르면 전체 목록이 펼쳐집니다. 분야 주소에 packages=all 또는 산업 ID를 지정하면 해당 목록을 바로 공유할 수 있습니다. 예를 들어 ?page=design&packages=real-estate는 부동산과 관련된 AI 디자인 패키지를 보여줍니다.
 
-## 시장별 탐색
+## 언어와 고객 유형별 탐색
 
-- content.js의 markets.kr, markets.uae에는 16개 산업 ID가 시장별 추천 순서로 들어갑니다. 홈은 상위 4개, 산업 목록은 처음 8개를 보여 줍니다. 검색과 필터는 전체 산업에 적용합니다.
-- industries의 customers에는 small(소상공인), company(기업), public(공공기관)을 복수 지정할 수 있습니다. keywords에는 업종의 다른 이름을 추가합니다. uaeSummary는 UAE용 카드 요약입니다.
-- outcomes와 outcomeOrder는 결과물 목록과 시장별 순서를 정합니다. 각 패키지의 outcomeIds는 결과물 탐색에, fieldIds는 Education에 쓰입니다.
+- 상단 언어 선택과 lang=ko, lang=en 주소를 사용합니다. 언어 지정과 저장된 설정이 모두 없으면 영어로 시작합니다. 이전 market 주소는 언어로 변환하고 명시한 lang을 우선합니다. GitHub HTML Preview에서는 index.html 뒤에 물음표 대신 #을 씁니다.
+- content.js의 industryOrder와 outcomeOrder에 ko, en별 전체 산업과 결과물 순서를 지정합니다. 산업 목록은 처음 8개를 보여 주며 검색과 필터는 전체에 적용합니다. 업종의 다른 이름은 keywords에, 영문 화면에서 강조할 업무는 teamSummary에 추가합니다.
+- customerProfiles는 public(공공기관), company(기업), small(소상공인)의 노출 순서와 업종별 대상(audience), 업무(task)를 관리합니다. 산업별 customers와 일치해야 합니다. 공공기관에는 정부 부처·지자체 등 public 항목만 연결합니다.
+- 공공기관과 기업은 각 산업의 일반 과정을, 소상공인은 단기 과정과 디자인 또는 자동화 단일 분야 과정을 표시합니다. 전체에서는 모든 과정을 볼 수 있습니다. outcomeIds는 결과물 탐색, fieldIds는 Education에 쓰입니다.
 - tier가 있는 패키지는 소상공인 실습입니다. Starter 2시간, Standard 4시간, Premium 8시간입니다. 고객이 직접 만드는 시안과 그 변형본을 목표로 하며 제작 대행 계약이나 월 구독 상품은 포함하지 않습니다.
-- 시장과 표시 언어는 독립적입니다. 예를 들어 ?page=industries&market=kr&lang=ko, ?page=industries&market=uae&lang=en을 사용할 수 있습니다. GitHub HTML Preview에서는 index.html 뒤에 물음표 대신 #을 씁니다. 별도 지정이 없으면 한국 추천 순서와 기존 언어 설정을 사용합니다.
 - view=results로 결과물 탐색을 열고 outcome=video 등으로 좁힙니다. view=short는 단기 과정이며 sector=food, duration=4와 조합할 수 있습니다. 고객 유형은 customer=small 등으로 지정합니다. 검색어와 필터는 주소에 반영되므로 공유 시 확인하세요.
 
 ## AI Studio와 산업별 서비스
 
 - studio-data.js는 6개 서비스, 16개 산업의 제작·자동화 제안, 참고 견적 6종과 포트폴리오 데모를 관리합니다. 교육 과정과 별도입니다. studio.js는 홈과 산업 페이지의 서비스 탐색, 제작 패키지, 포트폴리오를 표시합니다. residence.js는 직접 조작할 수 있는 가상 건축 모형입니다.
-- 산업 주소는 기존 ID를 그대로 사용합니다. mode=production, mode=education, mode=automation 중 하나를 선택합니다. 기존 교육 탭 주소의 tab은 mode보다 우선합니다. 한국은 제작 대행, UAE는 교육이 기본입니다.
-- ?page=studio&view=single 또는 view=monthly에서 제작 상품을 비교합니다. 금액은 한국 시장의 원화 예시이며 UAE 화면에는 맞춤 견적으로 표시합니다. 결제나 정기 청구를 수행하지 않습니다.
+- 산업 주소는 기존 ID를 그대로 사용합니다. mode=production, mode=education, mode=automation 중 하나를 선택합니다. 기존 교육 탭 주소의 tab은 mode보다 우선합니다. 소상공인은 제작 대행, 기업과 공공기관은 교육 탭을 먼저 엽니다. 고객 유형 선택이 없으면 한국어는 제작 대행, 영어는 교육이 기본입니다.
+- ?page=studio&view=single 또는 view=monthly에서 제작 상품을 비교합니다. 한국어 화면에는 원화 견적 예시를, 영어 화면에는 맞춤 견적을 표시합니다. 결제나 정기 청구를 수행하지 않습니다.
 - ?page=portfolio 에서 category와 industry로 자체 데모를 찾습니다. work=latte, work=terra는 직접 만든 무음 모션그래픽입니다. campaigns.png는 AI로 생성한 가상 브랜드 광고 시안 네 종입니다. route와 trials에는 가상 데이터만 사용하며 villa는 웹 캔버스 모형입니다. 강의영상·납품 실적·승인된 실제사례로 등록하지 않습니다.
 - ?page=contact 에서 kind=production, education, automation, development를 선택합니다. 공개 가능한 서비스와 상품 식별자만 주소에 반영합니다. 입력 내용은 브라우저에서 문안을 만들고 복사하거나 .txt로 저장하는 데만 사용합니다. 서버 접수와 이메일 발송은 연결되어 있지 않습니다.
 - npm run build로 정적 index.html을 갱신하고 npm run check로 서비스·과정·미디어 연결을 검사합니다.

@@ -126,7 +126,7 @@
     ['agent','automation','agent',pair('AI 에이전트 구축','AI agents'),pair('사내 문서를 검색하고 답변 근거를 남기는 상담 도우미를 구축합니다.','Build a support assistant that searches approved documents and cites its sources.'),pair('자료·권한 검토 → 질의 테스트 → 답변 및 담당자 연결 규칙','Access review → question tests → response and escalation rules')],
     ['interactive','development','xr',pair('인터랙티브 개발','Interactive development'),pair('웹·앱부터 Unity와 Unreal Engine 기반 3D 공간과 XR 시뮬레이션까지 설계합니다.','Design web and mobile tools, 3D spaces and XR simulations with Unity or Unreal Engine.'),pair('플랫폼 선정 → 조작 가능한 시제품 → 기기 테스트 및 인계','Platform selection → interactive prototype → device tests and handover')]
   ].map(([id,kind,icon,title,description,steps])=>({id,kind,icon,title,description,steps}));
-  // Prices are indicative Korean production estimates in KRW, never tuition or UAE quotes.
+  // Prices are indicative Korean production estimates in KRW, separate from tuition and custom quotes.
   const plans = [
     ['starter','Starter','single',99000,1,2,pair('첫 홍보영상 한 편','A first promotion'),pair('기본 홍보 문구 · 내레이션 선택 · 수정 1회','Basic copy · optional narration · one revision')],
     ['standard','Standard','single',290000,3,5,pair('신상품 출시 캠페인','Product launch'),pair('홍보 문구와 AI 내레이션 포함 · 수정 2회','Copy and AI narration · two revisions')],
